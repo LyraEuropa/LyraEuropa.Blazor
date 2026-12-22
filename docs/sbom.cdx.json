@@ -1,0 +1,4811 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-08-11T00:00:00Z",
+    "component": {
+      "type": "library",
+      "name": "LyraEuropa.Blazor",
+      "version": "1.0.0"
+    },
+    "properties": [
+      {
+        "name": "lyraeuropa:source",
+        "value": "packages.lock.json"
+      },
+      {
+        "name": "lyraeuropa:generator",
+        "value": "eng/Generate-Sbom.ps1"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "AngleSharp",
+      "version": "1.11.1",
+      "bom-ref": "pkg:nuget/AngleSharp@1.11.1",
+      "purl": "pkg:nuget/AngleSharp@1.11.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.Catalog/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "AngleSharp.Css",
+      "version": "1.6.0",
+      "bom-ref": "pkg:nuget/AngleSharp.Css@1.6.0",
+      "purl": "pkg:nuget/AngleSharp.Css@1.6.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.Catalog/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "AngleSharp.Diffing",
+      "version": "1.1.1",
+      "bom-ref": "pkg:nuget/AngleSharp.Diffing@1.1.1",
+      "purl": "pkg:nuget/AngleSharp.Diffing@1.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "BouncyCastle.Cryptography",
+      "version": "2.7.0",
+      "bom-ref": "pkg:nuget/BouncyCastle.Cryptography@2.7.0",
+      "purl": "pkg:nuget/BouncyCastle.Cryptography@2.7.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "bunit",
+      "version": "2.15.2",
+      "bom-ref": "pkg:nuget/bunit@2.15.2",
+      "purl": "pkg:nuget/bunit@2.15.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "coverlet.MTP",
+      "version": "10.1.1",
+      "bom-ref": "pkg:nuget/coverlet.MTP@10.1.1",
+      "purl": "pkg:nuget/coverlet.MTP@10.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.Handler.Abstractions",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.Handler.Abstractions@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.Handler.Abstractions@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.LegacyHttp",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.LegacyHttp@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.LegacyHttp@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.NativeHttp",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.NativeHttp@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.NativeHttp@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.NPipe",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.NPipe@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.NPipe@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.Unix",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.Unix@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.Unix@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Docker.DotNet.Enhanced.X509",
+      "version": "4.3.3",
+      "bom-ref": "pkg:nuget/Docker.DotNet.Enhanced.X509@4.3.3",
+      "purl": "pkg:nuget/Docker.DotNet.Enhanced.X509@4.3.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "HtmlSanitizer",
+      "version": "11.0.90",
+      "bom-ref": "pkg:nuget/HtmlSanitizer@11.0.90",
+      "purl": "pkg:nuget/HtmlSanitizer@11.0.90",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.Catalog/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Humanizer.Core",
+      "version": "3.0.10",
+      "bom-ref": "pkg:nuget/Humanizer.Core@3.0.10",
+      "purl": "pkg:nuget/Humanizer.Core@3.0.10",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.ApplicationInsights",
+      "version": "2.23.0",
+      "bom-ref": "pkg:nuget/Microsoft.ApplicationInsights@2.23.0",
+      "purl": "pkg:nuget/Microsoft.ApplicationInsights@2.23.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.App.Internal.Assets",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.App.Internal.Assets@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.App.Internal.Assets@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.Catalog/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Authorization",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Authorization@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Authorization@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Authorization",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Authorization@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Authorization@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Analyzers",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Analyzers@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Analyzers@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Analyzers",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Analyzers@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Analyzers@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Authorization",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Authorization@10.0.13",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Authorization@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Authorization",
+      "version": "11.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Authorization@11.0.0",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Authorization@11.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Forms",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Forms@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Forms@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Forms",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Forms@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Forms@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Gateway",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Gateway@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Gateway@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Web",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Web@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Web@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.Web",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.Web@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.Web@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebAssembly",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly@10.0.13",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebAssembly",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebAssembly.Authentication",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Authentication@10.0.13",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Authentication@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebAssembly.Authentication",
+      "version": "11.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Authentication@11.0.0",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Authentication@11.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebAssembly.Server",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Server@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebAssembly.Server@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebView",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebView@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebView@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Components.WebView.Maui",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Components.WebView.Maui@11.0.20",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Components.WebView.Maui@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Cryptography.Internal",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Cryptography.Internal@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Cryptography.Internal@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Cryptography.Internal",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Cryptography.Internal@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Cryptography.Internal@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Cryptography.KeyDerivation",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Cryptography.KeyDerivation@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Cryptography.KeyDerivation@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Cryptography.KeyDerivation",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Cryptography.KeyDerivation@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Cryptography.KeyDerivation@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Metadata",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Metadata@10.0.16",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Metadata@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Metadata",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Metadata@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Metadata@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.Mvc.Testing",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.Mvc.Testing@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.Mvc.Testing@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.AspNetCore.TestHost",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.AspNetCore.TestHost@11.0.1",
+      "purl": "pkg:nuget/Microsoft.AspNetCore.TestHost@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Bcl.AsyncInterfaces",
+      "version": "6.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@6.0.0",
+      "purl": "pkg:nuget/Microsoft.Bcl.AsyncInterfaces@6.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Build.Framework",
+      "version": "18.9.6",
+      "bom-ref": "pkg:nuget/Microsoft.Build.Framework@18.9.6",
+      "purl": "pkg:nuget/Microsoft.Build.Framework@18.9.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "3.11.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@3.11.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@3.11.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;eng/LyraEuropa.Analyzers/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "5.9.0-1.26328.17",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0-1.26328.17",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0-1.26328.17",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Common",
+      "version": "5.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.0.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Common",
+      "version": "5.12.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.12.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.12.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;eng/LyraEuropa.Analyzers/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Common",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Common@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.0.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.12.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.12.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.12.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;eng/LyraEuropa.Analyzers/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.CSharp@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Workspaces@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.CSharp.Workspaces@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Workspaces.Common",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.Common@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.Common@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+      "version": "5.9.0",
+      "bom-ref": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.MSBuild@5.9.0",
+      "purl": "pkg:nuget/Microsoft.CodeAnalysis.Workspaces.MSBuild@5.9.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.EntityFrameworkCore",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.EntityFrameworkCore@11.0.1",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.EntityFrameworkCore.Abstractions",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@11.0.1",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.Abstractions@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.EntityFrameworkCore.Analyzers",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@11.0.1",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.Analyzers@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.EntityFrameworkCore.Design",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.EntityFrameworkCore.Design@11.0.1",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.Design@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.EntityFrameworkCore.Relational",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@11.0.1",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.Relational@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Caching.Abstractions",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.13",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Abstractions@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Caching.Memory",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Caching.Memory@10.0.13",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Memory@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Caching.Memory",
+      "version": "11.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Caching.Memory@11.0.0",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Memory@11.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Caching.Memory",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Caching.Memory@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Caching.Memory@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.Abstractions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.Binder",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.Binder",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.Binder@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.CommandLine",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.CommandLine@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.CommandLine@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.EnvironmentVariables@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.EnvironmentVariables@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.FileExtensions",
+      "version": "10.0.14",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@10.0.14",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@10.0.14",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.FileExtensions",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.FileExtensions@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.Json",
+      "version": "10.0.14",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.Json@10.0.14",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.Json@10.0.14",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.Json",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.Json@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.Json@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Configuration.UserSecrets",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Configuration.UserSecrets@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Configuration.UserSecrets@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.DependencyModel",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.DependencyModel@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.DependencyModel@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics.Abstractions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics.HealthChecks",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileProviders.Abstractions",
+      "version": "10.0.14",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.14",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Abstractions@10.0.14",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileProviders.Composite",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileProviders.Composite@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Composite@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileProviders.Embedded",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileProviders.Embedded@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Embedded@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileProviders.Physical",
+      "version": "10.0.14",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@10.0.14",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@10.0.14",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileProviders.Physical",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileProviders.Physical@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileSystemGlobbing",
+      "version": "10.0.14",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.14",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@10.0.14",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.FileSystemGlobbing",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.FileSystemGlobbing@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Hosting",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Hosting@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Hosting@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Identity.Core",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Identity.Core@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Identity.Core@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Identity.Core",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Identity.Core@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Identity.Core@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Localization",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Localization@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Localization@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Localization",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Localization@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Localization@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Localization.Abstractions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Localization.Abstractions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Localization.Abstractions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Localization.Abstractions",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Localization.Abstractions@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Localization.Abstractions@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.Configuration",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Configuration@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.Configuration@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.Console",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Console@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.Console@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.Debug",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.Debug@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.Debug@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.EventLog",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.EventLog@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.EventLog@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Logging.EventSource",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Logging.EventSource@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Logging.EventSource@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Options",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Options@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Options@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Primitives",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Primitives@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Validation",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Validation@10.0.16",
+      "purl": "pkg:nuget/Microsoft.Extensions.Validation@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Extensions.Validation",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.Extensions.Validation@11.0.1",
+      "purl": "pkg:nuget/Microsoft.Extensions.Validation@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Graphics.Win2D",
+      "version": "1.4.0",
+      "bom-ref": "pkg:nuget/Microsoft.Graphics.Win2D@1.4.0",
+      "purl": "pkg:nuget/Microsoft.Graphics.Win2D@1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "http://www.microsoft.com/web/webpi/eula/eula_win2d_10012014.htm",
+            "url": "http://www.microsoft.com/web/webpi/eula/eula_win2d_10012014.htm"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "url"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.IO.RecyclableMemoryStream",
+      "version": "3.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.IO.RecyclableMemoryStream@3.0.1",
+      "purl": "pkg:nuget/Microsoft.IO.RecyclableMemoryStream@3.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.JSInterop",
+      "version": "10.0.16",
+      "bom-ref": "pkg:nuget/Microsoft.JSInterop@10.0.16",
+      "purl": "pkg:nuget/Microsoft.JSInterop@10.0.16",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.JSInterop",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.JSInterop@11.0.1",
+      "purl": "pkg:nuget/Microsoft.JSInterop@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.PublicApiGuard/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;src/LyraEuropa.Blazor/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.JSInterop.WebAssembly",
+      "version": "10.0.13",
+      "bom-ref": "pkg:nuget/Microsoft.JSInterop.WebAssembly@10.0.13",
+      "purl": "pkg:nuget/Microsoft.JSInterop.WebAssembly@10.0.13",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.JSInterop.WebAssembly",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.JSInterop.WebAssembly@11.0.1",
+      "purl": "pkg:nuget/Microsoft.JSInterop.WebAssembly@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Controls",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Controls@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Controls@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Controls.Build.Tasks",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Controls.Build.Tasks@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Controls.Build.Tasks@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Controls.Core",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Controls.Core@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Controls.Core@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Controls.Xaml",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Controls.Xaml@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Controls.Xaml@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Core",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Core@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Core@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Essentials",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Essentials@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Essentials@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Graphics",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Graphics@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Graphics@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Graphics.Win2D.WinUI.Desktop@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Graphics.Win2D.WinUI.Desktop@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Maui.Resizetizer",
+      "version": "11.0.20",
+      "bom-ref": "pkg:nuget/Microsoft.Maui.Resizetizer@11.0.20",
+      "purl": "pkg:nuget/Microsoft.Maui.Resizetizer@11.0.20",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.NET.ILLink.Tasks",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.NET.ILLink.Tasks@11.0.1",
+      "purl": "pkg:nuget/Microsoft.NET.ILLink.Tasks@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.NET.Sdk.WebAssembly.Pack",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/Microsoft.NET.Sdk.WebAssembly.Pack@11.0.1",
+      "purl": "pkg:nuget/Microsoft.NET.Sdk.WebAssembly.Pack@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json;samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json;site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.NET.StringTools",
+      "version": "18.9.6",
+      "bom-ref": "pkg:nuget/Microsoft.NET.StringTools@18.9.6",
+      "purl": "pkg:nuget/Microsoft.NET.StringTools@18.9.6",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.NETCore.Platforms",
+      "version": "1.1.0",
+      "bom-ref": "pkg:nuget/Microsoft.NETCore.Platforms@1.1.0",
+      "purl": "pkg:nuget/Microsoft.NETCore.Platforms@1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "http://go.microsoft.com/fwlink/?LinkId=329770",
+            "url": "http://go.microsoft.com/fwlink/?LinkId=329770"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "url"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json;src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Testing.Extensions.Telemetry",
+      "version": "2.5.3",
+      "bom-ref": "pkg:nuget/Microsoft.Testing.Extensions.Telemetry@2.5.3",
+      "purl": "pkg:nuget/Microsoft.Testing.Extensions.Telemetry@2.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Testing.Extensions.TrxReport",
+      "version": "2.5.3",
+      "bom-ref": "pkg:nuget/Microsoft.Testing.Extensions.TrxReport@2.5.3",
+      "purl": "pkg:nuget/Microsoft.Testing.Extensions.TrxReport@2.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+      "version": "2.5.3",
+      "bom-ref": "pkg:nuget/Microsoft.Testing.Extensions.TrxReport.Abstractions@2.5.3",
+      "purl": "pkg:nuget/Microsoft.Testing.Extensions.TrxReport.Abstractions@2.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Testing.Platform",
+      "version": "2.5.3",
+      "bom-ref": "pkg:nuget/Microsoft.Testing.Platform@2.5.3",
+      "purl": "pkg:nuget/Microsoft.Testing.Platform@2.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Testing.Platform.MSBuild",
+      "version": "2.5.3",
+      "bom-ref": "pkg:nuget/Microsoft.Testing.Platform.MSBuild@2.5.3",
+      "purl": "pkg:nuget/Microsoft.Testing.Platform.MSBuild@2.5.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.VisualStudio.SolutionPersistence",
+      "version": "1.0.52",
+      "bom-ref": "pkg:nuget/Microsoft.VisualStudio.SolutionPersistence@1.0.52",
+      "purl": "pkg:nuget/Microsoft.VisualStudio.SolutionPersistence@1.0.52",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Web.WebView2",
+      "version": "1.0.4370.26",
+      "bom-ref": "pkg:nuget/Microsoft.Web.WebView2@1.0.4370.26",
+      "purl": "pkg:nuget/Microsoft.Web.WebView2@1.0.4370.26",
+      "licenses": [
+        {
+          "license": {
+            "name": "LICENSE.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.Web.WebView2--1.0.4370.26--LICENSE.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Win32.Registry",
+      "version": "5.0.0",
+      "bom-ref": "pkg:nuget/Microsoft.Win32.Registry@5.0.0",
+      "purl": "pkg:nuget/Microsoft.Win32.Registry@5.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Windows.AI.MachineLearning",
+      "version": "2.1.74",
+      "bom-ref": "pkg:nuget/Microsoft.Windows.AI.MachineLearning@2.1.74",
+      "purl": "pkg:nuget/Microsoft.Windows.AI.MachineLearning@2.1.74",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.Windows.AI.MachineLearning--2.1.74--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "66395f8cb219087fae2bd025010bd9076b736c14f03b48f20295471c0c376814"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Windows.SDK.BuildTools",
+      "version": "10.0.28000.2705",
+      "bom-ref": "pkg:nuget/Microsoft.Windows.SDK.BuildTools@10.0.28000.2705",
+      "purl": "pkg:nuget/Microsoft.Windows.SDK.BuildTools@10.0.28000.2705",
+      "licenses": [
+        {
+          "license": {
+            "name": "https://aka.ms/WinSDKLicenseURL",
+            "url": "https://aka.ms/WinSDKLicenseURL"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "url"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Windows.SDK.BuildTools.MSIX",
+      "version": "1.7.251221100",
+      "bom-ref": "pkg:nuget/Microsoft.Windows.SDK.BuildTools.MSIX@1.7.251221100",
+      "purl": "pkg:nuget/Microsoft.Windows.SDK.BuildTools.MSIX@1.7.251221100",
+      "licenses": [
+        {
+          "license": {
+            "name": "sdk_license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.Windows.SDK.BuildTools.MSIX--1.7.251221100--sdk_license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "a7a5c7e7ff998558983d6aca2702117c328aeb0c6404d298cb275f5623c6fd13"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.Windows.SDK.BuildTools.WinApp",
+      "version": "0.7.1",
+      "bom-ref": "pkg:nuget/Microsoft.Windows.SDK.BuildTools.WinApp@0.7.1",
+      "purl": "pkg:nuget/Microsoft.Windows.SDK.BuildTools.WinApp@0.7.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK",
+      "version": "2.5.1",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK@2.5.1",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK@2.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK--2.5.1--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.AI",
+      "version": "2.5.5",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.AI@2.5.5",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.AI@2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.AI--2.5.5--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.Base",
+      "version": "2.0.4",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.Base@2.0.4",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.Base@2.0.4",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Base--2.0.4--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.DWrite",
+      "version": "2.1.0",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.DWrite@2.1.0",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.DWrite@2.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.DWrite--2.1.0--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.Foundation",
+      "version": "2.3.12",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.Foundation@2.3.12",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.Foundation@2.3.12",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Foundation--2.3.12--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.InteractiveExperiences",
+      "version": "2.1.9",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.InteractiveExperiences@2.1.9",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.InteractiveExperiences@2.1.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.InteractiveExperiences--2.1.9--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.ML",
+      "version": "2.1.94",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.ML@2.1.94",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.ML@2.1.94",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.ML--2.1.94--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "656aab74c15aa9f9964bcdcc993eb2755cbdb4822d5e0e3bc61d2e281897f758"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.Runtime",
+      "version": "2.5.1",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.Runtime@2.5.1",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.Runtime@2.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Runtime--2.5.1--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.Search",
+      "version": "2.5.5",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.Search@2.5.5",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.Search@2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Search--2.5.5--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.Widgets",
+      "version": "2.0.5",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.Widgets@2.0.5",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.Widgets@2.0.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Widgets--2.0.5--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Microsoft.WindowsAppSDK.WinUI",
+      "version": "2.3.9",
+      "bom-ref": "pkg:nuget/Microsoft.WindowsAppSDK.WinUI@2.3.9",
+      "purl": "pkg:nuget/Microsoft.WindowsAppSDK.WinUI@2.3.9",
+      "licenses": [
+        {
+          "license": {
+            "name": "license.txt"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "file"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/Microsoft.WindowsAppSDK.WinUI--2.3.9--license.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Mono.TextTemplating",
+      "version": "3.0.0",
+      "bom-ref": "pkg:nuget/Mono.TextTemplating@3.0.0",
+      "purl": "pkg:nuget/Mono.TextTemplating@3.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "NETStandard.Library",
+      "version": "2.0.3",
+      "bom-ref": "pkg:nuget/NETStandard.Library@2.0.3",
+      "purl": "pkg:nuget/NETStandard.Library@2.0.3",
+      "licenses": [
+        {
+          "license": {
+            "name": "https://github.com/dotnet/standard/blob/master/LICENSE.TXT",
+            "url": "https://github.com/dotnet/standard/blob/master/LICENSE.TXT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "url"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json;src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Npgsql",
+      "version": "11.0.0",
+      "bom-ref": "pkg:nuget/Npgsql@11.0.0",
+      "purl": "pkg:nuget/Npgsql@11.0.0",
+      "licenses": [
+        {
+          "expression": "PostgreSQL"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Npgsql.EntityFrameworkCore.PostgreSQL",
+      "version": "11.0.0",
+      "bom-ref": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@11.0.0",
+      "purl": "pkg:nuget/Npgsql.EntityFrameworkCore.PostgreSQL@11.0.0",
+      "licenses": [
+        {
+          "expression": "PostgreSQL"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "SharpZipLib",
+      "version": "1.4.2",
+      "bom-ref": "pkg:nuget/SharpZipLib@1.4.2",
+      "purl": "pkg:nuget/SharpZipLib@1.4.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "SSH.NET",
+      "version": "2026.0.0",
+      "bom-ref": "pkg:nuget/SSH.NET@2026.0.0",
+      "purl": "pkg:nuget/SSH.NET@2026.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Buffers",
+      "version": "4.6.0",
+      "bom-ref": "pkg:nuget/System.Buffers@4.6.0",
+      "purl": "pkg:nuget/System.Buffers@4.6.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Buffers",
+      "version": "4.6.1",
+      "bom-ref": "pkg:nuget/System.Buffers@4.6.1",
+      "purl": "pkg:nuget/System.Buffers@4.6.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.CodeDom",
+      "version": "6.0.0",
+      "bom-ref": "pkg:nuget/System.CodeDom@6.0.0",
+      "purl": "pkg:nuget/System.CodeDom@6.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Collections.Immutable",
+      "version": "10.0.10",
+      "bom-ref": "pkg:nuget/System.Collections.Immutable@10.0.10",
+      "purl": "pkg:nuget/System.Collections.Immutable@10.0.10",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Collections.Immutable",
+      "version": "9.0.0",
+      "bom-ref": "pkg:nuget/System.Collections.Immutable@9.0.0",
+      "purl": "pkg:nuget/System.Collections.Immutable@9.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition@10.0.1",
+      "purl": "pkg:nuget/System.Composition@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition.AttributedModel",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition.AttributedModel@10.0.1",
+      "purl": "pkg:nuget/System.Composition.AttributedModel@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition.Convention",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition.Convention@10.0.1",
+      "purl": "pkg:nuget/System.Composition.Convention@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition.Hosting",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition.Hosting@10.0.1",
+      "purl": "pkg:nuget/System.Composition.Hosting@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition.Runtime",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition.Runtime@10.0.1",
+      "purl": "pkg:nuget/System.Composition.Runtime@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Composition.TypedParts",
+      "version": "10.0.1",
+      "bom-ref": "pkg:nuget/System.Composition.TypedParts@10.0.1",
+      "purl": "pkg:nuget/System.Composition.TypedParts@10.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Diagnostics.EventLog",
+      "version": "11.0.1",
+      "bom-ref": "pkg:nuget/System.Diagnostics.EventLog@11.0.1",
+      "purl": "pkg:nuget/System.Diagnostics.EventLog@11.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Memory",
+      "version": "4.6.0",
+      "bom-ref": "pkg:nuget/System.Memory@4.6.0",
+      "purl": "pkg:nuget/System.Memory@4.6.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Memory",
+      "version": "4.6.3",
+      "bom-ref": "pkg:nuget/System.Memory@4.6.3",
+      "purl": "pkg:nuget/System.Memory@4.6.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Numerics.Tensors",
+      "version": "9.0.0",
+      "bom-ref": "pkg:nuget/System.Numerics.Tensors@9.0.0",
+      "purl": "pkg:nuget/System.Numerics.Tensors@9.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Numerics.Vectors",
+      "version": "4.6.0",
+      "bom-ref": "pkg:nuget/System.Numerics.Vectors@4.6.0",
+      "purl": "pkg:nuget/System.Numerics.Vectors@4.6.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Numerics.Vectors",
+      "version": "4.6.1",
+      "bom-ref": "pkg:nuget/System.Numerics.Vectors@4.6.1",
+      "purl": "pkg:nuget/System.Numerics.Vectors@4.6.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Reflection.Metadata",
+      "version": "10.0.10",
+      "bom-ref": "pkg:nuget/System.Reflection.Metadata@10.0.10",
+      "purl": "pkg:nuget/System.Reflection.Metadata@10.0.10",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Reflection.Metadata",
+      "version": "9.0.0",
+      "bom-ref": "pkg:nuget/System.Reflection.Metadata@9.0.0",
+      "purl": "pkg:nuget/System.Reflection.Metadata@9.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.0",
+      "bom-ref": "pkg:nuget/System.Runtime.CompilerServices.Unsafe@6.1.0",
+      "purl": "pkg:nuget/System.Runtime.CompilerServices.Unsafe@6.1.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.2",
+      "bom-ref": "pkg:nuget/System.Runtime.CompilerServices.Unsafe@6.1.2",
+      "purl": "pkg:nuget/System.Runtime.CompilerServices.Unsafe@6.1.2",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Security.AccessControl",
+      "version": "6.0.1",
+      "bom-ref": "pkg:nuget/System.Security.AccessControl@6.0.1",
+      "purl": "pkg:nuget/System.Security.AccessControl@6.0.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Text.Encoding.CodePages",
+      "version": "8.0.0",
+      "bom-ref": "pkg:nuget/System.Text.Encoding.CodePages@8.0.0",
+      "purl": "pkg:nuget/System.Text.Encoding.CodePages@8.0.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json;src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Threading.Tasks.Extensions",
+      "version": "4.6.0",
+      "bom-ref": "pkg:nuget/System.Threading.Tasks.Extensions@4.6.0",
+      "purl": "pkg:nuget/System.Threading.Tasks.Extensions@4.6.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "System.Threading.Tasks.Extensions",
+      "version": "4.6.3",
+      "bom-ref": "pkg:nuget/System.Threading.Tasks.Extensions@4.6.3",
+      "purl": "pkg:nuget/System.Threading.Tasks.Extensions@4.6.3",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Testcontainers",
+      "version": "4.17.0",
+      "bom-ref": "pkg:nuget/Testcontainers@4.17.0",
+      "purl": "pkg:nuget/Testcontainers@4.17.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "Testcontainers.PostgreSql",
+      "version": "4.17.0",
+      "bom-ref": "pkg:nuget/Testcontainers.PostgreSql@4.17.0",
+      "purl": "pkg:nuget/Testcontainers.PostgreSql@4.17.0",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.analyzers",
+      "version": "2.4.0",
+      "bom-ref": "pkg:nuget/xunit.analyzers@2.4.0",
+      "purl": "pkg:nuget/xunit.analyzers@2.4.0",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3@4.0.4",
+      "purl": "pkg:nuget/xunit.v3@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.assert",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.assert@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.assert@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.common",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.common@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.common@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.core.mtp-v2",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.core.mtp-v2@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.core.mtp-v2@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.extensibility.core",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.extensibility.core@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.extensibility.core@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.mtp-v2",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.mtp-v2@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.mtp-v2@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.runner.common",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.runner.common@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.runner.common@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "xunit.v3.runner.inproc.console",
+      "version": "4.0.4",
+      "bom-ref": "pkg:nuget/xunit.v3.runner.inproc.console@4.0.4",
+      "purl": "pkg:nuget/xunit.v3.runner.inproc.console@4.0.4",
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:lock-files",
+          "value": "eng/LyraEuropa.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json;tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "font-inter",
+      "version": "5.3.0",
+      "bom-ref": "pkg:generic/font-inter@5.3.0",
+      "purl": "pkg:generic/font-inter@5.3.0",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:origin",
+          "value": "vendored"
+        },
+        {
+          "name": "lyraeuropa:display-name",
+          "value": "Inter"
+        },
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/fontsource-inter--5.3.0--OFL.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+        },
+        {
+          "name": "lyraeuropa:vendored-files",
+          "value": "src/LyraEuropa.Blazor/wwwroot/fonts/inter-latin-wght-normal.woff2;src/LyraEuropa.Blazor/wwwroot/fonts/OFL-inter.txt"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "font-jetbrains-mono",
+      "version": "5.3.0",
+      "bom-ref": "pkg:generic/font-jetbrains-mono@5.3.0",
+      "purl": "pkg:generic/font-jetbrains-mono@5.3.0",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:origin",
+          "value": "vendored"
+        },
+        {
+          "name": "lyraeuropa:display-name",
+          "value": "JetBrains Mono"
+        },
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/fontsource-jetbrains-mono--5.3.0--OFL.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b"
+        },
+        {
+          "name": "lyraeuropa:vendored-files",
+          "value": "src/LyraEuropa.Blazor/wwwroot/fonts/jetbrains-mono-latin-wght-normal.woff2;src/LyraEuropa.Blazor/wwwroot/fonts/OFL-jetbrains-mono.txt"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "font-lexend",
+      "version": "5.3.0",
+      "bom-ref": "pkg:generic/font-lexend@5.3.0",
+      "purl": "pkg:generic/font-lexend@5.3.0",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:origin",
+          "value": "vendored"
+        },
+        {
+          "name": "lyraeuropa:display-name",
+          "value": "Lexend"
+        },
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/fontsource-lexend--5.3.0--OFL.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "cdfed8f91b0660b004befb744757918b7c7d40dc2201b6c6d0a86b2fab9408f8"
+        },
+        {
+          "name": "lyraeuropa:vendored-files",
+          "value": "src/LyraEuropa.Blazor/wwwroot/fonts/lexend-latin-wght-normal.woff2;src/LyraEuropa.Blazor/wwwroot/fonts/OFL-lexend.txt"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "font-source-serif-4",
+      "version": "5.3.0",
+      "bom-ref": "pkg:generic/font-source-serif-4@5.3.0",
+      "purl": "pkg:generic/font-source-serif-4@5.3.0",
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:origin",
+          "value": "vendored"
+        },
+        {
+          "name": "lyraeuropa:display-name",
+          "value": "Source Serif 4"
+        },
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/fontsource-source-serif-4--5.3.0--OFL.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "77bcb06906baede63adad41f870472cc78f36745bfdc88cd28c6823763bb537e"
+        },
+        {
+          "name": "lyraeuropa:vendored-files",
+          "value": "src/LyraEuropa.Blazor/wwwroot/fonts/source-serif-4-latin-wght-normal.woff2;src/LyraEuropa.Blazor/wwwroot/fonts/OFL-source-serif-4.txt"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "name": "phosphor-icons",
+      "version": "2.1.1",
+      "bom-ref": "pkg:generic/phosphor-icons@2.1.1",
+      "purl": "pkg:generic/phosphor-icons@2.1.1",
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "properties": [
+        {
+          "name": "lyraeuropa:origin",
+          "value": "vendored"
+        },
+        {
+          "name": "lyraeuropa:display-name",
+          "value": "Phosphor Icons"
+        },
+        {
+          "name": "lyraeuropa:license-kind",
+          "value": "expression"
+        },
+        {
+          "name": "lyraeuropa:license-file",
+          "value": "docs/third-party-licenses/phosphor-icons--2.1.1--LICENSE.txt"
+        },
+        {
+          "name": "lyraeuropa:license-file-sha256",
+          "value": "b5b1f1da112d18ea2147decfd48ddc1bf2b5aeb6c265381579340e95b15a2bb2"
+        },
+        {
+          "name": "lyraeuropa:vendored-files",
+          "value": "src/LyraEuropa.Blazor/Internal/PhosphorIconGlyphs.cs;src/LyraEuropa.Blazor/Internal/PhosphorIcons.txt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3134 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "packages.lock.json",
+  "packages": [
+    {
+      "id": "AngleSharp",
+      "version": "1.11.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.Catalog/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "AngleSharp.Css",
+      "version": "1.6.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.Catalog/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "AngleSharp.Diffing",
+      "version": "1.1.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "BouncyCastle.Cryptography",
+      "version": "2.7.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "bunit",
+      "version": "2.15.2",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "coverlet.MTP",
+      "version": "10.1.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.Handler.Abstractions",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.LegacyHttp",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.NativeHttp",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.NPipe",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.Unix",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Docker.DotNet.Enhanced.X509",
+      "version": "4.3.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "HtmlSanitizer",
+      "version": "11.0.90",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.Catalog/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Humanizer.Core",
+      "version": "3.0.10",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.ApplicationInsights",
+      "version": "2.23.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.App.Internal.Assets",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.Catalog/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Authorization",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Authorization",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Analyzers",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Analyzers",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Authorization",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Authorization",
+      "version": "11.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Forms",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Forms",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Gateway",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Web",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.Web",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebAssembly",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebAssembly",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebAssembly.Authentication",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebAssembly.Authentication",
+      "version": "11.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebAssembly.Server",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebView",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Components.WebView.Maui",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Cryptography.Internal",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Cryptography.Internal",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Cryptography.KeyDerivation",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Cryptography.KeyDerivation",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Metadata",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Metadata",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.Mvc.Testing",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.AspNetCore.TestHost",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Bcl.AsyncInterfaces",
+      "version": "6.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Build.Framework",
+      "version": "18.9.6",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "3.11.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Analyzers",
+      "version": "5.9.0-1.26328.17",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Common",
+      "version": "5.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Common",
+      "version": "5.12.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Common",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.12.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.CSharp",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.CSharp.Workspaces",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Workspaces.Common",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.CodeAnalysis.Workspaces.MSBuild",
+      "version": "5.9.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.EntityFrameworkCore",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.EntityFrameworkCore.Abstractions",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.EntityFrameworkCore.Analyzers",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.EntityFrameworkCore.Design",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.EntityFrameworkCore.Relational",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Abstractions",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "version": "11.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Caching.Memory",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.Abstractions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.Binder",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.Binder",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.CommandLine",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.EnvironmentVariables",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.FileExtensions",
+      "version": "10.0.14",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.FileExtensions",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.Json",
+      "version": "10.0.14",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.Json",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Configuration.UserSecrets",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.DependencyInjection",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.DependencyInjection",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.DependencyModel",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics.Abstractions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics.HealthChecks",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileProviders.Abstractions",
+      "version": "10.0.14",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileProviders.Composite",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileProviders.Embedded",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileProviders.Physical",
+      "version": "10.0.14",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileProviders.Physical",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileSystemGlobbing",
+      "version": "10.0.14",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.FileSystemGlobbing",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Hosting",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Identity.Core",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Identity.Core",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Localization",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Localization",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Localization.Abstractions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Localization.Abstractions",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.Abstractions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.Configuration",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.Console",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.Debug",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.EventLog",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Logging.EventSource",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Options",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Options.ConfigurationExtensions",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Primitives",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Validation",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Extensions.Validation",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Graphics.Win2D",
+      "version": "1.4.0",
+      "license": {
+        "kind": "url",
+        "value": "http://www.microsoft.com/web/webpi/eula/eula_win2d_10012014.htm",
+        "url": "http://www.microsoft.com/web/webpi/eula/eula_win2d_10012014.htm",
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.IO.RecyclableMemoryStream",
+      "version": "3.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.JSInterop",
+      "version": "10.0.16",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.JSInterop",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.PublicApiGuard/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase.Examples/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "src/LyraEuropa.Blazor/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.JSInterop.WebAssembly",
+      "version": "10.0.13",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.JSInterop.WebAssembly",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.AutoSmoke/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Controls",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Controls.Build.Tasks",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Controls.Core",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Controls.Xaml",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Core",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Essentials",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Graphics",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Maui.Resizetizer",
+      "version": "11.0.20",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.NET.ILLink.Tasks",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.NET.Sdk.WebAssembly.Pack",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.AutoSmoke.Client/packages.lock.json",
+        "samples/LyraEuropa.Blazor.WasmSmoke/packages.lock.json",
+        "site/LyraEuropa.Blazor.Showcase/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.NET.StringTools",
+      "version": "18.9.6",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.NETCore.Platforms",
+      "version": "1.1.0",
+      "license": {
+        "kind": "url",
+        "value": "http://go.microsoft.com/fwlink/?LinkId=329770",
+        "url": "http://go.microsoft.com/fwlink/?LinkId=329770",
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Testing.Extensions.Telemetry",
+      "version": "2.5.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Testing.Extensions.TrxReport",
+      "version": "2.5.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Testing.Extensions.TrxReport.Abstractions",
+      "version": "2.5.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Testing.Platform",
+      "version": "2.5.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Testing.Platform.MSBuild",
+      "version": "2.5.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.VisualStudio.SolutionPersistence",
+      "version": "1.0.52",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Web.WebView2",
+      "version": "1.0.4370.26",
+      "license": {
+        "kind": "file",
+        "value": "LICENSE.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.Web.WebView2--1.0.4370.26--LICENSE.txt",
+        "localFileSha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Win32.Registry",
+      "version": "5.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Windows.AI.MachineLearning",
+      "version": "2.1.74",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.Windows.AI.MachineLearning--2.1.74--license.txt",
+        "localFileSha256": "66395f8cb219087fae2bd025010bd9076b736c14f03b48f20295471c0c376814"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Windows.SDK.BuildTools",
+      "version": "10.0.28000.2705",
+      "license": {
+        "kind": "url",
+        "value": "https://aka.ms/WinSDKLicenseURL",
+        "url": "https://aka.ms/WinSDKLicenseURL",
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Windows.SDK.BuildTools.MSIX",
+      "version": "1.7.251221100",
+      "license": {
+        "kind": "file",
+        "value": "sdk_license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.Windows.SDK.BuildTools.MSIX--1.7.251221100--sdk_license.txt",
+        "localFileSha256": "a7a5c7e7ff998558983d6aca2702117c328aeb0c6404d298cb275f5623c6fd13"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.Windows.SDK.BuildTools.WinApp",
+      "version": "0.7.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK",
+      "version": "2.5.1",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK--2.5.1--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.AI",
+      "version": "2.5.5",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.AI--2.5.5--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.Base",
+      "version": "2.0.4",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Base--2.0.4--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.DWrite",
+      "version": "2.1.0",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.DWrite--2.1.0--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.Foundation",
+      "version": "2.3.12",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Foundation--2.3.12--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.InteractiveExperiences",
+      "version": "2.1.9",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.InteractiveExperiences--2.1.9--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.ML",
+      "version": "2.1.94",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.ML--2.1.94--license.txt",
+        "localFileSha256": "656aab74c15aa9f9964bcdcc993eb2755cbdb4822d5e0e3bc61d2e281897f758"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.Runtime",
+      "version": "2.5.1",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Runtime--2.5.1--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.Search",
+      "version": "2.5.5",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Search--2.5.5--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.Widgets",
+      "version": "2.0.5",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.Widgets--2.0.5--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Microsoft.WindowsAppSDK.WinUI",
+      "version": "2.3.9",
+      "license": {
+        "kind": "file",
+        "value": "license.txt",
+        "url": null,
+        "localFile": "docs/third-party-licenses/Microsoft.WindowsAppSDK.WinUI--2.3.9--license.txt",
+        "localFileSha256": "5b11e6347756e40fe0274bc08c97f89201b94f0d50181a09a00f1f4740840501"
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Mono.TextTemplating",
+      "version": "3.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "NETStandard.Library",
+      "version": "2.0.3",
+      "license": {
+        "kind": "url",
+        "value": "https://github.com/dotnet/standard/blob/master/LICENSE.TXT",
+        "url": "https://github.com/dotnet/standard/blob/master/LICENSE.TXT",
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Npgsql",
+      "version": "11.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "PostgreSQL",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Npgsql.EntityFrameworkCore.PostgreSQL",
+      "version": "11.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "PostgreSQL",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "SharpZipLib",
+      "version": "1.4.2",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "SSH.NET",
+      "version": "2026.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Buffers",
+      "version": "4.6.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Buffers",
+      "version": "4.6.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.CodeDom",
+      "version": "6.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Collections.Immutable",
+      "version": "10.0.10",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Collections.Immutable",
+      "version": "9.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition.AttributedModel",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition.Convention",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition.Hosting",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition.Runtime",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Composition.TypedParts",
+      "version": "10.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "site/LyraEuropa.Blazor.Showcase.Back/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Diagnostics.EventLog",
+      "version": "11.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Memory",
+      "version": "4.6.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Memory",
+      "version": "4.6.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Numerics.Tensors",
+      "version": "9.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Numerics.Vectors",
+      "version": "4.6.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Numerics.Vectors",
+      "version": "4.6.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Reflection.Metadata",
+      "version": "10.0.10",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Reflection.Metadata",
+      "version": "9.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Runtime.CompilerServices.Unsafe",
+      "version": "6.1.2",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Security.AccessControl",
+      "version": "6.0.1",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Text.Encoding.CodePages",
+      "version": "8.0.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json",
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Threading.Tasks.Extensions",
+      "version": "4.6.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "src/LyraEuropa.Blazor.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "System.Threading.Tasks.Extensions",
+      "version": "4.6.3",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Testcontainers",
+      "version": "4.17.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "Testcontainers.PostgreSql",
+      "version": "4.17.0",
+      "license": {
+        "kind": "expression",
+        "value": "MIT",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.analyzers",
+      "version": "2.4.0",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.assert",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.common",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.core.mtp-v2",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.extensibility.core",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.mtp-v2",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.runner.common",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    },
+    {
+      "id": "xunit.v3.runner.inproc.console",
+      "version": "4.0.4",
+      "license": {
+        "kind": "expression",
+        "value": "Apache-2.0",
+        "url": null,
+        "localFile": null,
+        "localFileSha256": null
+      },
+      "lockFiles": [
+        "eng/LyraEuropa.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Analyzers.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Showcase.Back.Tests/packages.lock.json",
+        "tests/LyraEuropa.Blazor.Tests/packages.lock.json"
+      ]
+    }
+  ]
+}

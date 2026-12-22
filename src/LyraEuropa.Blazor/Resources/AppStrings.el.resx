@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>Η μεταφόρτωση απέτυχε.</value></data>
+  <data name="Today" xml:space="preserve"><value>Σήμερα</value></data>
+  <data name="Retry" xml:space="preserve"><value>Νέα προσπάθεια</value></data>
+  <data name="Loading" xml:space="preserve"><value>Φόρτωση…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Φωτεινό</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Σκοτεινό</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Σύστημα</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Μενού εφαρμογής</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Γλώσσα</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Ρόλος</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Ρυθμίσεις</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Αποσύνδεση</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Αναπτύχθηκε στις {0}, {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Εναλλαγή στην επόμενη λειτουργία</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Λειτουργία</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Αυτό το θέμα είναι πάντα σκοτεινό</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Θέμα</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Παλέτα</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Γραμματοσειρά</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Μέγεθος</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Πυκνότητα</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Πλάτος</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>Στο κέντρο</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Πλήρες πλάτος</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Κίνηση</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Φόντο</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Κανένα</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Στοιχεία ελέγχου</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Προεπιλογή</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Τυχαία</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Τυχαία επιλογή θέματος, παλέτας, γραμματοσειράς και φόντου</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Εφαρμογή</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Επαναφορά</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Επαναφορά όλων</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>προεπιλογή</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Μείωση μεγέθους κειμένου</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Αύξηση μεγέθους κειμένου</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Μείωση μεγέθους στοιχείων ελέγχου</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Αύξηση μεγέθους στοιχείων ελέγχου</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Στυλ</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Κείμενο</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Διάταξη</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Θέμα και μεγέθη</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Θέμα, παλέτα και μεγέθη</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Κείμενο {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Κείμενο {1} · {2} · Στοιχεία ελέγχου {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Συμπαγής</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Άνετη</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Ευρύχωρη</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Μετρητής</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Κατηγορία</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Τιμή</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>Σειρά {0}</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>Η αναζήτηση απέτυχε. Τροποποιήστε την καταχώριση για να δοκιμάσετε ξανά.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>1 διαθέσιμο αποτέλεσμα.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>{0, plural, one {# διαθέσιμο αποτέλεσμα.} other {# διαθέσιμα αποτελέσματα.}}</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Επιλέχθηκε: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Η τιμή αυτόματης συμπλήρωσης δεν είναι έγκυρη.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Διαδρομή πλοήγησης</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>Η τιμή του πλαισίου ελέγχου δεν είναι έγκυρη.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>Η λίστα πλαισίων ελέγχου δεν είναι έγκυρη.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>Το χρώμα πρέπει να έχει τη μορφή #RRGGBB.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Ειδοποιήσεις</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Μενού περιβάλλοντος</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>Η φόρτωση του πλέγματος απέτυχε.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Λεπτομέρειες</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Επιλογή</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>Αλλαγή μεγέθους {0}</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Επεξεργασία</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>Φιλτράρισμα {0}</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Δεν υπάρχουν δεδομένα.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Κανένα αποτέλεσμα δεν ταιριάζει με τα φίλτρα.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Τιμή</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Φιλτράρισμα</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Τελεστής φίλτρου για {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>Δεύτερος τελεστής φίλτρου για {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>Δεύτερη τιμή φίλτρου για {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Λογικός τελεστής για {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Εφαρμογή</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Απαλοιφή</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Εμφάνιση περισσότερων</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Εμφάνιση λιγότερων</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>Από</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Έως</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>Φιλτράρισμα {0} ανά περίοδο</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Περιέχει</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Δεν περιέχει</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Ίσο με</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Διάφορο από</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Ξεκινά με</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Τελειώνει σε</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Μεγαλύτερο από</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Μεγαλύτερο ή ίσο με</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Μικρότερο από</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Μικρότερο ή ίσο με</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>Χωρίς τιμή</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>Με τιμή</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>Είναι κενό</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Δεν είναι κενό</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>Και</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Ή</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Ενεργές ομαδοποιήσεις</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Καμία ομαδοποίηση.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Ομαδοποίηση κατά {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>Επεξεργασία: {0}</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Κατάργηση ομαδοποίησης {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Ανάπτυξη ή σύμπτυξη όλων των γραμμών</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Ανάπτυξη όλων των ομάδων</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Σύμπτυξη όλων των ομάδων</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Αποδέσμευση σταθερών στηλών</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Εκ νέου σταθεροποίηση στηλών</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>Πρώτη σελίδα</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>Τελευταία σελίδα</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Γραμμές ανά σελίδα</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0} έως {1} από {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Φόρτωση γραμμών…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Σύμπτυξη γραμμής</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Ανάπτυξη γραμμής</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Επιλογή γραμμής</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Επιλογή όλων των εμφανιζόμενων γραμμών</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Υπολογιστικό φύλλο</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Γραμμή</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Προσθήκη γραμμής</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Στήλη</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Προσθήκη στήλης</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Ενεργό κελί</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>Περιεχόμενο του κελιού {0}</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>Κελί {0}</value></data>
+  <data name="Save" xml:space="preserve"><value>Αποθήκευση</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Ακύρωση</value></data>
+  <data name="Edit" xml:space="preserve"><value>Επεξεργασία</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>Η φόρτωση απέτυχε.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Δεν υπάρχουν στοιχεία.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>Η ημερομηνία που καταχωρίσατε δεν είναι έγκυρη.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>Η ημερομηνία και η ώρα που καταχωρίσατε δεν είναι έγκυρες.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Επιλογή ημερομηνίας</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Σήμερα</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Απαλοιφή</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>Προηγούμενος μήνας</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>Επόμενος μήνας</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Επιλογή ώρας</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Επιλογή ημερομηνίας και ώρας</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Τώρα</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Επιβεβαίωση</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Ώρες</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Λεπτά</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Δευτερόλεπτα</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>ώ</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>λ</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>δ</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>Η ώρα που καταχωρίσατε δεν είναι έγκυρη.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>η</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>μ</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>ε</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>ω</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>λ</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>δ</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Προβολή ημέρας</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Τέλος παραθύρου διαλόγου</value></data>
+  <data name="Close" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Αρχή παραθύρου διαλόγου</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Επιλέξτε</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Η επιλογή δεν είναι έγκυρη για {0}.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>Πρόγραμμα επεξεργασίας HTML</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Εργαλεία μορφοποίησης</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Ενέργειες προγράμματος επεξεργασίας</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Αναζήτηση διορθώσεων…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Καμία πρόταση</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Παράβλεψη</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Παράβλεψη όλων</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Προσθήκη στο λεξικό</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Πεζά-κεφαλαία</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>ΚΕΦΑΛΑΙΑ</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>πεζά</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Κεφαλαίο Πρώτο Γράμμα</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Ειδικός χαρακτήρας</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Αναζήτηση χαρακτήρα</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Κανένας χαρακτήρας δεν ταιριάζει.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Ειδικοί χαρακτήρες</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Κεφαλαία</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>Εισαγωγή {0}</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Συνήθεις</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Νομίσματα</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Βέλη</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Μαθηματικά</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Ελληνικά</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Νομικά</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Εισαγωγή πίνακα</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>Αρχείο {0}, έως 100 γραμμές και 50 στήλες.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>Το αρχείο υπερβαίνει τα όρια: διατηρείται μόνο η αρχή του.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>Πρώτη γραμμή ως κεφαλίδα</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Εισαγωγή</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Προεπισκόπηση πίνακα</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>{0, plural, one {# γραμμή} other {# γραμμές}}, {1, plural, one {# στήλη} other {# στήλες}}</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η ανάγνωση του αρχείου.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>Το αρχείο δεν περιέχει καμία γραμμή.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Αυτός ο τύπος αρχείου δεν υποστηρίζεται.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Εμφάνιση μπλοκ</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Επισήμανση</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Πνευματικά δικαιώματα</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Σήμα κατατεθέν</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Εμπορικό σήμα</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Σύμβολο ενότητας</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Σύμβολο παραγράφου</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Οβελός</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Διπλός οβελός</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Κουκκίδα</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Αποσιωπητικά</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Μεσαία παύλα</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Μακριά παύλα</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Γωνιώδες εισαγωγικό ανοίγματος</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Γωνιώδες εισαγωγικό κλεισίματος</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Μονό γωνιώδες εισαγωγικό ανοίγματος</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Μονό γωνιώδες εισαγωγικό κλεισίματος</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Αριστερό μονό εισαγωγικό</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Δεξί μονό εισαγωγικό</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Αριστερό διπλό εισαγωγικό</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Δεξί διπλό εισαγωγικό</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Μοίρα</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Συν πλην</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Πολλαπλασιασμός</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Διαίρεση</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Αδιάσπαστο κενό</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Ευρώ</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Λίρα στερλίνα</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Γιεν</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Σεντ</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Ρούβλι</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Ρουπία</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Γουόν</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Σέκελ</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Πέσο</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Τουρκική λίρα</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Βέλος αριστερά</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Βέλος δεξιά</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Βέλος πάνω</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Βέλος κάτω</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Βέλος αριστερά-δεξιά</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Βέλος πάνω-κάτω</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Διπλό βέλος αριστερά</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Διπλό βέλος δεξιά</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Διπλό βέλος πάνω</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Διπλό βέλος κάτω</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Αλλαγή γραμμής</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Αριστερόστροφο βέλος</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Για κάθε</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>Υπάρχει</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Κενό σύνολο</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Ανήκει σε</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Δεν ανήκει σε</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Υποσύνολο του</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Υπερσύνολο του</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Ένωση</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Τομή</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Λογικό ΚΑΙ</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Λογικό Ή</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Άρνηση</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Περίπου ίσο</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Διάφορο</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Μικρότερο ή ίσο</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Μεγαλύτερο ή ίσο</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Άπειρο</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Τετραγωνική ρίζα</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Άθροισμα</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Γινόμενο</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Μερική παράγωγος</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Ολοκλήρωμα</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Άλφα</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Βήτα</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Γάμμα</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Δέλτα</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Έψιλον</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Ζήτα</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Ήτα</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Θήτα</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Γιώτα</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Κάππα</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Λάμδα</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>Μι</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Νι</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Ξι</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Πι</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Ρο</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Σίγμα</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Ταυ</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Ύψιλον</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Φι</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Χι</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Ψι</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Ωμέγα</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Αριθμός</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Έντονα</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Πλάγια</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Δείκτης</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Εκθέτης</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Αύξηση εσοχής</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Μείωση εσοχής</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Αναίρεση</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Επανάληψη</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Προεπισκόπηση περιεχομένου</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Υπόμνημα</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Εμφανιζόμενο εύρος</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>Αρχή του εύρους</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>Τέλος του εύρους</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>Η επιλογή λίστας δεν είναι έγκυρη.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Σύνδεση</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Κόμβος</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Ο κόμβος {0} προστέθηκε.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Διαγραμμένοι κόμβοι: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Δημιουργήθηκε διπλότυπο του κόμβου {0}.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>Ο χάρτης αναδιοργανώθηκε.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Συμπληρώθηκε ο μέγιστος αριθμός κόμβων.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>Η δημιουργία σύνδεσης ακυρώθηκε.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Η σύνδεση διαγράφηκε.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Επιλέχθηκε σύνδεση.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Δημιουργήθηκε σύνδεση από {0} προς {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Επιλεγμένοι κόμβοι: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Καμία επιλογή.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Η αλλαγή επαναλήφθηκε.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, συνδέσεις: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Η αλλαγή αναιρέθηκε.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Ζουμ {0}%.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Αναδιοργάνωση</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Έντονα</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Νοητικός χάρτης</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Κεντράρισμα</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Μπλε</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Γκρι</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Πράσινο</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Λουλακί</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Πορτοκαλί</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Ροζ</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Μωβ</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Κόκκινο</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Γαλαζοπράσινο</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Λευκό</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Κίτρινο</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Διπλότυπο</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Προσαρμογή</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Μέγεθος γραμματοσειράς</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Πλάγια</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Βέλη: μετάβαση μεταξύ κόμβων, Home: κεντρικός κόμβος, Shift+βέλη: μετακίνηση, Enter ή F2: μετονομασία, N: νέος κόμβος, D: διπλότυπο, C: κεντράρισμα, Delete: διαγραφή, + και -: ζουμ, 0: προσαρμογή, Ctrl+Z και Ctrl+Y: αναίρεση και επανάληψη, Shift+F10: μενού, Esc: κατάργηση επιλογής.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Βέλη: μετάβαση μεταξύ κόμβων, Home: κεντρικός κόμβος, C: κεντράρισμα, + και -: ζουμ, 0: προσαρμογή, Shift+F10: μενού, Esc: κατάργηση επιλογής.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Esc για ακύρωση</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Κάντε κλικ στον κόμβο προέλευσης</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Κάντε κλικ στον κόμβο προορισμού</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Ενέργειες χάρτη</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Νέος</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Χρώμα</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Ύψος</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Κείμενο</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Πλάτος</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, σημείωση: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Επιλέξτε έναν κόμβο για να επεξεργαστείτε τις ιδιότητές του.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Ιδιότητες κόμβου</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Μετονομασία κόμβου</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = αυτόματο μέγεθος</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Ενέργειες νοητικού χάρτη</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Προβολή μήνα</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>Η πολλαπλή επιλογή δεν είναι έγκυρη.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Όλα</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>Επιλεγμένα: {0}</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Κατάργηση επιλογής</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Αναζήτηση</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Κανένα αποτέλεσμα</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Απόρριψη ειδοποίησης</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Εμφάνιση όλων</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Σύμπτυξη</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Άνοιγμα αρχείου καταγραφής</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Απροσδιόριστη κατάσταση</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>Η τιμή που καταχωρίσατε δεν είναι έγκυρη.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>Η τιμή που καταχωρίσατε δεν είναι έγκυρη για {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Σελιδοποίηση</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>Προηγούμενη σελίδα</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>Σελίδα {0} από {1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>Επόμενη σελίδα</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Πλοήγηση</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>Ανάπτυξη ή σύμπτυξη {0}</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Φιλτράρισμα μενού</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Κανένα στοιχείο δεν ταιριάζει.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Εμφάνιση κωδικού πρόσβασης</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Απόκρυψη κωδικού πρόσβασης</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Ισχύς κωδικού πρόσβασης</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Αδύναμος</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Μέτριος</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Καλός</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Ισχυρός</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Κριτήρια που πληρούνται: {0} από {1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>Τουλάχιστον {0, plural, one {# χαρακτήρας} other {# χαρακτήρες}}</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Τουλάχιστον ένα κεφαλαίο γράμμα</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Τουλάχιστον ένα πεζό γράμμα</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Τουλάχιστον ένα ψηφίο</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Τουλάχιστον ένας μη αλφαριθμητικός χαρακτήρας</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>πληρούται</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>δεν πληρούται</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Μενού προφίλ</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Πρόοδος</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>Σε εξέλιξη</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Αρχική</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Λογότυπο</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>Η επιλογή κουμπιού επιλογής δεν είναι έγκυρη.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>Αυτό το πεδίο είναι υποχρεωτικό.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>Αυτό το πεδίο δεν περιέχει έγκυρη διεύθυνση e-mail.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>Αυτό το πεδίο πρέπει να περιέχει τουλάχιστον {0, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>Αυτό το πεδίο πρέπει να περιέχει το πολύ {0, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>Αυτό το πεδίο πρέπει να περιέχει από {0} έως {1, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>Αυτό το πεδίο πρέπει να περιέχει ακριβώς {0, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>Προηγούμενη περίοδος</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>Επόμενη περίοδος</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>Προηγούμενη ημέρα</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>Επόμενη ημέρα</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>Προηγούμενη εβδομάδα</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>Επόμενη εβδομάδα</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>Προηγούμενος μήνας</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>Επόμενος μήνας</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Προβολή ημερολογίου</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Ημέρα</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Εβδομάδα</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Μήνας</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>Δεν ήταν δυνατή η φόρτωση του ημερολογίου.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Ώρα</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>Μετακίνηση {0}</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Τοποθέτηση εδώ: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Τοποθέτηση εδώ</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Αφήστε για να μετακινήσετε το {0} στις {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Νέο ραντεβού: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Ακύρωση μετακίνησης</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>Το {0} επιλέχθηκε: διαλέξτε τη νέα του θέση, Esc για ακύρωση.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>Το {0} παραμένει στη θέση του.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Επικαλύπτεται με {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>Το {0} μετακινήθηκε. Νέα ώρα: {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>Η τμηματική επιλογή δεν είναι έγκυρη.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>Η επιλογή δεν είναι έγκυρη.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Βαθμολογία</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0} από {1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1} από {2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Πλοήγηση</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Κλείσιμο πλοήγησης</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Φόρτωση σε εξέλιξη</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Στοιχεία ελέγχου παραθύρου</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Ελαχιστοποίηση στην περιοχή ειδοποιήσεων</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Ελαχιστοποίηση</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Μεγιστοποίηση</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Επαναφορά</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Κλείσιμο</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Εμφάνιση ή απόκρυψη πλοήγησης</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Μετάβαση στο κύριο περιεχόμενο</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>Η τιμή του ρυθμιστικού δεν είναι έγκυρη.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>Περισσότερες ενέργειες</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Βήματα</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>Η τιμή του διακόπτη δεν είναι έγκυρη.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Καρτέλες</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Χρονολόγιο</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Δέντρο</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Σύμπτυξη</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Ανάπτυξη</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>Η φόρτωση απέτυχε.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Επιλεγμένα αρχεία</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Μεταφόρτωση</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Μπορείτε να επιλέξετε έως {0, plural, one {# αρχείο} other {# αρχεία}}.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>Το αρχείο {0} υπερβαίνει το μέγιστο επιτρεπόμενο μέγεθος.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>Ο τύπος του αρχείου {0} δεν επιτρέπεται.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>Επιλέχθηκε 1 αρχείο.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>{0, plural, one {Επιλέχθηκε # αρχείο.} other {Επιλέχθηκαν # αρχεία.}}</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Μεταφόρτωση σε εξέλιξη.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>Η μεταφόρτωση ολοκληρώθηκε.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>Η μεταφόρτωση ακυρώθηκε.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Αποθέστε ένα αρχείο εδώ ή</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Αποθέστε αρχεία εδώ ή</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>κάντε αναζήτηση</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Έως {0} ανά αρχείο</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Έως {0, plural, one {# αρχείο} other {# αρχεία}}</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Συνημμένα αρχεία</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>Αφαίρεση {0}</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Αναζήτηση</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Δεν επιλέχθηκε αρχείο</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Κανένα αρχείο</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 αρχείο</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>{0, plural, one {# αρχείο} other {# αρχεία}}</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Εμφάνιση όλων ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Εμφάνιση λιγότερων</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Αφαίρεση όλων</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Όλα τα αρχεία αφαιρέθηκαν από τη λίστα.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>Το {0} αφαιρέθηκε από τη λίστα.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Προβολή εβδομάδας</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>Το πεδίο {0} είναι υποχρεωτικό.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>Το πεδίο {0} πρέπει να περιέχει από {1} έως {2, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>Το πεδίο {0} πρέπει να περιέχει το πολύ {1, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>Το πεδίο {0} πρέπει να περιέχει τουλάχιστον {1, plural, one {# χαρακτήρα} other {# χαρακτήρες}}.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>Το πεδίο {0} πρέπει να είναι μεταξύ {1} και {2}.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>Το πεδίο {0} δεν είναι έγκυρη διεύθυνση e-mail.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>Το πεδίο {0} δεν είναι έγκυρη διεύθυνση web.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>Τα {0} και {1} δεν ταιριάζουν.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>Το πεδίο {0} δεν έχει την αναμενόμενη μορφή.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>Το πεδίο {0} δεν είναι έγκυρο.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Δεν υπάρχουν εργασίες για εμφάνιση.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Διάγραμμα Gantt</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Χρονική κλίμακα</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Ημέρα</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Μήνας</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>Ε{0}</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Εβδομάδα</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>μετά από {0}</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Εργασία</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, από {1} έως {2}, ολοκληρώθηκε {3}</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Εξέλιξη εκτέλεσης</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>Δεν ξεκίνησαν ποτέ:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>ακυρώθηκε</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>απέτυχε</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>σε εξέλιξη</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>παραλείφθηκε</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>ολοκληρώθηκε</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, ξεκίνησε στις {1}, διάρκεια</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Επιβεβαίωση</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Πίσω</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Εμφάνιση περισσότερων</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Κύλιση του τίτλου στην αρχή</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Κύλιση του τίτλου στο τέλος</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Το στοιχείο δεν βρέθηκε</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Σύνδεση</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Η σύνδεση χάθηκε</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>Η σύνδεση με τον διακομιστή διακόπηκε. Η εφαρμογή προσπαθεί να την αποκαταστήσει.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Αδυναμία σύνδεσης</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Οι αυτόματες προσπάθειες απέτυχαν. Δοκιμάστε ξανά όταν αποκατασταθεί το δίκτυο.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>Η περίοδος σύνδεσης έληξε</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>Ο διακομιστής αρνήθηκε να συνεχίσει την περίοδο σύνδεσης. Φορτώστε ξανά τη σελίδα για να συνεχίσετε.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Νέα προσπάθεια σε {0} δευτ.</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Αιτία: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Επανασύνδεση τώρα</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Επαναφόρτωση σελίδας</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Επανασύνδεση σε εξέλιξη</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>Βήματα οδηγού</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>Πρόοδος οδηγού</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>Βήμα {0} από {1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>Βήμα {0} από {1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Προηγούμενο</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Επόμενο</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Τέλος</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>μόλις τώρα</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>πριν από {0}</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>σε {0}</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} δευτ.</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} λεπ.</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} ώρ.</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} ημέρα</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0, plural, one {# ημέρα} other {# ημέρες}}</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} μήνα</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0, plural, one {# μήνα} other {# μήνες}}</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} έτος</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0, plural, one {# έτος} other {# έτη}}</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} δευτ.</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} λεπ.</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} ώρ.</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} ημέρα</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0, plural, one {# ημέρα} other {# ημέρες}}</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} μήνα</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0, plural, one {# μήνα} other {# μήνες}}</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} έτος</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0, plural, one {# έτος} other {# έτη}}</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Υπογράμμιση</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Διακριτή διαγραφή</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Ενσωματωμένος κώδικας</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Στυλ παραγράφου</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Παράγραφος</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Επικεφαλίδα 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Επικεφαλίδα 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Επικεφαλίδα 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Επικεφαλίδα 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Μέγεθος κειμένου</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Μικρό</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Κανονικό</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Μεγάλο</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>Πολύ μεγάλο</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Λίστα με κουκκίδες</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Αριθμημένη λίστα</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Παράθεση</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Μπλοκ κώδικα</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Σύνδεσμος</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Κατάργηση συνδέσμου</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Στοίχιση αριστερά</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Στοίχιση στο κέντρο</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Στοίχιση δεξιά</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Πλήρης στοίχιση</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Εισαγωγή πίνακα</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Απαλοιφή μορφοποίησης</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>Κώδικας HTML</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Εντολή</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Αποκοπή</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Επικόλληση</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Νέα παράγραφος</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Εισαγωγή γραμμής από πάνω</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Εισαγωγή γραμμής από κάτω</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Διαγραφή γραμμής</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Εισαγωγή στήλης πριν</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Εισαγωγή στήλης μετά</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Διαγραφή στήλης</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Συγχώνευση με το δεξί κελί</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Συγχώνευση με το κάτω κελί</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Διαίρεση κελιού</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Επέκταση κελιού</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Διεύθυνση συνδέσμου</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Εφαρμογή</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Ακύρωση</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>Η διεύθυνση απορρίφθηκε: χρησιμοποιήστε σχετική διεύθυνση ή διεύθυνση http, https, mailto ή tel.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Επεξεργαστής κειμένου</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Στατιστικά εγγράφου</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Λέξεις: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Χαρακτήρες: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Εξαγωγή σε HTML</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Εξαγωγή σε κείμενο</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Έγγραφο</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Πρόγραμμα επεξεργασίας κώδικα</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>Φόρτωση του προγράμματος επεξεργασίας κώδικα.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>Δεν ήταν δυνατή η φόρτωση του Monaco: ο κώδικας επεξεργάζεται ως απλό κείμενο.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>Γραμμή {0}, στήλη {1}</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+κλικ για μετάβαση στον σύνδεσμο</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>παρωχημένο</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Τελευταία ενημέρωση: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Αρχείο καταγραφής</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Δεν υπάρχουν γραμμές ακόμη.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Αναζήτηση στο αρχείο καταγραφής</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Όλα τα επίπεδα</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Ελάχιστο επίπεδο</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} και σοβαρότερα</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>Προηγούμενο αποτέλεσμα</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>Επόμενο αποτέλεσμα</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Κανένα αποτέλεσμα</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0} από {1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Παρακολούθηση</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Μετάβαση στις πιο πρόσφατες γραμμές</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>{0, plural, one {# νέα γραμμή} other {# νέες γραμμές}}</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Ιχνηλάτηση</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Εντοπισμός σφαλμάτων</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Πληροφορίες</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Προειδοποίηση</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Σφάλμα</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Κρίσιμο</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Αντιγραφή</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Αντιγράφηκε στο πρόχειρο</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>Η αντιγραφή απέτυχε</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Εμφάνιση τιμής</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Απόκρυψη τιμής</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Κώδικας</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Τίποτα για εμφάνιση.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Αναδίπλωση γραμμών</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Μετάβαση στον σύνδεσμο</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Καμία αλλαγή.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>{0, plural, one {# γραμμή προστέθηκε} other {# γραμμές προστέθηκαν}}, {1, plural, one {# γραμμή διαγράφηκε} other {# γραμμές διαγράφηκαν}}</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Δυαδικό αρχείο: δεν υπάρχουν γραμμές για σύγκριση.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Καμία γραμμή δεν άλλαξε.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Παλιά γραμμή</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Νέα γραμμή</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Περιεχόμενο</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Προστέθηκε: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Διαγράφηκε: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} σε {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Αλλαγή</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Τροποποιήθηκε</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Προστέθηκε</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Διαγράφηκε</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Μετονομάστηκε</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>Το πεδίο {0} είναι υποχρεωτικό.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>Το πεδίο {0} πρέπει να είναι αριθμός.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>Το πεδίο {0} πρέπει να είναι τουλάχιστον {1}.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>Το πεδίο {0} πρέπει να είναι το πολύ {1}.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>Το πεδίο {0} πρέπει να είναι μία από τις προτεινόμενες τιμές.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Ιστορικό καταστάσεων</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Δεν υπάρχουν καταστάσεις για εμφάνιση</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Πίνακας καρτών</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Διάστημα ή Enter για να πιάσετε την κάρτα, βέλη για να τη μετακινήσετε, Διάστημα ή Enter για να την αφήσετε, Esc για ακύρωση.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>Η κάρτα {0} επιλέχθηκε, στήλη {1}, θέση {2} από {3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}: στήλη {1}, θέση {2} από {3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>Η κάρτα {0} τοποθετήθηκε, στήλη {1}, θέση {2} από {3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Η μετακίνηση ακυρώθηκε: η κάρτα {0} παραμένει στη στήλη {1}.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Καμία κάρτα</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Κάρτες: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Λίστα με δυνατότητα ταξινόμησης</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Διάστημα ή Enter για να πιάσετε το στοιχείο, βέλη για να το μετακινήσετε, Διάστημα ή Enter για να το αφήσετε, Esc για ακύρωση.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>Ctrl και Διάστημα επιλέγουν ή αποεπιλέγουν το στοιχείο.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>Πιάστηκε: {0}, θέση {1} από {2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Στοιχεία που πιάστηκαν: {0}, θέση {1} από {2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Θέση {0} από {1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Πάνω από: {0}.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Αφέθηκε, θέση {0} από {1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Αφέθηκε σε: {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Η μετακίνηση ακυρώθηκε.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Επιλεγμένα στοιχεία: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Ιστορικό commit</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Κανένα commit</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>Έχει παρέλθει το {0}% της συνήθους διάρκειας</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>πέρα από τη συνήθη διάρκεια</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Σύγκριση</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Πριν</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Μετά</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>Δεν ήταν δυνατή η φόρτωση του Monaco: οι δύο εκδόσεις εμφανίζονται ως απλό κείμενο, χωρίς επισήμανση των διαφορών.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>Προηγούμενη αλλαγή</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>Επόμενη αλλαγή</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Commit συγχώνευσης.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(ανοίγει σε νέα καρτέλα)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Εξαγωγή σε .md</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Όριο: έως {0, plural, one {# γραμμή} other {# γραμμές}}</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Δημιουργήθηκε (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Γραμμές που εξήχθησαν: {0} από {1} που δηλώθηκαν</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Γραμμές που εξήχθησαν: {0} από τουλάχιστον {1}</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Περικομμένη εξαγωγή: {0, plural, one {εξήχθη # γραμμή} other {εξήχθησαν # γραμμές}} από {1}, συμπληρώθηκε το όριο {2, plural, one {της # γραμμής} other {των # γραμμών}}.</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Ελλιπής εξαγωγή: {0, plural, one {εξήχθη # γραμμή} other {εξήχθησαν # γραμμές}} από {1} που δηλώθηκαν, τα δεδομένα άλλαξαν κατά την ανάγνωση.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Περιορισμένη εξαγωγή: συμπληρώθηκε το όριο {0, plural, one {της # γραμμής} other {των # γραμμών}} και η πηγή δεν δηλώνει σύνολο, ενδέχεται να υπάρχουν κι άλλες γραμμές.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Καμία γραμμή.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Βοήθεια</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>ηη</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>μμ</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>εεεε</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>Εξαγωγή του πίνακα</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Εξαγωγή ως {0}</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Αντιγραφή ως Markdown</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Η εξαγωγή απέτυχε.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Εγγραφή</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Δεν έχετε λογαριασμό;</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Μη αποθηκευμένες αλλαγές</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Ορισμένες αλλαγές δεν έχουν αποθηκευτεί. Έξοδος από τη σελίδα χωρίς αποθήκευση;</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Έξοδος χωρίς αποθήκευση</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Παραμονή στη σελίδα</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Περισσότερες ενέργειες</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Εμφάνιση</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Επιλογή στηλών</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>Μετακίνηση {0} αριστερά</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>Μετακίνηση {0} δεξιά</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>Η στήλη {0} εμφανίζεται</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>Η στήλη {0} αποκρύφθηκε</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>Η στήλη {0} μετακινήθηκε στη θέση {1} από {2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Επαναφορά διάταξης</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Η διάταξη των στηλών επαναφέρθηκε</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>Σταθεροποίηση της στήλης {0}</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>Η στήλη {0} σταθεροποιήθηκε</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>Η στήλη {0} αποδεσμεύτηκε</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Επικίνδυνη ζώνη</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Διαγραφή</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Αυτή η ενέργεια δεν μπορεί να αναιρεθεί. Θέλετε να συνεχίσετε;</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>Πρότυπο email</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Θέμα</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Εισαγωγή μεταβλητής</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Πρότυπο</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Κείμενο μηνύματος</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Προεπισκόπηση</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Θέμα: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Αποστολή δοκιμαστικού</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Εισαγωγή μπλοκ</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Λωρίδα</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Πληροφορία</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Επιτυχία</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Προειδοποίηση</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Κίνδυνος</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Κουμπί: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Αντιγράφηκε</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>B</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>KB</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>MB</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>GB</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>TB</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>δ</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>λ</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>ω</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>ημ</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0, plural, one {# σφάλμα προς διόρθωση} other {# σφάλματα προς διόρθωση}}</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Αναζήτηση στον ιστότοπο</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Αναζήτηση…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Κανένα αποτέλεσμα</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: {1, plural, one {ολοκληρώθηκε} other {ολοκληρώθηκαν}} {1} από {2, plural, one {# πέρασμα} other {# περάσματα}}</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: {1, plural, one {ολοκληρώθηκε} other {ολοκληρώθηκαν}} {1} από {2, plural, one {# πέρασμα} other {# περάσματα}}, ένα σε εξέλιξη</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Περιοχή σχεδίασης</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Σχεδιάστε με ποντίκι, στυλό ή δάχτυλο. Το Ctrl+Z αναιρεί την τελευταία γραμμή, το Delete διαγράφει το σχέδιο.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Εργαλεία σχεδίασης</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Χρώμα γραμμής</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Πάχος γραμμής</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Αναίρεση τελευταίας γραμμής</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Διαγραφή σχεδίου</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Η τελευταία γραμμή αναιρέθηκε</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>Το σχέδιο διαγράφηκε</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Στυλό</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Γόμα</value></data>
+  <data name="InkErased" xml:space="preserve"><value>Οι γραμμές διαγράφηκαν</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Σκηνή πολυμέσων</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>Μεγάλη προβολή του {0}</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>Το {0} εμφανίζεται τώρα σε μεγάλο μέγεθος</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>Στοιχείο {0}</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Έγγραφο</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Γραμμή εργαλείων εγγράφου</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Σμίκρυνση</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Μεγέθυνση</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Προσαρμογή στο πλάτος</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>Σελίδα {0} / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>Σελίδα {0} από {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Δεν υπάρχει σελίδα για εμφάνιση.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>Παράγραφος {0} από {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Επεξεργάσιμο κείμενο</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>προς συμπλήρωση</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Εισαγωγή σχεδίου</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Αντικατάσταση σχεδίου</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Σχέδιο</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Επιβεβαίωση</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Προσθήκη στα αγαπημένα</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Αφαίρεση από τα αγαπημένα</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Αφαίρεση</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Διάρκεια</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Λιτή εμφάνιση επαγγελματικής εφαρμογής, ακτίνα 2,5 px, διακριτική ανύψωση, χωρίς πατούρες.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Αιχμηρές γωνίες, χωρίς σκιά, αραιωμένα κεφαλαία.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Στρογγυλεμένο παντού, κουμπιά σε σχήμα κάψουλας, λεπτό περίγραμμα και απαλή σκιά αντί για πλαίσιο.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Μεγάλες καμπύλες και χρωματιστές άλως από το χρώμα έμφασης.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Ηλεκτρική νύχτα: λάμψεις έμφασης, χρωματισμένα περιγράμματα, πολύ αραιωμένα κεφαλαία.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Μελάνι σε χαρτί: γραμμές 2 px, πατούρες, χωρίς σκιά.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Παχιά περιγράμματα και σκληρές μετατοπισμένες σκιές, χωρίς θόλωση.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>Κονσόλα οκτώ bit: κλιμακωτά πλαίσια, γραμματοσειρά οθόνης.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Ασύμμετρες γωνίες σε σχήμα φύλλου και αντανακλάσεις λιμνοθάλασσας.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Λοξοτμήσεις, εσωτερικές λάμψεις και βαθιές σκιές.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Επιφάνειες σμιλεμένες στη σελίδα: απαλές φωτεινές και σκοτεινές σκιές, βυθίζονται στο πάτημα.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Πάνελ από θαμπό γυαλί πάνω σε μεγάλες παστέλ κηλίδες, φωτεινό περίγραμμα και μεγάλες καμπύλες.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Επίπεδα χρώματα χωρίς σκιά ή διαβάθμιση, κουμπιά σε σχήμα κάψουλας και γεμάτες κάρτες.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Μαύρο σε λευκό, λεπτές γραμμές, αιχμηρές γωνίες και πολύ μεγάλοι έντονοι τίτλοι.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Κεκλιμένος δίσκος προσαύξησης που περιστρέφεται αργά πίσω από τη σελίδα: απόλυτο μαύρο και δίσκος φωτός στη σκοτεινή λειτουργία, φωτεινή σελίδα και ο ίδιος δίσκος με μελάνι, με αντεστραμμένα χρώματα, στη φωτεινή λειτουργία· κάρτες μόλις πεπλωμένες.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Λουλακί και στις δύο λειτουργίες, ευδιάκριτα επίπεδα σοβαρότητας.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Έντονο μπλε σε φόντο αφρού, θαλασσινή νύχτα στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Πράσινο του έλατου σε φόντο βρύων, χαμόκλαδα στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Βιολετί της λεβάντας σε λιλά λευκό, μοβ νύχτα στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Ηλεκτρικό κυανό και βιολετί, νύχτα μελανιού στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Γυαλισμένος χρυσός σε κρεμ χαρτί, ζεστό καφέ στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Πορτοκαλί της θράκας σε φόντο ροδακινί, κόκκινη λάμψη στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Καθαρό μαύρο και λευκό, μόνο τα επίπεδα σοβαρότητας έγχρωμα.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Τιρκουάζ λιμνοθάλασσας, βαθύ γαλαζοπράσινο στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Δαμασκηνί και ροζ, σκούρο βελούδο στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Ζωηρό μπλε σε γκρι του σύννεφου, ανθρακί στη σκοτεινή λειτουργία, πορτοκαλοκόκκινο για τις ειδοποιήσεις.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Έντονο λουλακί σε μαργαριταρένιο λευκό, γαλάζιο, μέντα και ροδακινί ως επίπεδα σοβαρότητας, γαλαζωπή νύχτα στη σκοτεινή λειτουργία.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Λιλά και ροζ σε λευκό, ναυτικό μπλε στη σκοτεινή λειτουργία, γαλάζιο για τις πληροφορίες.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Μαύρο μελάνι σε υπόλευκο, ένα μόνο διακριτικό μπλε μελανιού.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Κεχριμπάρι προσαύξησης σε καθαρό λευκό, απόλυτο μαύρο στη σκοτεινή λειτουργία.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Μονόχρωμη σελίδα, χωρίς σχεδιασμένο φόντο πίσω από το περιεχόμενο.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>Μεγάλες παστέλ κηλίδες της παλέτας που παρασύρονται αργά πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Κεκλιμένος δίσκος προσαύξησης γύρω από μια μαύρη τρύπα, που περιστρέφεται αργά πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Λεπτό αρχιτεκτονικό πλέγμα που γλιστρά αργά διαγώνια πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Ομόκεντροι κυματισμοί από ένα βότσαλο που αναπηδά, που απλώνονται και σβήνουν πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Θολές φυσαλίδες φωτός που αναπνέουν και παρασύρονται αργά πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Πλέγμα synthwave σε προοπτική που τρέχει προς έναν φωτεινό ορίζοντα πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Κηλίδες μελανιού που απλώνονται αργά στο χαρτί, σαν ακουαρέλα, πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Ρετρό ακτίνες ήλιου που περιστρέφονται αργά πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Αστέρια από pixel που τρεμοπαίζουν και κυλούν με παράλλαξη πίσω από τη σελίδα.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Κυματιστές αντανακλάσεις του νερού και μερικά φύλλα νούφαρου που παρασύρονται.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Λάμψη μουαρέ που γλιστρά πάνω σε πτυχωμένο βελούδο.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Ισοϋψείς καμπύλες τοπογραφικού χάρτη που κυματίζουν αργά.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Αιωρούμενα παστέλ γεωμετρικά σχήματα, σε στυλ Memphis.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Πολύ λεπτός κάνναβος κουκκίδων που πάλλεται απαλά.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>Η γραμματοσειρά της διεπαφής του συστήματος, χωρίς πατούρες.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Ουδέτερη γραμματοσειρά χωρίς πατούρες για οθόνες (ελεύθερη γραμματοσειρά web).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Στρογγυλεμένες απολήξεις, φιλικός τόνος.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Ανοιχτή και ελαφριά γραμματοσειρά χωρίς πατούρες.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Καθαροί κύκλοι και ευθείες, σύγχρονη εμφάνιση.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Στενή και ομοιόμορφη, διαβάζεται σαν πίνακας οργάνων.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Φαρδιά και πολύ ευανάγνωστη, σχεδιασμένη για άνετη ανάγνωση (ελεύθερη γραμματοσειρά web).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Γραμματοσειρά ανάγνωσης με πατούρες (ελεύθερη γραμματοσειρά web).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Λεπτές πατούρες και μέτρια αντίθεση.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Σταθερού πλάτους, κάθε χαρακτήρας ίδιου πλάτους (ελεύθερη γραμματοσειρά web).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>Βίντεο: {0}</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Βίντεο</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Το μικρόφωνο είναι σε σίγαση</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Κοινή χρήση οθόνης</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Η κάμερα είναι ενεργή</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Πλήρης οθόνη</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Έξοδος από πλήρη οθόνη</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Άνοιγμα σε νέο παράθυρο</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Κλείσιμο του παραθύρου</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Σχέδιο πάνω στο βίντεο</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Ενέργειες βίντεο</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Μεγέθυνση</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Σμίκρυνση</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Επαναφορά στο 100 %</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Ζουμ {0}%</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Χάρτης</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Μεγέθυνση</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Σμίκρυνση</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© συντελεστές του OpenStreetMap</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>Τα βέλη μετακινούν τον χάρτη, τα + και - αλλάζουν το ζουμ.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>Τα βέλη μετακινούν αυτό το σημάδι, με Shift σε μεγαλύτερα βήματα.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Επιστροφή στην αρχή</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Είναι διαθέσιμη νέα έκδοση</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Φορτώστε ξανά τη σελίδα για να τη χρησιμοποιήσετε.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Επαναφόρτωση</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Τι νέο υπάρχει</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Ενημερώθηκε στην έκδοση {0}</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Δείτε τι νέο υπάρχει</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Σημειώσεις έκδοσης</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Δεν περιγράφονται αλλαγές.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Χρονοπρογραμματισμός</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Τύπος χρονοπρογραμματισμού</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Κάθε μέρα</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Επιλεγμένες ημέρες</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>Κάθε Ν ώρες</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Κάθε μήνα</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Σύνθετο</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Ώρα</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>Ημέρες της εβδομάδας</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Κάθε</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>Στο λεπτό</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>Ημέρα του μήνα</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Έκφραση cron</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Πεδία, με τη σειρά: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>Επόμενες εκτελέσεις</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Ζώνη ώρας: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>Καμία εκτέλεση τα επόμενα χρόνια.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Δεν έχει οριστεί χρονοπρογραμματισμός.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Δευτερόλεπτα</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Λεπτά</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Ώρες</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>Ημέρες του μήνα</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Μήνες</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>Ημέρες της εβδομάδας</value></data>
+  <data name="CronAny" xml:space="preserve"><value>οποιαδήποτε τιμή</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Εισαγάγετε μια έκφραση cron.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>Αναμένονται {0} πεδία χωρισμένα με κενά.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Μη έγκυρη τιμή στο πεδίο {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Η προεπισκόπηση δεν είναι διαθέσιμη: αυτός ο επεξεργαστής δεν διαβάζει τα L, W, # ούτε μακροεντολές όπως @daily. Η τιμή δεν αλλάζει.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Κάθε μέρα στις {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Κάθε εβδομάδα: {0}, στις {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Κάθε {0} {1}, στο λεπτό {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Κάθε μήνα, την ημέρα {0}, στις {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>Μια ημέρα πρέπει να ταιριάζει και στα δύο πεδία ημερών.</value></data>
+</root>

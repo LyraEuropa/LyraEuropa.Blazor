@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>Theip ar an uaslódáil.</value></data>
+  <data name="Today" xml:space="preserve"><value>Inniu</value></data>
+  <data name="Retry" xml:space="preserve"><value>Bain triail eile as</value></data>
+  <data name="Loading" xml:space="preserve"><value>Á lódáil…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Geal</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Dorcha</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Córas</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Roghchlár an fheidhmchláir</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Teanga</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Ról</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Socruithe</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Sínigh amach</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Imscartha ar {0} ag {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Athraigh go dtí an chéad mhodh eile</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Mód</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Bíonn an téama seo dorcha i gcónaí</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Téama</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Pailéad</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Cló</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Méid</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Dlús</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Leithead</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>I lár</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Leithead iomlán</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Beochan</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Cúlra</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Dada</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Rialuithe</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Réamhshocrú</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Randamach</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Roghnaigh téama, pailéad, cló agus cúlra go randamach</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Cuir i bhfeidhm</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Athchóirigh</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Athshocraigh gach rud</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>réamhshocrú</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Laghdaigh méid an téacs</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Méadaigh méid an téacs</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Laghdaigh méid na rialtán</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Méadaigh méid na rialtán</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Stíl</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Téacs</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Leagan amach</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Téama agus méideanna</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Téama, pailéad agus méideanna</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Téacs {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Téacs {1} · {2} · Rialtáin {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Dlúth</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Compordach</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Fairsing</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Tomhsaire</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Catagóir</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Luach</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>Sraith {0}</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>Theip ar an gcuardach. Athraigh an t-ionchur chun triail eile a bhaint as.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>1 toradh ar fáil.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>Torthaí ar fáil: {0}.</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Roghnaithe: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Tá luach an uathchríochnaithe neamhbhailí.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Brioscarán</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>Tá luach an ticbhosca neamhbhailí.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>Tá liosta na dticbhoscaí neamhbhailí.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>Ní mór don dath a bheith san fhormáid #RRGGBB.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Fógraí</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Roghchlár comhthéacs</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>Theip ar lódáil na greille.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Sonraí</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Roghnú</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>Athraigh méid {0}</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Eagarthóireacht</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>Scag {0}</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Níl aon sonraí ann.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Níl aon toradh a mheaitseálann na scagairí.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Luach</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Scag</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Oibreoir scagaire do {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>An dara hoibreoir scagaire do {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>An dara luach scagaire do {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Oibreoir loighciúil do {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Cuir i bhfeidhm</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Glan</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Taispeáin níos mó</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Taispeáin níos lú</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>Ó</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Go</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>Scag {0} de réir tréimhse</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Cuimsíonn</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Ní chuimsíonn</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Cothrom le</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Ní cothrom le</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Tosaíonn le</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Críochnaíonn le</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Níos mó ná</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Níos mó ná nó cothrom le</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Níos lú ná</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Níos lú ná nó cothrom le</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>Neamhní</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>Gan a bheith neamhní</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>Folamh</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Gan a bheith folamh</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>Agus</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Nó</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Grúpálacha gníomhacha</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Gan ghrúpáil.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Grúpáil de réir {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>Cuir {0} in eagar</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Bain an ghrúpáil {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Leathnaigh nó laghdaigh gach ró</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Leathnaigh gach grúpa</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Laghdaigh gach grúpa</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Scoir na colúin reoite</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Reoigh na colúin arís</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>An chéad leathanach</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>An leathanach deireanach</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Rónna in aghaidh an leathanaigh</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0} go {1} as {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Rónna á lódáil…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Laghdaigh an ró</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Leathnaigh an ró</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Roghnaigh an ró</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Roghnaigh gach ró ar taispeáint</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Scarbhileog</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Ró</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Cuir ró leis</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Colún</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Cuir colún leis</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Cill ghníomhach</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>Ábhar na cille {0}</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>Cill {0}</value></data>
+  <data name="Save" xml:space="preserve"><value>Sábháil</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cealaigh</value></data>
+  <data name="Edit" xml:space="preserve"><value>Cuir in eagar</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>Theip ar an lódáil.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Níl aon mhír ann.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>Tá an dáta a iontráladh neamhbhailí.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>Tá an dáta agus an t-am a iontráladh neamhbhailí.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Roghnaigh dáta</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Inniu</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Glan</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>An mhí roimhe seo</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>An mhí seo chugainn</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Roghnaigh am</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Roghnaigh dáta agus am</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Anois</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Deimhnigh</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Uaireanta</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Nóiméid</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Soicindí</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>h</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>min</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>s</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>Tá an t-am a iontráladh neamhbhailí.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>l</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>b</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>h</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>s</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Amharc lae</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Deireadh na dialóige</value></data>
+  <data name="Close" xml:space="preserve"><value>Dún</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Tús na dialóige</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Roghnaigh</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Tá an rogha neamhbhailí do {0}.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>Eagarthóir HTML</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Uirlisí formáidithe</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Gníomhartha an eagarthóra</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Ag cuardach ceartúchán…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Gan moltaí</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Déan neamhaird de</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Déan neamhaird de gach ceann</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Cuir leis an bhfoclóir</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Cás</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>CEANNLITREACHA</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>litreacha beaga</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Cás Teidil</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Carachtar speisialta</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Cuardaigh carachtar</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Níl aon charachtar comhoiriúnach.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Carachtair speisialta</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Ceannlitreacha</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>Cuir isteach {0}</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Coitianta</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Airgeadraí</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Saighde</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Matamaitic</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Gréigis</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Dlíthiúil</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Iompórtáil tábla</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>Comhad {0}, 100 ró agus 50 colún ar a mhéad.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>Sáraíonn an comhad na teorainneacha: ní choinnítear ach a thosach.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>An chéad ró mar cheanntásc</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Ionsáigh</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Réamhamharc ar an tábla</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>Rónna: {0}, colúin: {1}</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>Níorbh fhéidir an comhad a léamh.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>Níl aon ró sa chomhad.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Ní thacaítear leis an gcineál comhaid seo.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Dún</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Taispeáin na bloic</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Aibhsigh</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Cóipcheart</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Cláraithe</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Trádmharc</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Comhartha roinne</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Comhartha ailt</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Daigéar</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Daigéar dúbailte</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Urchar</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Poncanna ar lár</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Dais en</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Dais em</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Guillemet clé</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Guillemet deas</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Guillemet singil clé</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Guillemet singil deas</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Comhartha athfhriotail singil clé</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Comhartha athfhriotail singil deas</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Comhartha athfhriotail dúbailte clé</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Comhartha athfhriotail dúbailte deas</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Céim</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Móide nó lúide</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Iolrú</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Roinnt</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Spás neamhbhristeach</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Euro</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Punt steirling</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Yen</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Ceint</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Rúbal</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Rúipí</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Won</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Seiceal</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Peso</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Lira Turcach</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Saighead chlé</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Saighead dheas</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Saighead suas</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Saighead síos</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Saighead chlé-dheas</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Saighead suas-síos</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Saighead dhúbailte chlé</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Saighead dhúbailte dheas</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Saighead dhúbailte suas</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Saighead dhúbailte síos</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Saighead aisfhillidh</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Saighead thuathalach</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Do gach</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>Tá ann</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Tacar folamh</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Ball de</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Ní ball de</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Fothacar de</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Forthacar de</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Aontas</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Trasnú</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Agus loighciúil</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Nó loighciúil</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Diúltú</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Beagnach cothrom</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Ní cothrom</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Níos lú ná nó cothrom</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Níos mó ná nó cothrom</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Éigríoch</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Fréamh chearnach</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Suimiú</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Iolrach</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Díorthach páirteach</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Suimeálaí</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Alfa</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Béite</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Gáma</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Deilte</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Eipsealón</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Zéata</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Éata</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Téata</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Ióta</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Cappa</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Lambda</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>Mú</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Nú</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Xí</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Pí</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Ró</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Sigma</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Tá</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Upsalón</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Fí</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Chí</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Sí</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Óimige</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Uimhir</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Trom</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Iodálach</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Foscript</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Forscript</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Méadaigh an eangú</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Laghdaigh an eangú</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Cealaigh</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Athdhéan</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Réamhamharc ar an ábhar</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Eochair</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Raon taispeánta</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>Tús an raoin</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>Deireadh an raoin</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>Tá an rogha liosta neamhbhailí.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Nasc</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Nód</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Nód {0} curtha leis.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Nóid scriosta: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Nód {0} dúblaithe.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>Mapa atheagraithe.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Tá an líon uasta nód bainte amach.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>Cealaíodh cruthú an naisc.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Nasc scriosta.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Nasc roghnaithe.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Nasc cruthaithe ó {0} go {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Nóid roghnaithe: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Níl aon rud roghnaithe.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Athrú athdhéanta.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, naisc: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Athrú cealaithe.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Súmáil {0}%.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Atheagraigh</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Trom</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Mapa intinne</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Láraigh</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Gorm</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Liath</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Glas</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Indigo</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Oráiste</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Bándearg</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Corcra</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Dearg</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Glasghorm</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Bán</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Buí</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Scrios</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Dúblaigh</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Oiriúnaigh</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Méid an chló</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Iodálach</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Saighde: bogadh idir nóid, Home: an nód lárnach, Shift+saighde: bog, Enter nó F2: athainmnigh, N: nód nua, D: dúblaigh, C: láraigh, Delete: scrios, + agus -: súmáil, 0: oiriúnaigh, Ctrl+Z agus Ctrl+Y: cealaigh agus athdhéan, Shift+F10: roghchlár, Escape: glan an rogha.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Saighde: bogadh idir nóid, Home: an nód lárnach, C: láraigh, + agus -: súmáil, 0: oiriúnaigh, Shift+F10: roghchlár, Escape: glan an rogha.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Escape chun cealú</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Cliceáil ar an nód foinseach</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Cliceáil ar an sprioc-nód</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Gníomhartha an mhapa</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Nua</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Dath</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Airde</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Téacs</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Leithead</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, nóta: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Roghnaigh nód chun a airíonna a chur in eagar.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Airíonna an nóid</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Athainmnigh an nód</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = méid uathoibríoch</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Gníomhartha an mhapa intinne</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Amharc míosa</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>Tá an rogha iolrach neamhbhailí.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Uile</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>Roghnaithe: {0}</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Díroghnaigh gach rud</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Cuardaigh</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Gan toradh</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Ruaig an fógra</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Taispeáin gach rud</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Laghdaigh</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Oscail an loga</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Staid neamhchinntithe</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>Tá an luach a iontráladh neamhbhailí.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>Tá an luach a iontráladh neamhbhailí do {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Uimhriú leathanach</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>An leathanach roimhe seo</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>Leathanach {0} as {1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>An chéad leathanach eile</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Nascleanúint</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>Leathnaigh nó laghdaigh {0}</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Scag an roghchlár</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Níl aon iontráil ag teacht leis.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Taispeáin an pasfhocal</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Folaigh an pasfhocal</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Neart an fhocail faire</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Lag</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Measartha</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Maith</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Láidir</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Critéir chomhlíonta: {0} as {1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>{0, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} ar a laghad</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Litir mhór amháin ar a laghad</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Litir bheag amháin ar a laghad</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Digit amháin ar a laghad</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Carachtar neamh-alfa-uimhriúil amháin ar a laghad</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>comhlíonta</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>gan chomhlíonadh</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Roghchlár na próifíle</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Dul chun cinn</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>Ar siúl</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Baile</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Lógó</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>Tá an rogha raidió neamhbhailí.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>Tá an réimse seo riachtanach.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>Níl seoladh ríomhphoist bailí sa réimse seo.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>Ní mór {0, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} ar a laghad a bheith sa réimse seo.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>Ní féidir níos mó ná {0, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} a bheith sa réimse seo.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>Ní mór idir {0} agus {1, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} a bheith sa réimse seo.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>Ní mór {0, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} go díreach a bheith sa réimse seo.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>An tréimhse roimhe seo</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>An chéad tréimhse eile</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>An lá roimhe seo</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>An chéad lá eile</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>An tseachtain roimhe seo</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>An chéad seachtain eile</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>An mhí roimhe seo</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>An chéad mhí eile</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Amharc féilire</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Lá</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Seachtain</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Mí</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>Níorbh fhéidir an féilire a lódáil.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Am</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>Bog {0}</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Cuir anseo: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Cuir anseo</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Scaoil chun {0} a bhogadh go {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Coinne nua: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Cealaigh an bogadh</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>Tá {0} pioctha suas: roghnaigh an áit nua, nó brúigh Escape chun cealú.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>Fanann {0} san áit a raibh sé.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Forluíonn sé le {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>{0} bogtha go {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>Tá an rogha deighilte neamhbhailí.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>Tá an rogha neamhbhailí.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Rátáil</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0} as {1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1} as {2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Nascleanúint</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Dún an nascleanúint</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Á lódáil</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Rialtáin na fuinneoige</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Íoslaghdaigh go dtí an limistéar fógraí</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Íoslaghdaigh</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Uasmhéadaigh</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Athchóirigh</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Dún</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Taispeáin nó folaigh an nascleanúint</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Léim chuig an bpríomhábhar</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>Tá luach an sleamhnáin neamhbhailí.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>Tuilleadh gníomhartha</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Céimeanna</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>Tá luach na laisce neamhbhailí.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Cluaisíní</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Amlíne</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Crann</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Laghdaigh</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Leathnaigh</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>Theip ar an lódáil.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Comhaid roghnaithe</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Uaslódáil</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Ní féidir níos mó ná {0, plural, one {# chomhad} two {# chomhad} few {# chomhad} many {# gcomhad} other {# comhad}} a roghnú.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>Sáraíonn an comhad {0} an méid uasta ceadaithe.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>Níl cineál an chomhaid {0} ceadaithe.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>1 comhad roghnaithe.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>Comhaid roghnaithe: {0}.</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Uaslódáil ar siúl.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>Uaslódáil críochnaithe.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>Uaslódáil cealaithe.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Scaoil comhad anseo nó</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Scaoil comhaid anseo nó</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>brabhsáil</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Suas le {0} in aghaidh an chomhaid</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Suas le {0, plural, one {# chomhad} two {# chomhad} few {# chomhad} many {# gcomhad} other {# comhad}}</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Comhaid cheangailte</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>Bain {0}</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Brabhsáil</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Níor roghnaíodh comhad</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Gan aon chomhad</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 comhad</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>Comhaid: {0}</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Taispeáin gach ceann ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Taispeáin níos lú</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Bain gach ceann</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Baineadh gach comhad den liosta.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>Baineadh {0} den liosta.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Amharc seachtaine</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>Tá an réimse {0} riachtanach.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>Ní mór idir {1} agus {2, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} a bheith sa réimse {0}.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>Ní féidir níos mó ná {1, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} a bheith sa réimse {0}.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>Ní mór {1, plural, one {# charachtar} two {# charachtar} few {# charachtar} many {# gcarachtar} other {# carachtar}} ar a laghad a bheith sa réimse {0}.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>Ní mór don réimse {0} a bheith idir {1} agus {2}.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>Ní seoladh ríomhphoist bailí é an réimse {0}.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>Ní seoladh gréasáin bailí é an réimse {0}.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>Ní mheaitseálann {0} agus {1} a chéile.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>Níl an réimse {0} san fhormáid a bhfuiltear ag súil léi.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>Tá an réimse {0} neamhbhailí.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Níl aon tasc le taispeáint.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Cairt Gantt</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Scála ama</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Lá</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Mí</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>S{0}</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Seachtain</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>tar éis {0}</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Tasc</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, ó {1} go {2}, {3} déanta</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Céimeanna an rite</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>Níor tosaíodh riamh:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>cealaithe</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>teipthe</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>ar siúl</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>scipeáilte</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>rathúil</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, tosaithe ag {1}, fad</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Deimhnigh</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Siar</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Taispeáin níos mó</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Scrollaigh an teideal siar go dtí a thús</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Scrollaigh an teideal go dtí a dheireadh</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Níor aimsíodh an mhír</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Sínigh isteach</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Ceangal caillte</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>Tá an ceangal leis an bhfreastalaí briste. Tá an feidhmchlár ag iarraidh é a athbhunú.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Ní féidir ceangal a dhéanamh</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Theip ar na hiarrachtaí uathoibríocha. Bain triail eile as nuair a bheidh an líonra ar ais.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>Seisiún críochnaithe</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>Dhiúltaigh an freastalaí an seisiún a atosú. Athlódáil an leathanach chun leanúint ar aghaidh.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Triail eile i gceann {0} s</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Cúis: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Athcheangail anois</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Athlódáil an leathanach</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Ag athcheangal</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>Céimeanna an draoi</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>Dul chun cinn an draoi</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>Céim {0} as {1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>Céim {0} as {1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Roimhe seo</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Ar aghaidh</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Críochnaigh</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>díreach anois</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>{0} ó shin</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>i gceann {0}</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} lá</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0} lá</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} mí</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0, plural, one {# mhí} two {# mhí} few {# mhí} many {# mí} other {# mí}}</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} bliain</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0, plural, one {# bhliain} two {# bhliain} few {# bliana} many {# mbliana} other {# bliain}}</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} lá</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0} lá</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} mí</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0, plural, one {# mhí} two {# mhí} few {# mhí} many {# mí} other {# mí}}</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} bliain</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0, plural, one {# bhliain} two {# bhliain} few {# bliana} many {# mbliana} other {# bliain}}</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Líne faoi</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Líne tríd</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Cód inlíne</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Stíl an ailt</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Alt</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Ceannteideal 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Ceannteideal 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Ceannteideal 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Ceannteideal 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Méid an téacs</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Beag</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Gnáth</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Mór</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>An-mhór</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Liosta urchar</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Liosta uimhrithe</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Athfhriotal</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Bloc cóid</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Nasc</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Bain an nasc</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Ailínigh ar chlé</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Láraigh</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Ailínigh ar dheis</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Comhfhadaigh</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Ionsáigh tábla</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Glan an formáidiú</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>Foinse HTML</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Ordú</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Gearr</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Cóipeáil</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Greamaigh</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Alt nua</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Ionsáigh ró thuas</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Ionsáigh ró thíos</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Scrios an ró</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Ionsáigh colún roimhe</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Ionsáigh colún ina dhiaidh</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Scrios an colún</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Cumaisc leis an gcill ar dheis</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Cumaisc leis an gcill thíos</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Scoilt an chill</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Sín an chill</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Seoladh an naisc</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Cuir i bhfeidhm</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Cealaigh</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>Seoladh diúltaithe: úsáid seoladh coibhneasta, http, https, mailto nó tel.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Próiseálaí focal</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Staitisticí an doiciméid</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Focail: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Carachtair: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Easpórtáil mar HTML</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Easpórtáil mar théacs</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Doiciméad</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Eagarthóir cóid</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>Eagarthóir cóid á lódáil.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>Níorbh fhéidir eagarthóir Monaco a lódáil: cuirtear an cód in eagar mar ghnáth-théacs.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>Líne {0}, colún {1}</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+cliceáil chun an nasc a leanúint</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>as dáta</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Nuashonrú deireanach: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Loga</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Níl aon líne ann fós.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Cuardaigh sa loga</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Gach leibhéal</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Leibhéal íosta</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} agus níos tromchúisí</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>An mheaitseáil roimhe seo</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>An chéad mheaitseáil eile</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Gan mheaitseáil</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0} as {1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Lean</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Téigh go dtí na línte is déanaí</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>Línte nua: {0}</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Rian</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Dífhabhtú</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Faisnéis</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Rabhadh</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Earráid</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Criticiúil</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Cóipeáil</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Cóipeáilte chuig an ngearrthaisce</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>Theip ar an gcóipeáil</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Taispeáin an luach</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Folaigh an luach</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Cód</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Níl aon rud le taispeáint.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Timfhilleadh línte</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Lean an nasc</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Gan athrú.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>Línte curtha leis: {0}, línte bainte: {1}</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Comhad dénártha: níl aon líne le cur i gcomparáid.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Níl aon líne athraithe.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Líne roimhe</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Líne ina dhiaidh</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Ábhar</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Curtha leis: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Bainte: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} go {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Athrú</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Athraithe</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Curtha leis</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Scriosta</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Athainmnithe</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>Tá {0} riachtanach.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>Ní mór do {0} a bheith ina uimhir.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>Ní mór do {0} a bheith {1} ar a laghad.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>Ní mór do {0} a bheith {1} ar a mhéad.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>Ní mór do {0} a bheith ar cheann de na luachanna a thairgtear.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Stair na stádas</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Níl aon stádas le taispeáint</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Clár cártaí</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Space nó Enter chun an cárta a phiocadh suas, eochracha saighde chun é a bhogadh, Space nó Enter chun é a scaoileadh, Escape chun cealú.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>{0} pioctha suas, colún {1}, suíomh {2} as {3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}: colún {1}, suíomh {2} as {3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>{0} scaoilte, colún {1}, suíomh {2} as {3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Bogadh cealaithe: fanann {0} sa cholún {1}.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Gan chárta</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Cártaí: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Liosta in-sórtáilte</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Space nó Enter chun an mhír a phiocadh suas, eochracha saighde chun í a bhogadh, Space nó Enter chun í a scaoileadh, Escape chun cealú.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>Roghnaíonn nó díroghnaíonn Ctrl agus Space an mhír.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>Piocadh suas: {0}, suíomh {1} as {2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Míreanna pioctha suas: {0}, suíomh {1} as {2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Suíomh {0} as {1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Os cionn: {0}.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Scaoileadh, suíomh {0} as {1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Scaoileadh ar: {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Bogadh cealaithe.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Míreanna roghnaithe: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Stair na dtiomantas</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Gan tiomantas</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>{0}% den ghnáthfhad caite</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>thar an ngnáthfhad</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Comparáid</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Roimhe</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Ina dhiaidh</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>Níorbh fhéidir eagarthóir Monaco a lódáil: taispeántar an dá leagan mar ghnáth-théacs, gan na hathruithe marcáilte.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>An t-athrú roimhe seo</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>An chéad athrú eile</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Tiomantas cumaisc.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(osclaíonn sé i gcluaisín nua)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Easpórtáil mar .md</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Teorainn: {0} ró ar a mhéad</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Ginte (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Rónna easpórtáilte: {0} as {1} fógartha</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Rónna easpórtáilte: {0} as {1} ar a laghad</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Easpórtáil theasctha: {0} ró easpórtáilte as {1}, sroicheadh an teorainn de {2} ró.</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Easpórtáil neamhiomlán: {0} ró easpórtáilte as {1} fógartha, d'athraigh na sonraí le linn na léitheoireachta.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Easpórtáil theoranta: sroicheadh an teorainn de {0} ró agus ní fhógraíonn an fhoinse iomlán, d'fhéadfadh níos mó rónna a bheith ann.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Gan rónna.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Cabhair</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>ll</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>mm</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>bbbb</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>Easpórtáil an tábla</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Easpórtáil mar {0}</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Cóipeáil mar Markdown</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Theip ar an easpórtáil.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Cláraigh</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Níl cuntas agat?</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Athruithe nár sábháladh</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Níor sábháladh roinnt athruithe. An bhfágfar an leathanach gan iad a shábháil?</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Fág gan sábháil</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Fan ar an leathanach</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Tuilleadh gníomhartha</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Cuma</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Roghnaigh colúin</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>Bog {0} ar chlé</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>Bog {0} ar dheis</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>Colún {0} ar taispeáint</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>Colún {0} i bhfolach</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>Colún {0} bogtha go suíomh {1} as {2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Athshocraigh an leagan amach</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Leagan amach na gcolún athshocraithe</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>Reoigh an colún {0}</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>Colún {0} reoite</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>Colún {0} díreoite</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Crios contúirte</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Scrios</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Ní féidir an gníomh seo a chealú. An bhfuil fonn ort leanúint ar aghaidh?</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>Teimpléad ríomhphoist</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Ábhar</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Cuir athróg isteach</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Teimpléad</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Corp na teachtaireachta</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Réamhamharc</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Ábhar: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Seol tástáil</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Cuir bloc isteach</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Meirge</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Eolas</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Rath</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Rabhadh</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Contúirt</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Cnaipe: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Cóipeáilte</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>B</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>KB</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>MB</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>GB</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>TB</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>s</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>nóim</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>u</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>l</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0, plural, one {# earráid le ceartú} two {# earráid le ceartú} few {# earráid le ceartú} many {# n-earráid le ceartú} other {# earráid le ceartú}}</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Cuardaigh an suíomh</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Cuardaigh…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Gan torthaí</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: {1} as {2, plural, one {# phasáiste} two {# phasáiste} few {# phasáiste} many {# bpasáiste} other {# pasáiste}} déanta</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: {1} as {2, plural, one {# phasáiste} two {# phasáiste} few {# phasáiste} many {# bpasáiste} other {# pasáiste}} déanta, ceann ar siúl</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Limistéar líníochta</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Tarraing le luch, peann nó méar. Cealaíonn Ctrl+Z an stróc deireanach agus glanann Delete an líníocht.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Uirlisí líníochta</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Dath an stróic</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Leithead an stróic</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Cealaigh an stróc deireanach</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Glan an líníocht</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Cealaíodh an stróc deireanach</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>Glanadh an líníocht</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Peann</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Scriosán</value></data>
+  <data name="InkErased" xml:space="preserve"><value>Scriosadh na stróic</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Stáitse meán</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>Taispeáin {0} mór</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>Taispeántar {0} mór anois</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>Mír {0}</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Doiciméad</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Barra uirlisí an doiciméid</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Zúmáil amach</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Zúmáil isteach</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Oiriúnaigh don leithead</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>Leathanach {0} / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>Leathanach {0} as {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Níl aon leathanach le taispeáint.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>Alt {0} as {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Téacs in-eagarthóireachta</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>le líonadh isteach</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Cuir líníocht isteach</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Ionadaigh an líníocht</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Líníocht</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Deimhnigh</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Cuir leis na ceanáin</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Bain de na ceanáin</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Bain</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Fad</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Cuma stuama feidhmchláir ghnó, ga 2.5 px, ardú discréideach, gan searifeanna.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Coirnéil ghéara, gan scáth, ceannlitreacha spásáilte.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Cruinn ar fad, cnaipí piolla, imlíne chaol agus scáth bog in áit fráma.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Cuair mhóra agus fáinní solais daite ón dath béime.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Oíche leictreach: lonrú béime, imlínte daite, ceannlitreacha an-spásáilte.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Dúch ar pháipéar: línte 2 px, searifeanna, gan scáth.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Imlínte tiubha agus scáthanna crua fritháirithe, gan doiléiriú.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>Consól ocht ngiotán: frámaí céimneacha, cló scáileáin.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Coirnéil neamhshiméadracha i gcruth duilleoige agus frithchaithimh murlaigh.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Beibheil, frithchaithimh inmheánacha agus scáthanna doimhne.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Dromchlaí múnlaithe sa leathanach: scáthanna boga geala agus dorcha, brúite isteach nuair a chliceáiltear.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Painéil ghloine mhata thar bhlotaí móra pastail, imlíne gheal agus cuair mhóra.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Dathanna cothroma gan scáth ná grádán, cnaipí piolla agus cártaí lána.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Dubh ar bhán, línte caola, coirnéil ghéara agus ceannteidil an-mhóra throma.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Diosca fabhraithe claonta ag casadh go mall taobh thiar den leathanach: dubh iomlán agus diosca solais sa mhód dorcha, leathanach geal agus an diosca céanna i ndúch, dathanna inbhéartaithe, sa mhód geal; cártaí faoi bhrat éadrom.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Plúiréis sa dá mhód, leibhéil déine soiléire.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Gorm glé ar chúlra cúir, oíche mhara sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Glas giúise ar chúlra caonaigh, fásra coille sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Corcra labhandair ar bhán liathchorcra, oíche mhuave sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Cian leictreach agus violet, oíche dhúigh sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Ór snasta ar pháipéar uachtair, donn te sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Oráiste aibhleoige ar chúlra péitseoige, lonrú dearg sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Dubh agus bán glan, na leibhéil déine amháin i ndath.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Turcaid murlaigh, gormghlas domhain sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Pluma agus bándearg, veilbhit dhorcha sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Gorm geal ar liath scamaill, gualdubh sa mhód dorcha, flanndearg do rabhaidh.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Plúiréis láidir ar bhán péarla, spéirghorm, mismín agus péitseog mar leibhéil déine, oíche ghormach sa mhód dorcha.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Liathchorcra agus bándearg ar bhán, dúghorm sa mhód dorcha, spéirghorm don fhaisnéis.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Dúch dubh ar bhánbhuí, aon ghorm dúigh discréideach amháin.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Ómra fabhraithe ar bhán glan, dubh iomlán sa mhód dorcha.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Leathanach aondathach, gan cúlra tarraingthe taobh thiar den ábhar.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>Blotaí móra pastail den phailéad ag imeacht le sruth go mall taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Diosca fabhraithe claonta timpeall ar pholl dubh, ag casadh go mall taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Greille mhín ailtire ag sleamhnú go mall go fiarthrasna taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Cuilithíní comhlárnacha cloiche ag scimeáil, ag leathnú agus ag céimniú taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Boilgeoga solais doiléire ag análú agus ag imeacht go mall taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Greille synthwave i bpeirspictíocht ag rásáil i dtreo léaslíne lonrach taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Blotaí dúigh ag leathadh go mall ar an bpáipéar, cosúil le huiscedhath, taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Gathanna gréine retro ag casadh go mall taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Réaltaí picteilíní ag drithliú agus ag scrollú i bparallaics taobh thiar den leathanach.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Frithchaithimh uisce ag cuilithíní agus cúpla duilleog lile uisce ag imeacht le sruth.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Loinnir mhoiré ag sleamhnú thar veilbhit fhillte.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Línte comhairde léarscáile topagrafaí ag tonnadh go mall.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Cruthanna geoiméadracha pastail ag snámh, i stíl Memphis.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Greille an-mhín poncanna ag preabadh go séimh.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>Cló chomhéadan an chórais, gan searifeanna.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Cló neodrach gan searifeanna deartha do scáileáin (cló gréasáin saor).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Foircinn chruinne, ton cairdiúil.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Cló oscailte éadrom gan searifeanna.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Ciorcail agus línte díreacha glana, cuma nua-aimseartha.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Caol agus rialta, léitear é mar dheais.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Leathan agus an-inléite, deartha le haghaidh léitheoireacht líofa (cló gréasáin saor).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Cló léitheoireachta le searifeanna (cló gréasáin saor).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Searifeanna míne agus codarsnacht mheasartha.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Aonspásáilte, gach carachtar ar an leithead céanna (cló gréasáin saor).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>Físeán de {0}</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Físeán</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Micreafón balbhaithe</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Scáileán á roinnt</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Ceamara ar siúl</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Lánscáileán</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Scoir den lánscáileán</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Oscail i bhfuinneog nua</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Dún an fhuinneog</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Líníocht ar an bhfíseán</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Gníomhartha físeáin</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Zúmáil isteach</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Zúmáil amach</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Ar ais go 100 %</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Súmáil {0}%</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Léarscáil</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Zúmáil isteach</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Zúmáil amach</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© rannpháirtithe OpenStreetMap</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>Bogann na saigheada an léarscáil, zúmálann + isteach agus - amach.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>Bogann na saigheada an marcóir seo, le Shift i gcéimeanna níos mó.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Ar ais go barr</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Tá leagan nua ar fáil</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Athlódáil an leathanach chun é a úsáid.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Athlódáil</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Cad atá nua</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Nuashonraithe go leagan {0}</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Féach cad atá nua</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Nótaí eisiúna</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Níl aon athrú curtha síos.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Sceideal</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Cineál sceidil</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Gach lá</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Laethanta roghnaithe</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>Gach N uair</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Gach mí</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Casta</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Am</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>Laethanta na seachtaine</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Gach</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>Ag nóiméad</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>Lá den mhí</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Slonn cron</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Réimsí, in ord: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>An chéad rith eile</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Crios ama: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>Gan rith sna blianta amach romhainn.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Níl aon sceideal socraithe.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Soicindí</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Nóiméid</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Uaireanta</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>Laethanta den mhí</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Míonna</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>Laethanta na seachtaine</value></data>
+  <data name="CronAny" xml:space="preserve"><value>aon luach</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Cuir slonn cron isteach.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>Táthar ag súil le {0} réimse scartha le spásanna.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Luach neamhbhailí sa réimse {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Níl réamhamharc ar fáil: ní léann an t-eagarthóir seo L, W, # ná macraí ar nós @daily. Ní athraítear an luach.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Gach lá ag {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Gach seachtain: {0}, ag {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Gach {0} {1}, ag nóiméad {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Gach mí, ar lá {0}, ag {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>Ní mór do lá a bheith ag teacht leis an dá réimse lae.</value></data>
+</root>

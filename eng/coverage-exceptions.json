@@ -1,0 +1,227 @@
+{
+  "$comment": "Écarts de couverture définitifs de la RCL (PLAN-014) : lignes et branches qu'aucun test ne peut atteindre, avec leur raison. lines et branches sont les maxima admis pour le fichier ; un écart non admis ici ni dans eng/coverage-baseline.json fait échouer eng/Test-Coverage.ps1.",
+  "exceptions": [
+    {
+      "file": "Internal/HtmlEditorVisualSurface.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "Ready refuse une surface démontée dont le module est chargé : c'est l'état de la face source, où chaque appelant teste d'abord la face (Visual) et ne lit donc jamais Ready. La garde reste pour qu'un futur appelant n'écrive pas dans une surface démontée."
+    },
+    {
+      "file": "Internal/LyraHtmlText.cs",
+      "lines": 2,
+      "branches": 1,
+      "reason": "AppendChildren saute un nœud ni texte ni élément (commentaire, instruction) : l'assainisseur les retire avant l'analyse, aucun n'arrive jusque-là. Le saut reste pour qu'un tel nœud ne soit jamais écrit dans le texte exporté."
+    },
+    {
+      "file": "Internal/GridScriptBridge.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "À la disposition, des info-bulles non installées alors que le module est chargé : seul un rendu dont l'installation a échoué y mène, et cet échec emporte le circuit avant la disposition (OnAfterRenderAsync ne passe pas par une ErrorBoundary). La condition reste : la page compte les grilles qui ont installé les écouteurs partagés, une désinstallation de trop priverait les autres."
+    },
+    {
+      "file": "Components/Data/LyraSpreadsheet.razor.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "CommitAsync sans saisie en cours : seul un second Entrée ou Tab déjà en vol sur Blazor Server y mène (le serveur garde le gestionnaire de l'éditeur retiré jusqu'à l'accusé du rendu), ce que bUnit ne peut pas livrer après le rendu. Sans la garde, ce second appui écrirait un brouillon vide et effacerait la cellule."
+    },
+    {
+      "file": "Components/Data/LyraKanban.razor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "PlaceWithout pour une carte absente de la colonne visée : seul un dragenter déjà en vol sur Blazor Server, parti d'un rendu antérieur à un rafraîchissement des cartes, porte une colonne et un index qui ne vont plus ensemble ; bUnit ne livre pas un événement d'un gestionnaire retiré. La carte tombe alors en fin de colonne au lieu d'un index -1 envoyé à OnItemMove."
+    },
+    {
+      "file": "Internal/GridSelection.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "IndexOfVisible ne trouve pas la colonne d'une cellule cliquée : le rappel est construit au rendu pour une colonne visible, seul un clic déjà en vol sur Blazor Server, parti d'un rendu antérieur au masquage de la colonne, y mène ; bUnit ne livre pas l'événement d'une cellule retirée. La garde rend -1 au lieu d'un index d'une autre colonne."
+    },
+    {
+      "file": "Components/Data/LyraDataGridColumn.razor.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "Equivalent compare les types des cibles de deux délégués de même méthode mais inégaux : leurs cibles sont alors non nulles, sauf pour un délégué statique fermé sur null (Delegate.CreateDelegate). Les ?. restent pour qu'un tel délégué ne lève pas pendant le rendu."
+    },
+    {
+      "file": "Internal/MindMapContextMenu.cs",
+      "lines": 0,
+      "branches": 5,
+      "reason": "Les actions du menu (couleur, ajout de nœud, fermeture) sans menu ouvert, et IsNodeGroup sur un menu sans nœud ou dont le nœud n'est plus dessiné : les pastilles ne sont dessinées que pour un menu ouvert sur un nœud, et toute nouvelle carte ferme le menu ; seul un clic déjà en vol sur Blazor Server, parti d'un rendu antérieur, y mène. Les gardes évitent d'agir sur un nœud absent."
+    },
+    {
+      "file": "Internal/MindMapEditor.cs",
+      "lines": 2,
+      "branches": 5,
+      "reason": "Gardes que les appelants vérifient déjà : SelectedNode d'un identifiant que Prune a déjà retiré, CancelLinkMode hors mode lien (seul Échap l'appelle, après avoir testé IsLinking), SelectNodeAsync d'un nœud non dessiné ou de null avec une sélection (les gestes, le clavier et le menu ne passent que des nœuds dessinés), SetNodeGroupAsync d'un nœud disparu (clic en vol). Elles gardent l'éditeur cohérent si un futur appelant les oublie."
+    },
+    {
+      "file": "Internal/MindMapModel.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "TakeNextId reprend sa boucle quand node_N existe déjà : NextNumericId part du plus grand node_N du document à chaque Set, donc l'identifiant proposé est libre au premier tour. La boucle reste pour qu'un identifiant ne soit jamais réutilisé."
+    },
+    {
+      "file": "Components/Diagram/LyraMindMapNodeProperties.razor.cs",
+      "lines": 0,
+      "branches": 4,
+      "reason": "Le panneau n'est dessiné qu'avec un nœud sélectionné : SelectedGroup et EditAsync sans nœud ne sont atteints que par une saisie déjà en vol sur Blazor Server après la fin de la sélection. SetGroupAsync d'un groupe nul ou hors palette : la liste déroulante et les pastilles ne proposent que la palette. La liaison exige une propriété (FieldIdentifier), d'où SelectedGroup."
+    },
+    {
+      "file": "Internal/LyraHtmlSanitizer.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "KeepChildren d'un conteneur sans parent : les conteneurs retirés sont des éléments du corps du document analysé, qui ont toujours un parent, même quand un conteneur englobant a été détaché avant eux. La garde évite une exception sur un nœud racine."
+    },
+    {
+      "file": "Components/Scheduling/LyraCronEditor.razor.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "ErrorText sans erreur : le balisage et ReportRefusal ne le lisent que pour un texte faux ou non lu (IsWrong, Unsupported), et chacun de ces cas a son texte. Le cas par défaut rend null pour qu'un futur appelant n'affiche jamais un message sans erreur."
+    },
+    {
+      "file": "Components/Scheduling/LyraScheduler.razor.cs",
+      "lines": 2,
+      "branches": 4,
+      "reason": "Clic, prise, glisser et pose d'un rendez-vous dont l'original n'est plus dans Items, et pose sans rendez-vous porté : chaque rendu retire le port d'un rendez-vous disparu et le bouton de pose n'existe que pendant un port ; seul un événement déjà en vol sur Blazor Server, parti d'un rendu antérieur, y mène."
+    },
+    {
+      "file": "Components/Pages/LyraWizard.razor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "PreviousAsync à la première étape : le bouton Précédent n'est dessiné qu'à partir de la deuxième ; seul un clic déjà en vol sur Blazor Server y mène."
+    },
+    {
+      "file": "Components/Theming/LyraAppearanceWindow.razor.cs",
+      "lines": 2,
+      "branches": 0,
+      "reason": "TextSizeValue et ControlSizeValue ne servent que de cible à l'expression de liaison des curseurs (ValueExpression, lue par FieldIdentifier sans être évaluée) : leur corps n'est jamais exécuté."
+    },
+    {
+      "file": "Internal/HtmlEditorProofreading.cs",
+      "lines": 2,
+      "branches": 5,
+      "reason": "Proofreader sans passage ouvert, LoadSuggestionsAsync et RecordAsync sans passage ou sans relecteur : Proofreader n'est lu qu'avec un passage ouvert, le menu n'appelle LoadSuggestionsAsync qu'à son ouverture, sur le passage qu'il vient d'ouvrir, et ne dessine les entrées de RecordAsync que tant que le passage a un relecteur (elles disparaissent quand les extensions changent) ; seul un clic déjà en vol sur Blazor Server y mène."
+    },
+    {
+      "file": "Components/Feedback/LyraStatusBadge.razor.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "TimestampText sans horodatage : il n'est lu que dans la marque « périmé », qui exige un horodatage. Un délai négatif au moment de poser la minuterie : la valeur vient d'être lue non périmée sur la même horloge, seul un temps écoulé entre les deux lectures (une horloge avancée par un autre fil) y mène ; le délai est alors ramené à zéro."
+    },
+    {
+      "file": "Components/Forms/LyraNumeric.razor.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "ClampToBounds d'une valeur nulle : InputBase ne passe à TryParseValueFromString qu'un texte non vide pour un type nullable, et la conversion d'un texte non vide ne donne jamais null ; un type non nullable ne peut pas valoir null. La garde évite de comparer null aux bornes."
+    },
+    {
+      "file": "Internal/PhosphorIconGlyphs.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "Le catalogue d'icônes est une ressource incorporée à l'assemblage par le projet : son absence est une erreur de construction, que l'exception nomme au lieu d'une NullReferenceException."
+    },
+    {
+      "file": "Internal/GridLayoutInterop.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "ApplyColumnLayoutAsync sans module : ses deux appelants viennent d'attendre le module (ModuleAsync, la synchronisation du défilement) ; seule une disposition de la grille survenue pendant ces attentes le retire, ce que bUnit ne sait pas intercaler. La garde évite d'appeler un module libéré (leçon de LyraDialog, 1f70239)."
+    },
+    {
+      "file": "Components/Actions/LyraSplitButton.razor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "OpenAsync d'un bouton désactivé : la flèche est alors un LyraButton désactivé, qui ne reçoit ni clic ni focus, donc ni touche ; seul l'état occupé (Busy), qui garde le focus, atteint la garde."
+    },
+    {
+      "file": "Internal/GridFilterEditor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "FilterSummary d'un filtre actif sans aucune condition : IsActive exige une première ou une seconde condition, donc first ou second n'est jamais nul à la fois ; le repli vide reste pour ne jamais écrire null dans l'en-tête."
+    },
+    {
+      "file": "Components/Charts/LyraChartContext.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "VisibleCategoryIndexes avec un pas de catégorie nul ou négatif : au-delà de deux catégories, deux positions voisines diffèrent toujours d'une largeur de tracé positive."
+    },
+    {
+      "file": "Components/Charts/ChartBandLayout.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "StackBaseline qui parcourt toutes les séries sans trouver la sienne : elle n'est appelée que pour une série enregistrée, qui figure donc dans la liste et arrête la boucle."
+    },
+    {
+      "file": "Components/Charts/LyraChartGeometry.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "Domains d'une liste vide : AreaPoints rend déjà une chaîne vide sans points, et les autres appelants (Points, ProjectedPoint, ColumnRect, BarRect) indexent un point existant. La garde évite Min et Max sur une suite vide."
+    },
+    {
+      "file": "Components/Editor/LyraHtmlEditor.razor.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "SurfaceReference en face visuelle sans surface montée : SyncAsync revendique le montage avant tout await, au rendu qui suit le passage en face visuelle ; seule une commande déjà en vol entre ce passage et ce rendu y mène."
+    },
+    {
+      "file": "Internal/HtmlEditorPanelActions.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "InsertPaletteCharacterAsync verrouillé ou en face source : la palette n'est dessinée qu'en face visuelle et déverrouillée, seul un clic en vol l'atteint."
+    },
+    {
+      "file": "Components/Forms/LyraTemplateForm.razor",
+      "lines": 0,
+      "branches": 1,
+      "reason": "Le rendu sans contexte d'édition résolu : OnParametersSet lève sans Model ni EditContext et résout toujours l'un des deux avant le premier rendu."
+    },
+    {
+      "file": "Components/Forms/LyraTextBox.razor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "CopyAsync sans texte en attente et sans valeur (CurrentValueAsString nul) : le bouton de copie est désactivé quand la valeur est vide (Disabled || IsNullOrEmpty), un LyraButton désactivé ne reçoit aucun clic."
+    },
+    {
+      "file": "Components/Theming/LyraThemePresets.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "DefaultFontFor d'un thème sans police ou d'une police hors catalogue : les 15 thèmes du catalogue déclarent chacun une police du catalogue, invariant que fixe EveryCatalogueTheme_NamesACatalogueFont_ItsDefault ; le repli sert un futur thème."
+    },
+    {
+      "file": "Internal/GridColumnLayout.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "ParseWidth : test de nullité que le compilateur engendre en tête d'un switch sur une chaîne (offset IL 126) ; l'unité vient de ReadOnlySpan.ToString().ToLowerInvariant(), jamais nulle."
+    },
+    {
+      "file": "Internal/GridDataView.cs",
+      "lines": 2,
+      "branches": 3,
+      "reason": "VisibleItems d'une grille virtualisée : RenderRows rend les lignes virtuelles avant de le lire, et les deux commandes d'en-tête qui le lisent (tout sélectionner, tout déplier) ne sont pas proposées en mode virtuel. TryGetVirtualItem hors de la liste locale : la fenêtre est recalculée sur la liste courante avant chaque rendu (vérifié : une liste qui rétrécit sous une grille défilée ne l'atteint pas)."
+    },
+    {
+      "file": "Internal/GridNewRowHighlight.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "MarkNewRows : test du délégué que le compilateur met en cache dans la fermeture (offset IL 101) ; chaque appel crée une nouvelle fermeture, le cache y est toujours vide."
+    },
+    {
+      "file": "Internal/Theming/ThemePresetFactory.cs",
+      "lines": 0,
+      "branches": 2,
+      "reason": "ExtraSeries, seconde boucle : test du délégué que le compilateur met en cache dans la fermeture (offset IL 217, toujours vide à chaque appel), et fin d'énumération après un ajout (offset IL 302) : dix candidates pour trois places, la boucle s'arrête à trois bien avant d'épuiser la liste."
+    },
+    {
+      "file": "Components/Data/LyraSortableList.razor.cs",
+      "lines": 0,
+      "branches": 1,
+      "reason": "IsUnchanged sans élément porté : seul DropAsync l'appelle, et seulement pendant un déplacement (clavier ou pointeur), quand la liste portée a au moins un élément. La garde reste pour qu'un futur appelant ne lise jamais le premier élément d'une liste vide."
+    },
+    {
+      "file": "Components/Media/LyraMediaTile.razor.cs",
+      "lines": 1,
+      "branches": 1,
+      "reason": "SetZoomAsync vers le niveau déjà affiché : zoom arrière et retour à 100 % sont désactivés à 100 %, zoom avant au maximum, et un LyraButton désactivé ne reçoit aucun clic ; entre les bornes, un pas d'un quart change toujours le niveau au centième. La garde reste pour que ZoomChanged ne soit jamais levé sans changement."
+    }
+  ]
+}

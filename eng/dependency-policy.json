@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-09",
+  "packages": {
+    "bunit": {
+      "version": "2.15.2",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/bunit/"
+    },
+    "coverlet.MTP": {
+      "version": "10.1.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/coverlet.MTP/"
+    },
+    "HtmlSanitizer": {
+      "version": "11.0.90",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/HtmlSanitizer/"
+    },
+    "Microsoft.Extensions.Localization": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Localization/",
+      "frameworkVersions": {
+        "net10.0": {
+          "version": "10.0.16",
+          "status": "latest-stable-patch",
+          "reason": "The package also targets net10.0 (user decision 2026-11-11): its .NET 10 build references the latest stable 10.0 patch, so a .NET 10 consumer never pulls an 11.0 framework package."
+        }
+      }
+    },
+    "Microsoft.Extensions.Identity.Core": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Identity.Core/",
+      "frameworkVersions": {
+        "net10.0": {
+          "version": "10.0.16",
+          "status": "latest-stable-patch",
+          "reason": "Test only: the library suite also runs on net10.0, where it compares LyraPasswordStrength with the password validator of ASP.NET Core 10."
+        }
+      }
+    },
+    "Microsoft.AspNetCore.Components.Web": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.Web/",
+      "frameworkVersions": {
+        "net10.0": {
+          "version": "10.0.16",
+          "status": "latest-stable-patch",
+          "reason": "The package also targets net10.0 (user decision 2026-11-11): its .NET 10 build references the latest stable 10.0 patch, so a .NET 10 consumer never pulls an 11.0 framework package."
+        }
+      }
+    },
+    "Microsoft.CodeAnalysis.CSharp": {
+      "version": "5.12.0",
+      "status": "toolchain-bound",
+      "reason": "The compiler of the .NET 11 SDK floor (11.0.101), now published on NuGet.org: a Roslyn analyzer cannot reference a compiler newer than the SDK that loads it (CS9057), and a project that references this repository by ProjectReference loads the analyzers with its own SDK, so the analyzers stay on the compiler of the SDK floor. Exception: the analyzer shipped in the NuGet package (src/LyraEuropa.Blazor.Analyzers) overrides this with 5.0.0 (VersionOverride), the Roslyn of SDK 10.0.100, so every .NET 10 SDK loads it; eng/Test-Package.ps1 enforces that bound.",
+      "source": "https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp/"
+    },
+    "Microsoft.AspNetCore.Components.WebView": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.WebView/"
+    },
+    "Microsoft.Web.WebView2": {
+      "version": "1.0.4370.26",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Web.WebView2/"
+    },
+    "Microsoft.AspNetCore.Components.WebView.Maui": {
+      "version": "11.0.20",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.WebView.Maui/"
+    },
+    "Microsoft.Maui.Controls": {
+      "version": "11.0.20",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Maui.Controls/"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.WebAssembly/"
+    },
+    "Microsoft.AspNetCore.Components.Gateway": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.Gateway/"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly.Server": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Components.WebAssembly.Server/"
+    },
+    "Microsoft.Testing.Extensions.TrxReport": {
+      "version": "2.5.3",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Testing.Extensions.TrxReport/"
+    },
+    "xunit.v3": {
+      "version": "4.0.4",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/xunit.v3/"
+    },
+    "Microsoft.AspNetCore.Mvc.Testing": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.AspNetCore.Mvc.Testing/"
+    },
+    "Microsoft.EntityFrameworkCore.Design": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.EntityFrameworkCore.Design/"
+    },
+    "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore": {
+      "version": "11.0.1",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore/"
+    },
+    "Npgsql.EntityFrameworkCore.PostgreSQL": {
+      "version": "11.0.0",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Npgsql.EntityFrameworkCore.PostgreSQL/"
+    },
+    "Testcontainers.PostgreSql": {
+      "version": "4.17.0",
+      "status": "latest-stable",
+      "source": "https://www.nuget.org/packages/Testcontainers.PostgreSql/"
+    }
+  },
+  "images": {
+    "postgres": {
+      "reference": "postgres:18-alpine@sha256:10a5c69a83035ab5239f5620d708520e8b28f5aa1f2b20143e6024532edadfb5",
+      "reviewedAt": "2026-11-01",
+      "source": "https://hub.docker.com/_/postgres"
+    }
+  },
+  "toolchain": {
+    "sdk": "11.0.101",
+    "rollForward": "latestFeature"
+  }
+}

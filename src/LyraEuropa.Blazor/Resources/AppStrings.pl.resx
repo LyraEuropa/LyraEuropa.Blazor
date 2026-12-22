@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>Przesyłanie nie powiodło się.</value></data>
+  <data name="Today" xml:space="preserve"><value>Dzisiaj</value></data>
+  <data name="Retry" xml:space="preserve"><value>Spróbuj ponownie</value></data>
+  <data name="Loading" xml:space="preserve"><value>Ładowanie…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Jasny</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Ciemny</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Systemowy</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Menu aplikacji</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Język</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Rola</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Ustawienia</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Wyloguj</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Wdrożono {0} o {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Przełącz na następny tryb</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Tryb</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Ten motyw jest zawsze ciemny</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Motyw</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Paleta</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Czcionka</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Rozmiar</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Gęstość</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Szerokość</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>Wyśrodkowana</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Pełna szerokość</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Animacja</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Tło</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Brak</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Kontrolki</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Domyślnie</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Losowo</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Wylosuj motyw, paletę, czcionkę i tło</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Zastosuj</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Przywróć</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Przywróć wszystko</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>domyślnie</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Zmniejsz rozmiar tekstu</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Zwiększ rozmiar tekstu</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Zmniejsz rozmiar kontrolek</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Zwiększ rozmiar kontrolek</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Styl</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Układ</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Motyw i rozmiary</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Motyw, paleta i rozmiary</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Tekst {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Tekst {1} · {2} · Kontrolki {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Kompaktowa</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Komfortowa</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Przestronna</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Wskaźnik</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Kategoria</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Wartość</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>Seria {0}</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>Wyszukiwanie nie powiodło się. Zmień wpisany tekst, aby spróbować ponownie.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>Dostępny 1 wynik.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>Dostępne wyniki: {0}.</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Wybrano: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Wartość autouzupełniania jest nieprawidłowa.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Ścieżka nawigacji</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>Wartość pola wyboru jest nieprawidłowa.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>Lista pól wyboru jest nieprawidłowa.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>Kolor musi mieć format #RRGGBB.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Powiadomienia</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Menu kontekstowe</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>Nie udało się załadować siatki.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Szczegóły</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Zaznaczenie</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>Zmień szerokość: {0}</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Edycja</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>Filtruj: {0}</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Brak danych.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Brak wyników pasujących do filtrów.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Wartość</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Filtruj</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Operator filtru dla {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>Drugi operator filtru dla {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>Druga wartość filtru dla {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Operator logiczny dla {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Zastosuj</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Wyczyść</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Pokaż więcej</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Pokaż mniej</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>Od</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Do</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>Filtruj {0} według okresu</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Zawiera</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Nie zawiera</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Równa się</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Różne od</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Zaczyna się od</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Kończy się na</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Większe niż</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Większe lub równe</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Mniejsze niż</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Mniejsze lub równe</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>Jest puste (null)</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>Nie jest puste (null)</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>Jest puste</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Nie jest puste</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>I</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Lub</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Aktywne grupowania</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Brak grupowania.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Grupuj według: {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>Edytuj: {0}</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Usuń grupowanie: {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Rozwiń lub zwiń wszystkie wiersze</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Rozwiń wszystkie grupy</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Zwiń wszystkie grupy</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Odepnij zablokowane kolumny</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Zablokuj kolumny ponownie</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>Pierwsza strona</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>Ostatnia strona</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Wierszy na stronę</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0}–{1} z {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Ładowanie wierszy…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Zwiń wiersz</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Rozwiń wiersz</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Zaznacz wiersz</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Zaznacz wszystkie wyświetlane wiersze</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Arkusz kalkulacyjny</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Wiersz</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Dodaj wiersz</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Kolumna</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Dodaj kolumnę</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Aktywna komórka</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>Zawartość komórki {0}</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>Komórka {0}</value></data>
+  <data name="Save" xml:space="preserve"><value>Zapisz</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Anuluj</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edytuj</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>Ładowanie nie powiodło się.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Brak elementów.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>Wprowadzona data jest nieprawidłowa.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>Wprowadzona data i godzina są nieprawidłowe.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Wybierz datę</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Dzisiaj</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Wyczyść</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>Poprzedni miesiąc</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>Następny miesiąc</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Wybierz godzinę</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Wybierz datę i godzinę</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Teraz</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Zatwierdź</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Godziny</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Minuty</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Sekundy</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>h</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>min</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>s</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>Wprowadzona godzina jest nieprawidłowa.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>d</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>r</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>g</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>s</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Widok dnia</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Koniec okna dialogowego</value></data>
+  <data name="Close" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Początek okna dialogowego</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Wybierz</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Wybór dla {0} jest nieprawidłowy.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>Edytor HTML</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Narzędzia formatowania</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Akcje edytora</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Wyszukiwanie poprawek…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Brak sugestii</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Ignoruj</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Ignoruj wszystkie</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Dodaj do słownika</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Wielkość liter</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>WIELKIE LITERY</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>małe litery</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Każdy Wyraz Z Wielkiej Litery</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Znak specjalny</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Szukaj znaku</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Brak pasujących znaków.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Znaki specjalne</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Wielkie litery</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>Wstaw {0}</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Popularne</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Waluty</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Strzałki</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Matematyczne</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Greckie</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Prawne</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Importuj tabelę</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>Plik {0}, maks. 100 wierszy i 50 kolumn.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>Plik przekracza limity: zachowano tylko jego początek.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>Pierwszy wiersz jako nagłówek</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Wstaw</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Podgląd tabeli</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>Wiersze: {0}, kolumny: {1}</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>Nie udało się odczytać pliku.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>Plik nie zawiera żadnego wiersza.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Ten typ pliku nie jest obsługiwany.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Pokaż bloki</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Wyróżnij</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Prawa autorskie</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Zastrzeżony znak towarowy</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Znak towarowy</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Paragraf</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Znak akapitu</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Krzyżyk</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Podwójny krzyżyk</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Punktor</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Wielokropek</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Półpauza</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Pauza</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Cudzysłów ostrokątny otwierający</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Cudzysłów ostrokątny zamykający</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Pojedynczy cudzysłów ostrokątny otwierający</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Pojedynczy cudzysłów ostrokątny zamykający</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Pojedynczy cudzysłów otwierający</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Apostrof</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Cudzysłów angielski otwierający</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Cudzysłów angielski zamykający</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Stopień</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Plus minus</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Mnożenie</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Dzielenie</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Spacja nierozdzielająca</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Euro</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Funt szterling</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Jen</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Cent</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Rubel</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Rupia</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Won</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Szekel</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Peso</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Lira turecka</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Strzałka w lewo</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Strzałka w prawo</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Strzałka w górę</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Strzałka w dół</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Strzałka lewo-prawo</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Strzałka góra-dół</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Podwójna strzałka w lewo</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Podwójna strzałka w prawo</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Podwójna strzałka w górę</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Podwójna strzałka w dół</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Nowy wiersz</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Strzałka przeciwnie do ruchu wskazówek zegara</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Dla każdego</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>Istnieje</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Zbiór pusty</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Należy do</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Nie należy do</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Zawiera się w</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Zawiera</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Suma zbiorów</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Iloczyn zbiorów</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Koniunkcja</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Alternatywa</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Negacja</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Prawie równe</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Różne od</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Mniejsze lub równe</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Większe lub równe</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Nieskończoność</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Pierwiastek kwadratowy</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Suma</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Iloczyn</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Pochodna cząstkowa</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Całka</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Alfa</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Beta</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Gamma</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Delta</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Epsilon</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Dzeta</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Eta</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Theta</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Jota</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Kappa</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Lambda</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>Mi</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Ni</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Ksi</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Pi</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Rho</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Sigma</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Tau</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Ypsilon</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Fi</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Chi</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Psi</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Omega</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Znak numeru</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Pogrubienie</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Kursywa</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Indeks dolny</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Indeks górny</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Zwiększ wcięcie</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Zmniejsz wcięcie</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Cofnij</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Ponów</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Podgląd zawartości</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Legenda</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Wyświetlany zakres</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>Początek zakresu</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>Koniec zakresu</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>Wybór na liście jest nieprawidłowy.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Połączenie</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Węzeł</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Dodano węzeł {0}.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Usunięte węzły: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Zduplikowano węzeł {0}.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>Mapa uporządkowana.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Osiągnięto maksymalną liczbę węzłów.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>Anulowano tworzenie połączenia.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Usunięto połączenie.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Zaznaczono połączenie.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Utworzono połączenie od {0} do {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Zaznaczone węzły: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Nic nie zaznaczono.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Zmiana ponowiona.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, połączenia: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Zmiana cofnięta.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Powiększenie {0}%.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Uporządkuj</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Pogrubienie</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Mapa myśli</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Wyśrodkuj</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Niebieski</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Szary</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Zielony</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Indygo</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Pomarańczowy</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Różowy</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Fioletowy</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Czerwony</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Morski</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Biały</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Żółty</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Usuń</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Duplikuj</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Dopasuj</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Rozmiar czcionki</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Kursywa</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Strzałki: przechodzenie między węzłami, Home: węzeł centralny, Shift+strzałki: przesuwanie, Enter lub F2: zmiana nazwy, N: nowy węzeł, D: duplikowanie, C: wyśrodkowanie, Delete: usuwanie, + i -: powiększenie, 0: dopasowanie, Ctrl+Z i Ctrl+Y: cofnij i ponów, Shift+F10: menu, Esc: odznaczenie.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Strzałki: przechodzenie między węzłami, Home: węzeł centralny, C: wyśrodkowanie, + i -: powiększenie, 0: dopasowanie, Shift+F10: menu, Esc: odznaczenie.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Esc, aby anulować</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Kliknij węzeł źródłowy</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Kliknij węzeł docelowy</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Akcje mapy</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Nowy</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Kolor</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Wysokość</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Tekst</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Szerokość</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, notatka: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Wybierz węzeł, aby edytować jego właściwości.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Właściwości węzła</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Zmień nazwę węzła</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = rozmiar automatyczny</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Akcje mapy myśli</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Widok miesiąca</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>Wybór wielokrotny jest nieprawidłowy.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Wszystko</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>Wybrano: {0}</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Odznacz wszystko</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Szukaj</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Brak wyników</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Odrzuć powiadomienie</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Pokaż wszystko</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Zwiń</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Otwórz dziennik</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Stan nieokreślony</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>Wprowadzona wartość jest nieprawidłowa.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>Wprowadzona wartość jest nieprawidłowa dla {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Stronicowanie</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>Poprzednia strona</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>Strona {0} z {1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>Następna strona</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Nawigacja</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>Rozwiń lub zwiń: {0}</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Filtruj menu</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Żaden element nie pasuje.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Pokaż hasło</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Ukryj hasło</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Siła hasła</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Słabe</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Średnie</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Dobre</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Silne</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Spełnione kryteria: {0} z {1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>Co najmniej {0, plural, one {# znak} few {# znaki} many {# znaków} other {# znaku}}</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Co najmniej jedna wielka litera</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Co najmniej jedna mała litera</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Co najmniej jedna cyfra</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Co najmniej jeden znak niealfanumeryczny</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>spełnione</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>niespełnione</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Menu profilu</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Postęp</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>W toku</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Strona główna</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Logo</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>Wybór opcji jest nieprawidłowy.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>To pole jest wymagane.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>To pole nie zawiera prawidłowego adresu e-mail.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>Liczba znaków w tym polu musi wynosić co najmniej {0}.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>Liczba znaków w tym polu nie może przekraczać {0}.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>Liczba znaków w tym polu musi wynosić od {0} do {1}.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>Liczba znaków w tym polu musi wynosić dokładnie {0}.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>Poprzedni okres</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>Następny okres</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>Poprzedni dzień</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>Następny dzień</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>Poprzedni tydzień</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>Następny tydzień</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>Poprzedni miesiąc</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>Następny miesiąc</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Widok kalendarza</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Dzień</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Tydzień</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Miesiąc</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>Nie udało się załadować kalendarza.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Godzina</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>Przenieś: {0}</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Umieść tutaj: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Umieść tutaj</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Upuść, aby przenieść {0} na {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Nowe spotkanie: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Anuluj przenoszenie</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>Przenoszenie: {0}. Wybierz nowe miejsce, Esc, aby anulować.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>{0} pozostaje na swoim miejscu.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Nakłada się na {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>Przeniesiono {0} na {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>Wybór segmentowy jest nieprawidłowy.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>Wybór jest nieprawidłowy.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Ocena</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0} z {1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1} z {2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Nawigacja</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Zamknij nawigację</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Trwa ładowanie</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Sterowanie oknem</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Minimalizuj do zasobnika</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimalizuj</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maksymalizuj</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Przywróć</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Zamknij</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Pokaż lub ukryj nawigację</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Przejdź do głównej treści</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>Wartość suwaka jest nieprawidłowa.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>Więcej akcji</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Kroki</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>Wartość przełącznika jest nieprawidłowa.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Karty</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Oś czasu</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Drzewo</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Zwiń</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Rozwiń</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>Ładowanie nie powiodło się.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Wybrane pliki</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Przesyłanie</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Maksymalna liczba plików do wybrania: {0}.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>Plik {0} przekracza maksymalny dozwolony rozmiar.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>Typ pliku {0} jest niedozwolony.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>Wybrano 1 plik.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>Wybrane pliki: {0}.</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Trwa przesyłanie.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>Przesyłanie zakończone.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>Przesyłanie anulowane.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Przeciągnij plik tutaj lub</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Przeciągnij pliki tutaj lub</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>wybierz</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Maks. {0} na plik</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Maks. liczba plików: {0}</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Załączone pliki</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>Usuń {0}</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Przeglądaj</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Nie wybrano pliku</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Brak plików</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 plik</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>Pliki: {0}</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Pokaż wszystkie ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Pokaż mniej</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Usuń wszystkie</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Wszystkie pliki zostały usunięte z listy.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>Usunięto z listy: {0}.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Widok tygodnia</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>Pole {0} jest wymagane.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>Liczba znaków w polu {0} musi wynosić od {1} do {2}.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>Liczba znaków w polu {0} nie może przekraczać {1}.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>Liczba znaków w polu {0} musi wynosić co najmniej {1}.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>Wartość pola {0} musi mieścić się w zakresie od {1} do {2}.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>Pole {0} nie zawiera prawidłowego adresu e-mail.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>Pole {0} nie zawiera prawidłowego adresu internetowego.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>{0} i {1} nie są zgodne.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>Pole {0} nie ma oczekiwanego formatu.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>Pole {0} jest nieprawidłowe.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Brak zadań do wyświetlenia.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Wykres Gantta</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Skala czasu</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Dzień</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Miesiąc</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>T{0}</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Tydzień</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>po {0}</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Zadanie</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, od {1} do {2}, ukończono {3}</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Przebieg</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>Nigdy nie uruchomione:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>anulowany</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>nieudany</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>w toku</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>pominięty</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>udany</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, rozpoczęty o {1}, czas trwania</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Potwierdź</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Wstecz</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Pokaż więcej</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Przewiń tytuł do początku</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Przewiń tytuł do końca</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Nie znaleziono elementu</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Zaloguj się</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Utracono połączenie</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>Połączenie z serwerem zostało przerwane. Aplikacja próbuje je przywrócić.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Nie można nawiązać połączenia</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Automatyczne próby nie powiodły się. Spróbuj ponownie, gdy sieć będzie dostępna.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>Sesja przerwana</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>Serwer odmówił wznowienia sesji. Odśwież stronę, aby kontynuować.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Ponowna próba za {0} s</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Przyczyna: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Połącz ponownie teraz</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Odśwież stronę</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Ponowne łączenie</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>Kroki kreatora</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>Postęp kreatora</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>Krok {0} z {1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>Krok {0} z {1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Wstecz</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Dalej</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Zakończ</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>przed chwilą</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>{0} temu</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>za {0}</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} godz.</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} dzień</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} miesiąc</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} rok</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0, plural, one {# rok} few {# lata} many {# lat} other {# roku}}</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} godz.</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} dzień</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} miesiąc</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} rok</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0, plural, one {# rok} few {# lata} many {# lat} other {# roku}}</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Podkreślenie</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Przekreślenie</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Kod w wierszu</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Styl akapitu</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Akapit</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Nagłówek 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Nagłówek 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Nagłówek 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Nagłówek 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Rozmiar tekstu</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Mały</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Normalny</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Duży</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>Bardzo duży</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Lista punktowana</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Lista numerowana</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Cytat</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Blok kodu</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Link</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Usuń link</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Wyrównaj do lewej</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Wyśrodkuj</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Wyrównaj do prawej</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Wyjustuj</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Wstaw tabelę</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Wyczyść formatowanie</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>Źródło HTML</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Polecenie</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Wytnij</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Kopiuj</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Wklej</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Nowy akapit</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Wstaw wiersz powyżej</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Wstaw wiersz poniżej</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Usuń wiersz</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Wstaw kolumnę przed</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Wstaw kolumnę po</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Usuń kolumnę</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Scal z komórką po prawej</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Scal z komórką poniżej</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Podziel komórkę</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Rozciągnij komórkę</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Adres linku</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Zastosuj</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Anuluj</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>Adres odrzucony: użyj adresu względnego, http, https, mailto lub tel.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Edytor tekstu</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Statystyki dokumentu</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Słowa: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Znaki: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Eksportuj do HTML</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Eksportuj jako tekst</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Dokument</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Edytor kodu</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>Ładowanie edytora kodu.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>Nie udało się załadować edytora Monaco: kod jest edytowany jako zwykły tekst.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>Wiersz {0}, kolumna {1}</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+kliknięcie, aby otworzyć link</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>nieaktualne</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Ostatnia aktualizacja: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Dziennik</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Na razie brak wierszy.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Szukaj w dzienniku</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Wszystkie poziomy</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Minimalny poziom</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} i poważniejsze</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>Poprzednie dopasowanie</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>Następne dopasowanie</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Brak dopasowań</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0} z {1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Śledź</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Przejdź do najnowszych wierszy</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>Nowe wiersze: {0}</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Śledzenie</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Debugowanie</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Informacja</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Ostrzeżenie</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Błąd</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Krytyczny</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Kopiuj</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Skopiowano do schowka</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>Kopiowanie nie powiodło się</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Pokaż wartość</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Ukryj wartość</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Kod</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Brak treści do wyświetlenia.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Zawijanie wierszy</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Otwórz link</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Brak zmian.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>Dodane wiersze: {0}, usunięte wiersze: {1}</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Plik binarny: brak wierszy do porównania.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Brak zmienionych wierszy.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Wiersz przed</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Wiersz po</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Zawartość</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Dodano: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Usunięto: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} na {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Zmiana</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Zmodyfikowany</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Dodany</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Usunięty</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Zmieniona nazwa</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>Pole {0} jest wymagane.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>Pole {0} musi być liczbą.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>Wartość pola {0} musi wynosić co najmniej {1}.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>Wartość pola {0} może wynosić najwyżej {1}.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>Pole {0} musi mieć jedną z proponowanych wartości.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Historia stanów</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Brak stanów do wyświetlenia</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Tablica kart</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Spacja lub Enter, aby podnieść kartę, strzałki, aby ją przesunąć, Spacja lub Enter, aby ją upuścić, Esc, aby anulować.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>Podniesiono kartę {0}, kolumna {1}, pozycja {2} z {3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}: kolumna {1}, pozycja {2} z {3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>Upuszczono kartę {0}, kolumna {1}, pozycja {2} z {3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Przenoszenie anulowane: karta {0} pozostaje w kolumnie {1}.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Brak kart</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Karty: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Lista do uporządkowania</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Spacja lub Enter, aby podnieść element, strzałki, aby go przesunąć, Spacja lub Enter, aby go upuścić, Esc, aby anulować.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>Ctrl i Spacja zaznaczają lub odznaczają element.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>Podniesiono: {0}, pozycja {1} z {2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Podniesione elementy: {0}, pozycja {1} z {2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Pozycja {0} z {1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Nad: {0}.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Upuszczono, pozycja {0} z {1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Upuszczono na: {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Przenoszenie anulowane.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Zaznaczone elementy: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Historia commitów</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Brak commitów</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>Upłynęło {0}% zwykłego czasu trwania</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>powyżej zwykłego czasu trwania</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Porównanie</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Przed</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Po</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>Nie udało się załadować edytora Monaco: obie wersje są wyświetlane jako zwykły tekst, bez oznaczenia różnic.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>Poprzednia zmiana</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>Następna zmiana</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Commit scalający.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(otwiera się w nowej karcie)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Eksportuj do Markdown</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Limit wierszy: {0}</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Wygenerowano (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Wyeksportowane wiersze: {0} z {1} oczekiwanych</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Wyeksportowane wiersze: {0} z co najmniej {1}</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Eksport obcięty: wyeksportowano {0} z {1, plural, one {# wiersza} few {# wierszy} many {# wierszy} other {# wiersza}}, osiągnięto limit {2, plural, one {# wiersza} few {# wierszy} many {# wierszy} other {# wiersza}}.</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Eksport niekompletny: wyeksportowano {0} z {1, plural, one {# oczekiwanego wiersza} few {# oczekiwanych wierszy} many {# oczekiwanych wierszy} other {# oczekiwanego wiersza}}, dane zmieniły się podczas odczytu.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Ograniczony eksport: osiągnięto limit {0, plural, one {# wiersza} few {# wierszy} many {# wierszy} other {# wiersza}}, a źródło nie podaje łącznej liczby, może istnieć więcej wierszy.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Brak wierszy.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Pomoc</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>dd</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>mm</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>rrrr</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>Eksport tabeli</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Eksportuj jako {0}</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Kopiuj jako Markdown</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Eksport nie powiódł się.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Zarejestruj się</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Nie masz konta?</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Niezapisane zmiany</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Niektóre zmiany nie zostały zapisane. Opuścić stronę bez ich zapisania?</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Wyjdź bez zapisywania</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Pozostań na stronie</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Więcej akcji</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Wygląd</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Wybierz kolumny</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>Przesuń {0} w lewo</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>Przesuń {0} w prawo</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>Kolumna {0} pokazana</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>Kolumna {0} ukryta</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>Kolumna {0} przeniesiona na pozycję {1} z {2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Przywróć układ</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Układ kolumn przywrócony</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>Zablokuj kolumnę {0}</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>Kolumna {0} zablokowana</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>Kolumna {0} odblokowana</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Strefa zagrożenia</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Usuń</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Tej operacji nie można cofnąć. Czy chcesz kontynuować?</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>Szablon wiadomości e-mail</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Temat</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Wstaw zmienną</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Szablon</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Treść wiadomości</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Podgląd</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Temat: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Wyślij wiadomość testową</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Wstaw blok</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Pasek</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Informacja</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Sukces</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Ostrzeżenie</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Niebezpieczeństwo</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Przycisk: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Skopiowano</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>B</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>KB</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>MB</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>GB</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>TB</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>s</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>min</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>h</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>d</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0, plural, one {# błąd do poprawienia} few {# błędy do poprawienia} many {# błędów do poprawienia} other {# błędu do poprawienia}}</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Szukaj w witrynie</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Szukaj…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Brak wyników</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: ukończono {1} z {2, plural, one {# przejścia} few {# przejść} many {# przejść} other {# przejść}}</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: ukończono {1} z {2, plural, one {# przejścia} few {# przejść} many {# przejść} other {# przejść}}, jedno w toku</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Obszar rysowania</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Rysuj myszą, rysikiem lub palcem. Ctrl+Z cofa ostatnią kreskę, a Delete czyści rysunek.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Narzędzia rysowania</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Kolor kreski</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Grubość kreski</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Cofnij ostatnią kreskę</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Wyczyść rysunek</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Cofnięto ostatnią kreskę</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>Wyczyszczono rysunek</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Pióro</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Gumka</value></data>
+  <data name="InkErased" xml:space="preserve"><value>Kreski usunięte</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Scena multimedialna</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>Pokaż {0} w dużym rozmiarze</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>{0} jest teraz wyświetlany w dużym rozmiarze</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>Element {0}</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Dokument</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Pasek narzędzi dokumentu</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Pomniejsz</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Powiększ</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Dopasuj do szerokości</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>Strona {0} / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>Strona {0} z {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Brak stron do wyświetlenia.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>Akapit {0} z {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Tekst do edycji</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>do uzupełnienia</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Wstaw rysunek</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Zastąp rysunek</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Rysunek</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Zatwierdź</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Dodaj do ulubionych</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Usuń z ulubionych</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Usuń</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Czas trwania</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Stonowany styl aplikacji biznesowej, promień 2,5 px, dyskretne uniesienie, czcionka bezszeryfowa.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Ostre narożniki, bez cienia, rozstrzelone wersaliki.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Wszystko zaokrąglone, przyciski w kształcie pigułki, cienki kontur i miękki cień zamiast obramowania.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Duże zaokrąglenia i kolorowe poświaty z koloru akcentu.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Elektryczna noc: poświaty akcentu, barwione obramowania, mocno rozstrzelone wersaliki.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Atrament na papierze: linie 2 px, szeryfy, bez cienia.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Grube kontury i twarde przesunięte cienie bez rozmycia.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>Konsola ośmiobitowa: schodkowe ramki, czcionka ekranowa.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Asymetryczne narożniki w kształcie liścia i odblaski laguny.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Fazy, wewnętrzne połyski i głębokie cienie.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Powierzchnie wymodelowane w stronie: miękkie jasne i ciemne cienie, wciśnięte przy kliknięciu.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Panele z matowego szkła na dużych pastelowych plamach, jasny kontur i duże zaokrąglenia.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Płaskie kolory bez cienia i gradientu, przyciski w kształcie pigułki i pełne karty.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Czerń na bieli, cienkie linie, ostre narożniki i bardzo duże pogrubione nagłówki.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Nachylony dysk akrecyjny powoli obracający się za stroną: głęboka czerń i świetlny dysk w trybie ciemnym, jasna strona i ten sam dysk atramentem, w odwróconych kolorach, w trybie jasnym; ledwie przesłonięte karty.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Indygo w obu trybach, wyraziste poziomy ważności.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Intensywny błękit na tle morskiej piany, morska noc w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Zieleń jodły na tle mchu, poszycie leśne w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Lawendowy fiolet na liliowej bieli, fiołkoworóżowa noc w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Elektryczny cyjan i fiolet, atramentowa noc w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Polerowane złoto na kremowym papierze, ciepły brąz w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Pomarańcz żaru na brzoskwiniowym tle, czerwona poświata w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Czysta czerń i biel, tylko poziomy ważności w kolorze.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Turkus laguny, głęboka niebieskozielona barwa w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Śliwka i róż, ciemny aksamit w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Żywy błękit na chmurnej szarości, antracyt w trybie ciemnym, pomarańczowa czerwień w alertach.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Wyraziste indygo na perłowej bieli, błękit, mięta i brzoskwinia jako poziomy ważności, niebieskawa noc w trybie ciemnym.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Liliowy i róż na bieli, granat w trybie ciemnym, błękit dla informacji.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Czarny atrament na złamanej bieli, jeden dyskretny atramentowy błękit.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Bursztyn akrecji na czystej bieli, głęboka czerń w trybie ciemnym.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Jednolita strona, bez tła rysowanego za treścią.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>Duże pastelowe plamy z palety, powoli dryfujące za stroną.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Nachylony dysk akrecyjny wokół czarnej dziury, powoli obracający się za stroną.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Cienka siatka architekta, powoli przesuwająca się po skosie za stroną.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Koncentryczne kręgi kamyka puszczanego po wodzie, rozszerzające się i znikające za stroną.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Rozmyte bańki światła, które oddychają i powoli dryfują za stroną.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Siatka synthwave w perspektywie, pędząca ku świetlistemu horyzontowi za stroną.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Plamy atramentu powoli rozlewające się po papierze jak akwarela za stroną.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Promienie słońca w stylu retro, powoli obracające się za stroną.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Pikselowe gwiazdy, które migoczą i przesuwają się z paralaksą za stroną.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Falujące odblaski wody i kilka dryfujących liści lilii wodnej.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Połysk mory sunący po udrapowanym aksamicie.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Poziomice mapy topograficznej, powoli falujące.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Unoszące się pastelowe kształty geometryczne w stylu Memphis.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Bardzo drobny raster kropek, łagodnie pulsujący.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>Czcionka interfejsu systemu, bezszeryfowa.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Neutralna czcionka bezszeryfowa zaprojektowana dla ekranów (wolna czcionka internetowa).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Zaokrąglone zakończenia, przyjazny ton.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Otwarta, lekka czcionka bezszeryfowa.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Wyraźne okręgi i proste, nowoczesny wygląd.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Wąska i regularna, czytana jak deska rozdzielcza.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Szeroka i bardzo czytelna, zaprojektowana z myślą o płynności czytania (wolna czcionka internetowa).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Szeryfowa czcionka do czytania (wolna czcionka internetowa).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Cienkie szeryfy i umiarkowany kontrast.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Stałej szerokości, każdy znak tej samej szerokości (wolna czcionka internetowa).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>Wideo użytkownika {0}</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Wideo</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Mikrofon wyciszony</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Udostępnianie ekranu</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Kamera włączona</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Pełny ekran</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Wyjdź z pełnego ekranu</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Otwórz w nowym oknie</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Zamknij okno</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Rysunek na wideo</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Akcje wideo</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Powiększ</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Pomniejsz</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Powrót do 100%</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Powiększenie {0}%</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Mapa</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Powiększ</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Pomniejsz</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© współtwórcy OpenStreetMap</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>Strzałki przesuwają mapę, + i - zmieniają powiększenie.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>Strzałki przesuwają ten znacznik, z Shiftem większymi krokami.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Powrót na górę</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Dostępna jest nowa wersja</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Odśwież stronę, aby z niej korzystać.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Odśwież</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Co nowego</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Zaktualizowano do wersji {0}</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Zobacz, co nowego</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Informacje o wersjach</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Nie opisano żadnych zmian.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Harmonogram</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Rodzaj harmonogramu</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Codziennie</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Wybrane dni</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>Co N godzin</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Co miesiąc</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Zaawansowany</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Godzina</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>Dni tygodnia</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Co</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>W minucie</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>Dzień miesiąca</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Wyrażenie cron</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Pola, po kolei: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>Następne uruchomienia</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Strefa czasowa: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>Brak uruchomień w najbliższych latach.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Nie ustawiono harmonogramu.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Sekundy</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Minuty</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Godziny</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>Dni miesiąca</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Miesiące</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>Dni tygodnia</value></data>
+  <data name="CronAny" xml:space="preserve"><value>dowolna wartość</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Wpisz wyrażenie cron.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>Oczekiwane pola: {0}, oddzielone spacjami.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Nieprawidłowa wartość w polu {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Podgląd niedostępny: ten edytor nie odczytuje L, W, # ani makr takich jak @daily. Wartość pozostaje bez zmian.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Codziennie o {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Co tydzień: {0}, o {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Co {0} {1}, w minucie {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Co miesiąc, w dniu {0}, o {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>Dzień musi pasować do obu pól dni.</value></data>
+</root>

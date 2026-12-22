@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="TabsDescription" xml:space="preserve"><value>A strip of tabs bound to a key: icons, a counter in a title, a disabled tab, a strip that scrolls when it overflows, and a settings page in tabs with a danger zone.</value></data>
+  <data name="TabsOverflowTitle" xml:space="preserve"><value>A strip wider than its box</value></data>
+  <data name="TabsPlainTitle" xml:space="preserve"><value>Titles only, last tab disabled</value></data>
+  <data name="TabsDocumentCountDescription" xml:space="preserve"><value>The counter shown in the Documents tab.</value></data>
+  <data name="TabsDisableArchiveDescription" xml:space="preserve"><value>The last tab can no longer be chosen with the mouse or the keyboard.</value></data>
+  <data name="TabsShowCountersDescription" xml:space="preserve"><value>A badge in the title of the Documents and History tabs.</value></data>
+  <data name="TabsTitle" xml:space="preserve"><value>Tabs</value></data>
+  <data name="TabsShowIconsDescription" xml:space="preserve"><value>An icon before each title.</value></data>
+  <data name="TabsSelectedDescription" xml:space="preserve"><value>Drives the same value as the strip, even towards a disabled tab.</value></data>
+  <data name="TabsSettingsExampleNote" xml:space="preserve"><value>One icon tab per topic, one section per tab, one tile per setting. A switch in a tile takes the name of the tile as its label, and a click on the tile toggles it. The last tab holds a danger zone whose actions ask first.</value></data>
+  <data name="TabsSettingsDescription" xml:space="preserve"><value>These tabs keep their state in the page: unlike tabs bound to the address, they do not change it.</value></data>
+  <data name="TabsSettingsExampleTitle" xml:space="preserve"><value>Settings in tabs</value></data>
+  <data name="TabsSettingsTitle" xml:space="preserve"><value>Tab settings</value></data>
+  <data name="TabsSelected" xml:space="preserve"><value>Selected tab</value></data>
+  <data name="TabsShowCounters" xml:space="preserve"><value>Counters</value></data>
+  <data name="TabsTabArchive" xml:space="preserve"><value>Archive</value></data>
+  <data name="TabsTabDocuments" xml:space="preserve"><value>Documents</value></data>
+  <data name="TabsTabSummary" xml:space="preserve"><value>Summary</value></data>
+  <data name="TabsPreviewTitle" xml:space="preserve"><value>Live tabs</value></data>
+  <data name="TabsDocumentCount" xml:space="preserve"><value>Number of documents</value></data>
+  <data name="TabsShowIcons" xml:space="preserve"><value>Icons</value></data>
+  <data name="TabsDisableArchive" xml:space="preserve"><value>Disable Archive</value></data>
+  <data name="TabsTabHistory" xml:space="preserve"><value>History</value></data>
+  <data name="BreadcrumbsTitle" xml:space="preserve"><value>Breadcrumbs and links</value></data>
+  <data name="BreadcrumbsNewTabDescription" xml:space="preserve"><value>The links of the list open in a new tab, with rel=&quot;noopener noreferrer&quot;.</value></data>
+  <data name="BreadcrumbsUnlinkedStepDescription" xml:space="preserve"><value>The Navigation level loses its address and is written as text.</value></data>
+  <data name="BreadcrumbsMarkCurrentDescription" xml:space="preserve"><value>The last level shown becomes plain text, announced as the current page.</value></data>
+  <data name="BreadcrumbsDepthDescription" xml:space="preserve"><value>Number of levels shown in the trail.</value></data>
+  <data name="BreadcrumbsDescription" xml:space="preserve"><value>Breadcrumb trail and links: current page, step without a link, same tab or new tab.</value></data>
+  <data name="BreadcrumbsNewTab" xml:space="preserve"><value>Open in a new tab</value></data>
+  <data name="BreadcrumbsMarkCurrent" xml:space="preserve"><value>Mark the current page</value></data>
+  <data name="BreadcrumbsGalleryTitle" xml:space="preserve"><value>Gallery</value></data>
+  <data name="BreadcrumbsPreviewBreadcrumb" xml:space="preserve"><value>Live breadcrumb</value></data>
+  <data name="BreadcrumbsPreviewLinks" xml:space="preserve"><value>Live links</value></data>
+  <data name="BreadcrumbsSettingsDescription" xml:space="preserve"><value>The links all point to pages of this gallery.</value></data>
+  <data name="BreadcrumbsDepth" xml:space="preserve"><value>Depth</value></data>
+  <data name="BreadcrumbsUnlinkedStep" xml:space="preserve"><value>Step without a link</value></data>
+  <data name="BreadcrumbsSettingsTitle" xml:space="preserve"><value>Trail and link settings</value></data>
+  <data name="StepsDescription" xml:space="preserve"><value>Steps of a process: current step, guard on navigation, disabled step, previous and next buttons.</value></data>
+  <data name="StepsTitle" xml:space="preserve"><value>Steps</value></data>
+  <data name="StepsLockAheadDescription" xml:space="preserve"><value>A click can go back or to the next step, never further.</value></data>
+  <data name="StepsDisableReviewDescription" xml:space="preserve"><value>The second step can no longer be clicked.</value></data>
+  <data name="StepsGalleryTitle" xml:space="preserve"><value>Gallery</value></data>
+  <data name="StepsPreviewTitle" xml:space="preserve"><value>Live steps</value></data>
+  <data name="StepsDisableReview" xml:space="preserve"><value>Disable the review step</value></data>
+  <data name="StepsLockAhead" xml:space="preserve"><value>Lock the steps ahead</value></data>
+  <data name="StepsSettingsDescription" xml:space="preserve"><value>The buttons set the step directly; clicking a step goes through the guard.</value></data>
+  <data name="StepsSettingsTitle" xml:space="preserve"><value>Step settings</value></data>
+  <data name="ProfileMenuShowIconsDescription" xml:space="preserve"><value>An icon before each entry.</value></data>
+  <data name="ProfileMenuDisableAdminDescription" xml:space="preserve"><value>The entry stays visible but can no longer be chosen.</value></data>
+  <data name="ProfileMenuShowLinkDescription" xml:space="preserve"><value>An entry with an address is rendered as a link rather than a button.</value></data>
+  <data name="ProfileMenuDisabledDescription" xml:space="preserve"><value>The trigger is inactive: the menu does not open.</value></data>
+  <data name="ProfileMenuCloseOutsideDescription" xml:space="preserve"><value>A click elsewhere on the page closes the menu; a click in these settings does not count.</value></data>
+  <data name="ProfileMenuCompactDescription" xml:space="preserve"><value>Tightens the controls and the spacing of the menu.</value></data>
+  <data name="ProfileMenuTitle" xml:space="preserve"><value>Profile menu</value></data>
+  <data name="ProfileMenuDescription" xml:space="preserve"><value>Account menu: a summary or an avatar that opens a list of links and actions, one of which can be disabled, under an optional identity header.</value></data>
+  <data name="ProfileMenuShowIcons" xml:space="preserve"><value>Icons</value></data>
+  <data name="ProfileMenuSettingsDescription" xml:space="preserve"><value>The last entry chosen is echoed under the menu.</value></data>
+  <data name="ProfileMenuGalleryTitle" xml:space="preserve"><value>Gallery</value></data>
+  <data name="ProfileMenuPreviewTitle" xml:space="preserve"><value>Live menu</value></data>
+  <data name="ProfileMenuCloseOutside" xml:space="preserve"><value>Close on outside click</value></data>
+  <data name="ProfileMenuDisabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="ProfileMenuShowLink" xml:space="preserve"><value>Link entry</value></data>
+  <data name="ProfileMenuDisableAdmin" xml:space="preserve"><value>Disable Administration</value></data>
+  <data name="ProfileMenuCompact" xml:space="preserve"><value>Compact density</value></data>
+  <data name="ProfileMenuSettingsTitle" xml:space="preserve"><value>Menu settings</value></data>
+  <data name="AppMenuTitle" xml:space="preserve"><value>Application menu</value></data>
+  <data name="AppMenuFlagsDescription" xml:space="preserve"><value>The flag of the language in force beside the list.</value></data>
+  <data name="AppMenuLanguagesDescription" xml:space="preserve"><value>Three languages offered: the Language row shows from two on.</value></data>
+  <data name="AppMenuAccountDescription" xml:space="preserve"><value>The user’s name on the button and at the top of the menu, with their role.</value></data>
+  <data name="AppMenuDescription" xml:space="preserve"><value>The standard menu at the end of the app bar, the same in every application: account, language, mode, theme, settings, version and sign out. A row only shows when the application gives it what it needs.</value></data>
+  <data name="AppMenuSignOutDescription" xml:space="preserve"><value>The sign-out button at the foot of the menu, beside the version.</value></data>
+  <data name="AppMenuPreviewTitle" xml:space="preserve"><value>App bar</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Sign out</value></data>
+  <data name="AppMenuSettingsRowDescription" xml:space="preserve"><value>The row that leads to the application’s settings.</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Settings</value></data>
+  <data name="AppMenuLanguages" xml:space="preserve"><value>Languages</value></data>
+  <data name="AppMenuAccount" xml:space="preserve"><value>Account</value></data>
+  <data name="AppMenuSettingsDescription" xml:space="preserve"><value>The mode and the theme are always there; the other rows follow what the application provides.</value></data>
+  <data name="AppMenuSettingsTitle" xml:space="preserve"><value>Menu rows</value></data>
+  <data name="AppMenuFlags" xml:space="preserve"><value>Flags</value></data>
+  <data name="AppMenuUserDisplay" xml:space="preserve"><value>User on the button</value></data>
+  <data name="AppMenuUserDisplayDescription" xml:space="preserve"><value>UserDisplay: the full name (cut when long, such as an e-mail address), the initials, or the user icon alone. The full name stays in the accessible name and the tooltip.</value></data>
+  <data name="AppMenuUserDisplayName" xml:space="preserve"><value>Name</value></data>
+  <data name="AppMenuUserDisplayInitials" xml:space="preserve"><value>Initials</value></data>
+  <data name="AppMenuUserDisplayIcon" xml:space="preserve"><value>Icon</value></data>
+  <data name="SiteSearchTitle" xml:space="preserve"><value>Site search</value></data>
+  <data name="SiteSearchDescription" xml:space="preserve"><value>The search of an app bar: typing lists the pages the application gave it, grouped, ignoring case and accents and looking at the keywords too; a click or Enter leads to the page and empties the field, Escape closes the list. On a phone it takes a row of its own under the brand.</value></data>
+  <data name="SiteSearchPreviewTitle" xml:space="preserve"><value>App bar</value></data>
+  <data name="SiteSearchSettingsTitle" xml:space="preserve"><value>Pages</value></data>
+  <data name="SiteSearchSettingsDescription" xml:space="preserve"><value>What the application gives the search for each page.</value></data>
+  <data name="SiteSearchGrouped" xml:space="preserve"><value>Groups</value></data>
+  <data name="SiteSearchGroupedDescription" xml:space="preserve"><value>Group: the heading each page is listed under (a section, a family).</value></data>
+  <data name="SiteSearchIcons" xml:space="preserve"><value>Icons</value></data>
+  <data name="SiteSearchIconsDescription" xml:space="preserve"><value>Icon: a glyph drawn before the name of each page.</value></data>
+  <data name="BackToTopTitle" xml:space="preserve"><value>Back to top</value></data>
+  <data name="BackToTopDescription" xml:space="preserve"><value>A button fixed in the end corner of the window: it appears once the content has scrolled past a threshold and brings it back to its top, smoothly or at once under reduced motion, then moves the focus to the start of the content. By default it follows the scrolling main area of the library layout, else the document.</value></data>
+  <data name="BackToTopPreviewTitle" xml:space="preserve"><value>A long article</value></data>
+  <data name="BackToTopSettingsTitle" xml:space="preserve"><value>Button</value></data>
+  <data name="BackToTopSettingsDescription" xml:space="preserve"><value>When the button appears and what it is called.</value></data>
+  <data name="BackToTopLowThreshold" xml:space="preserve"><value>Low threshold</value></data>
+  <data name="BackToTopLowThresholdDescription" xml:space="preserve"><value>Threshold: 100 px instead of the default 400 px of scrolling before the button appears.</value></data>
+  <data name="BackToTopCustomLabel" xml:space="preserve"><value>Own label</value></data>
+  <data name="BackToTopCustomLabelDescription" xml:space="preserve"><value>Label: the name of the button and of its tooltip, instead of the localized one.</value></data>
+  <data name="BackToTopCustomLabelValue" xml:space="preserve"><value>Back to the start of the article</value></data>
+</root>

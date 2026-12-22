@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>A feltöltés nem sikerült.</value></data>
+  <data name="Today" xml:space="preserve"><value>Ma</value></data>
+  <data name="Retry" xml:space="preserve"><value>Újra</value></data>
+  <data name="Loading" xml:space="preserve"><value>Betöltés…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Világos</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Sötét</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Rendszer</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Alkalmazásmenü</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Nyelv</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Szerepkör</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Beállítások</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Kijelentkezés</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Telepítve: {0} {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Váltás a következő módra</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Mód</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Ez a téma mindig sötét</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Téma</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Paletta</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Betűtípus</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Méret</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Sűrűség</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Szélesség</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>Középre igazítva</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Teljes szélesség</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Animáció</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Háttér</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Nincs</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Vezérlők</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Alapértelmezett</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Véletlenszerű</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Téma, paletta, betűtípus és háttér véletlenszerű kiválasztása</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Alkalmaz</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Visszaállítás</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Összes visszaállítása</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>alapértelmezett</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Szövegméret csökkentése</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Szövegméret növelése</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Vezérlők méretének csökkentése</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Vezérlők méretének növelése</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Stílus</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Szöveg</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Elrendezés</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Téma és méretek</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Téma, paletta és méretek</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Szöveg {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Szöveg {1} · {2} · Vezérlők {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Tömör</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Kényelmes</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Tágas</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Mérőműszer</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Kategória</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Érték</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>{0}. sorozat</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>A keresés nem sikerült. Módosítsa a bevitelt az újrapróbáláshoz.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>1 találat érhető el.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>{0} találat érhető el.</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Kijelölve: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Az automatikus kiegészítés értéke érvénytelen.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Navigációs útvonal</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>A jelölőnégyzet értéke érvénytelen.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>A jelölőnégyzet-lista érvénytelen.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>A színt #RRGGBB formátumban kell megadni.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Értesítések</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Helyi menü</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>A táblázat betöltése nem sikerült.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Részletek</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Kijelölés</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>{0} átméretezése</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Szerkesztés</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>{0} szűrése</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Nincs adat.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Nincs a szűrőknek megfelelő találat.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Érték</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Szűrés</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Szűrési operátor: {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>Második szűrési operátor: {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>Második szűrési érték: {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Logikai operátor: {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Alkalmaz</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Törlés</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Több megjelenítése</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Kevesebb megjelenítése</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>Ettől</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Eddig</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>{0} szűrése időszak szerint</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Tartalmazza</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Nem tartalmazza</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Egyenlő</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Nem egyenlő</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Ezzel kezdődik</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Ezzel végződik</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Nagyobb, mint</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Nagyobb vagy egyenlő</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Kisebb, mint</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Kisebb vagy egyenlő</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>Null értékű</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>Nem null értékű</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>Üres</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Nem üres</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>És</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Vagy</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Aktív csoportosítások</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Nincs csoportosítás.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Csoportosítás: {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>{0} szerkesztése</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Csoportosítás megszüntetése: {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Összes sor kibontása vagy összecsukása</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Összes csoport kibontása</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Összes csoport összecsukása</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Rögzített oszlopok feloldása</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Oszlopok újbóli rögzítése</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>Első oldal</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>Utolsó oldal</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Sorok oldalanként</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0}–{1} / {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Sorok betöltése…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Sor összecsukása</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Sor kibontása</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Sor kijelölése</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Összes megjelenített sor kijelölése</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Munkalap</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Sor</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Sor hozzáadása</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Oszlop</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Oszlop hozzáadása</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Aktív cella</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>{0} cella tartalma</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>{0} cella</value></data>
+  <data name="Save" xml:space="preserve"><value>Mentés</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="Edit" xml:space="preserve"><value>Szerkesztés</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>A betöltés nem sikerült.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Nincsenek elemek.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>A megadott dátum érvénytelen.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>A megadott dátum és idő érvénytelen.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Dátum kiválasztása</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Ma</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Törlés</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>Előző hónap</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>Következő hónap</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Időpont kiválasztása</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Dátum és idő kiválasztása</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Most</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Jóváhagyás</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Óra</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Perc</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Másodperc</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>ó</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>p</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>mp</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>A megadott időpont érvénytelen.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>n</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>h</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>é</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>ó</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>p</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>m</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Napi nézet</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Párbeszédpanel vége</value></data>
+  <data name="Close" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Párbeszédpanel eleje</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Válasszon</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Érvénytelen kijelölés: {0}.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>HTML-szerkesztő</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Formázóeszközök</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Szerkesztő műveletei</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Javítások keresése…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Nincs javaslat</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Kihagyás</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Összes kihagyása</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Hozzáadás a szótárhoz</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Kis- és nagybetűk</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>NAGYBETŰK</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>kisbetűk</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Szavak Nagy Kezdőbetűvel</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Különleges karakter</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Karakter keresése</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Nincs egyező karakter.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Speciális karakterek</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Nagybetűk</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>{0} beszúrása</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Gyakori</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Pénznemek</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Nyilak</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Matematika</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Görög</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Jogi</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Táblázat importálása</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>{0} fájl, legfeljebb 100 sor és 50 oszlop.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>A fájl túllépi a korlátokat: csak az eleje marad meg.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>Első sor fejlécként</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Beszúrás</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Táblázat előnézete</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>{0} sor, {1} oszlop</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>A fájlt nem sikerült beolvasni.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>A fájl egyetlen sort sem tartalmaz.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Ez a fájltípus nem támogatott.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Blokkok megjelenítése</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Kiemelés</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Szerzői jog</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Bejegyzett védjegy</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Védjegy</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Paragrafusjel</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Bekezdésjel</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Kereszt</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Kettős kereszt</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Felsorolásjel</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Három pont</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Nagykötőjel</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Hosszú gondolatjel</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Nyitó francia idézőjel</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Záró francia idézőjel</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Nyitó szimpla francia idézőjel</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Záró szimpla francia idézőjel</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Nyitó szimpla idézőjel</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Záró szimpla idézőjel</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Nyitó angol idézőjel</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Záró angol idézőjel</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Fok</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Plusz-mínusz</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Szorzás</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Osztás</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Nem törhető szóköz</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Euró</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Font sterling</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Jen</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Cent</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Rubel</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Rúpia</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Von</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Sékel</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Peso</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Török líra</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Balra mutató nyíl</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Jobbra mutató nyíl</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Felfelé mutató nyíl</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Lefelé mutató nyíl</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Balra-jobbra mutató nyíl</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Fel-le mutató nyíl</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Balra mutató dupla nyíl</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Jobbra mutató dupla nyíl</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Felfelé mutató dupla nyíl</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Lefelé mutató dupla nyíl</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Sortörés</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Óramutatóval ellentétes nyíl</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Minden</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>Létezik</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Üres halmaz</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Eleme</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Nem eleme</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Részhalmaza</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Tartalmazza</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Unió</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Metszet</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Logikai és</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Logikai vagy</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Tagadás</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Közel egyenlő</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Nem egyenlő</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Kisebb vagy egyenlő</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Nagyobb vagy egyenlő</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Végtelen</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Négyzetgyök</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Összegzés</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Szorzat</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Parciális derivált</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Integrál</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Alfa</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Béta</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Gamma</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Delta</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Epszilon</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Dzéta</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Éta</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Théta</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Ióta</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Kappa</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Lambda</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>Mű</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Nű</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Kszí</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Pí</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Rhó</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Szigma</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Tau</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Üpszilon</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Fí</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Khí</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Pszí</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Ómega</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Numero jel</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Félkövér</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Dőlt</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Alsó index</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Felső index</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Behúzás növelése</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Behúzás csökkentése</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Visszavonás</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Ismétlés</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Tartalom előnézete</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Jelmagyarázat</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Megjelenített tartomány</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>A tartomány kezdete</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>A tartomány vége</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>A listában kijelölt érték érvénytelen.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Kapcsolat</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Csomópont</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Csomópont hozzáadva: {0}.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Törölt csomópontok: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Csomópont megkettőzve: {0}.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>A térkép átrendezve.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Elérte a csomópontok maximális számát.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>A kapcsolat létrehozása megszakítva.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Kapcsolat törölve.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Kapcsolat kijelölve.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Kapcsolat létrehozva: {0} → {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Kijelölt csomópontok: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Nincs kijelölés.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Módosítás megismételve.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, kapcsolatok: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Módosítás visszavonva.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Nagyítás: {0}%.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Átrendezés</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Félkövér</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Gondolattérkép</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Középre</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Kék</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Szürke</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Zöld</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Indigó</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Narancs</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Rózsaszín</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Lila</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Piros</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Türkiz</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Fehér</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Sárga</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Törlés</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Megkettőzés</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Illesztés</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Betűméret</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Dőlt</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Nyilak: lépés a csomópontok között, Home: központi csomópont, Shift+nyilak: mozgatás, Enter vagy F2: átnevezés, N: új csomópont, D: megkettőzés, C: középre, Delete: törlés, + és -: nagyítás, 0: illesztés, Ctrl+Z és Ctrl+Y: visszavonás és ismétlés, Shift+F10: menü, Esc: kijelölés megszüntetése.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Nyilak: lépés a csomópontok között, Home: központi csomópont, C: középre, + és -: nagyítás, 0: illesztés, Shift+F10: menü, Esc: kijelölés megszüntetése.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Megszakítás: Esc</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Kattintson a forráscsomópontra</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Kattintson a célcsomópontra</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Térkép műveletei</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Új</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Szín</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Magasság</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Szöveg</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Szélesség</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, megjegyzés: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Válasszon ki egy csomópontot a tulajdonságai szerkesztéséhez.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Csomópont tulajdonságai</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Csomópont átnevezése</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = automatikus méret</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Gondolattérkép műveletei</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Havi nézet</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>A többszörös kijelölés érvénytelen.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Mind</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>{0} kijelölve</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Kijelölés törlése</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Keresés</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Nincs találat</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Értesítés elvetése</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Összes megjelenítése</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Összecsukás</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Napló megnyitása</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Meghatározatlan állapot</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>A megadott érték érvénytelen.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>A megadott érték érvénytelen: {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Lapozás</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>Előző oldal</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>{0}. oldal / {1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>Következő oldal</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Navigáció</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>{0} kibontása vagy összecsukása</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Menü szűrése</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Nincs egyező elem.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Jelszó megjelenítése</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Jelszó elrejtése</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Jelszó erőssége</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Gyenge</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Közepes</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Jó</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Erős</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Teljesített feltételek: {0}/{1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>Legalább {0} karakter</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Legalább egy nagybetű</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Legalább egy kisbetű</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Legalább egy számjegy</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Legalább egy nem alfanumerikus karakter</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>teljesül</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>nem teljesül</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Profilmenü</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Előrehaladás</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>Folyamatban</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Kezdőlap</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Logó</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>A választógombos kijelölés érvénytelen.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>A mező kitöltése kötelező.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>A mező nem érvényes e-mail-címet tartalmaz.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>A mezőnek legalább {0} karakterből kell állnia.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>A mező legfeljebb {0} karakter lehet.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>A mező hosszának {0} és {1} karakter között kell lennie.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>A mezőnek pontosan {0} karakterből kell állnia.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>Előző időszak</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>Következő időszak</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>Előző nap</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>Következő nap</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>Előző hét</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>Következő hét</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>Előző hónap</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>Következő hónap</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Naptárnézet</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Nap</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Hét</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Hónap</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>A naptárat nem sikerült betölteni.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Idő</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>{0} áthelyezése</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Elhelyezés ide: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Elhelyezés ide</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Engedje el a(z) {0} áthelyezéséhez ide: {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Új találkozó: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Áthelyezés megszakítása</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>{0} felvéve: válassza ki az új helyét, megszakítás: Esc.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>{0} a helyén marad.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Átfedésben: {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>{0} áthelyezve ide: {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>A szegmentált kijelölés érvénytelen.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>A választás érvénytelen.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Értékelés</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1} / {2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Navigáció</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Navigáció bezárása</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Betöltés folyamatban</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Ablakvezérlők</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Kis méret az értesítési területre</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Kis méret</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Teljes méret</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Előző méret</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Bezárás</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Navigáció megjelenítése vagy elrejtése</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Ugrás a fő tartalomra</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>A csúszka értéke érvénytelen.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>További műveletek</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Lépések</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>A kapcsoló értéke érvénytelen.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Lapok</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Idővonal</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Fa</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Összecsukás</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Kibontás</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>A betöltés nem sikerült.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Kijelölt fájlok</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Feltöltés</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Legfeljebb {0} fájlt jelölhet ki.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>A(z) {0} fájl meghaladja a megengedett legnagyobb méretet.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>A(z) {0} fájl típusa nem engedélyezett.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>1 fájl kijelölve.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>{0} fájl kijelölve.</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Feltöltés folyamatban.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>A feltöltés befejeződött.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>A feltöltés megszakítva.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Húzzon ide egy fájlt, vagy</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Húzzon ide fájlokat, vagy</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>tallózzon</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Fájlonként legfeljebb {0}</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Legfeljebb {0} fájl</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Csatolt fájlok</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>{0} eltávolítása</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Tallózás</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Nincs kiválasztott fájl</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Nincs fájl</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 fájl</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>{0} fájl</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Összes megjelenítése ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Kevesebb</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Összes eltávolítása</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Minden fájl eltávolítva a listából.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>{0} eltávolítva a listából.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Heti nézet</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>A(z) {0} mező kitöltése kötelező.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>A(z) {0} mező hosszának {1} és {2} karakter között kell lennie.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>A(z) {0} mező legfeljebb {1} karakter lehet.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>A(z) {0} mezőnek legalább {1} karakterből kell állnia.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>A(z) {0} mező értékének {1} és {2} között kell lennie.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>A(z) {0} mező nem érvényes e-mail-cím.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>A(z) {0} mező nem érvényes webcím.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>{0} és {1} nem egyezik.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>A(z) {0} mező formátuma nem megfelelő.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>A(z) {0} mező érvénytelen.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Nincs megjeleníthető feladat.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Gantt-diagram</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Időskála</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Nap</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Hónap</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>{0}. hét</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Hét</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>{0} után</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Feladat</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, {1} – {2}, {3} kész</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Futás lépései</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>El sem indult:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>megszakítva</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>sikertelen</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>folyamatban</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>kihagyva</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>sikeres</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, kezdés: {1}, időtartam:</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Megerősítés</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Vissza</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Továbbiak</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Cím görgetése az elejére</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Cím görgetése a végére</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Az elem nem található</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Bejelentkezés</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Megszakadt a kapcsolat</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>A kapcsolat a kiszolgálóval megszakadt. Az alkalmazás megpróbálja helyreállítani.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Nem sikerült csatlakozni</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Az automatikus próbálkozások sikertelenek voltak. Próbálja újra, amikor a hálózat helyreállt.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>A munkamenet véget ért</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>A kiszolgáló elutasította a munkamenet folytatását. A folytatáshoz töltse újra az oldalt.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Újrapróbálkozás {0} mp múlva</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Ok: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Újracsatlakozás most</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Oldal újratöltése</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Újracsatlakozás…</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>A varázsló lépései</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>A varázsló állapota</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>{0}. lépés / {1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>{0}. lépés / {1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Előző</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Következő</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Befejezés</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>épp most</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>{0} ezelőtt</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>{0} múlva</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} mp</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} perc</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} óra</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} nap</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0} nap</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} hónap</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0} hónap</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} év</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0} év</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} mp</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} perc</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} óra</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} nap</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0} nap</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} hónap</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0} hónap</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} év</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0} év</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Aláhúzott</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Áthúzott</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Beágyazott kód</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Bekezdésstílus</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Bekezdés</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Címsor 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Címsor 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Címsor 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Címsor 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Szövegméret</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Kicsi</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Normál</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Nagy</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>Nagyon nagy</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Felsorolás</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Számozott lista</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Idézet</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Kódblokk</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Hivatkozás</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Hivatkozás eltávolítása</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Balra igazítás</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Középre igazítás</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Jobbra igazítás</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Sorkizárás</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Táblázat beszúrása</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Formázás törlése</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>HTML-forrás</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Parancs</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Kivágás</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Másolás</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Beillesztés</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Új bekezdés</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Sor beszúrása fölé</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Sor beszúrása alá</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Sor törlése</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Oszlop beszúrása elé</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Oszlop beszúrása mögé</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Oszlop törlése</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Egyesítés a jobb oldali cellával</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Egyesítés az alatta lévő cellával</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Cella felosztása</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Cella kiterjesztése</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Hivatkozás címe</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Alkalmaz</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>A cím elutasítva: relatív, http, https, mailto vagy tel címet használjon.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Szövegszerkesztő</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Dokumentumstatisztika</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Szavak: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Karakterek: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Exportálás HTML-be</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Exportálás szövegként</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Dokumentum</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Kódszerkesztő</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>A kódszerkesztő betöltése.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>A Monaco szerkesztőt nem sikerült betölteni: a kód egyszerű szövegként szerkeszthető.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>{0}. sor, {1}. oszlop</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+kattintás a hivatkozás követéséhez</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>elavult</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Utolsó frissítés: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Napló</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Még nincs sor.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Keresés a naplóban</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Minden szint</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Minimális szint</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} és súlyosabb</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>Előző találat</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>Következő találat</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Nincs találat</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Követés</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Ugrás a legújabb sorokhoz</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>{0} új sor</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Nyomkövetés</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Hibakeresés</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Információ</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Figyelmeztetés</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Hiba</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Kritikus</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Másolás</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Vágólapra másolva</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>A másolás nem sikerült</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Érték megjelenítése</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Érték elrejtése</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Kód</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Nincs mit megjeleníteni.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Sortörés</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Hivatkozás követése</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Nincs módosítás.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>{0} sor hozzáadva, {1} sor törölve</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Bináris fájl: nincs összehasonlítható sor.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Nincs módosított sor.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Régi sor</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Új sor</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Tartalom</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Hozzáadva: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Törölve: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Módosítás</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Módosítva</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Hozzáadva</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Törölve</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Átnevezve</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>{0} megadása kötelező.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>{0}: számot kell megadni.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>{0}: legalább {1} legyen.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>{0}: legfeljebb {1} legyen.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>{0}: a felkínált értékek egyikét kell választani.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Állapotelőzmények</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Nincs megjeleníthető állapot</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Kártyatábla</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Szóköz vagy Enter: a kártya felvétele, nyílbillentyűk: mozgatás, Szóköz vagy Enter: lerakás, Esc: megszakítás.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>{0} felvéve, oszlop: {1}, pozíció: {2} / {3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}, oszlop: {1}, pozíció: {2} / {3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>{0} lerakva, oszlop: {1}, pozíció: {2} / {3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Áthelyezés megszakítva: {0} a(z) {1} oszlopban marad.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Nincs kártya</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Kártyák: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Rendezhető lista</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Szóköz vagy Enter: az elem felvétele, nyílbillentyűk: mozgatás, Szóköz vagy Enter: lerakás, Esc: megszakítás.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>A Ctrl és a Szóköz kijelöli az elemet, vagy megszünteti a kijelölését.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>Felvéve: {0}, pozíció: {1}/{2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Felvett elemek: {0}, pozíció: {1}/{2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Pozíció: {0}/{1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Fölötte: {0}.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Lerakva, pozíció: {0}/{1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Lerakva ide: {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Áthelyezés megszakítva.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Kijelölt elemek: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Commitelőzmények</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Nincs commit</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>A szokásos időtartam {0}%-a telt el</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>túllépte a szokásos időtartamot</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Összehasonlítás</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Előtte</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Utána</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>A Monaco szerkesztőt nem sikerült betölteni: mindkét változat egyszerű szövegként jelenik meg, a különbségek jelölése nélkül.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>Előző módosítás</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>Következő módosítás</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Egyesítő commit.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(új lapon nyílik meg)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Exportálás Markdownba</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Korlát: legfeljebb {0} sor</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Létrehozva (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Exportált sorok: {0} / {1} jelzett</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Exportált sorok: {0} / legalább {1}</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Csonkolt export: {0} sor exportálva a(z) {1} sorból, elérte a(z) {2} soros korlátot.</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Hiányos export: {0} sor exportálva a jelzett {1} sorból, az adatok olvasás közben megváltoztak.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Korlátozott export: elérte a(z) {0} soros korlátot, és a forrás nem jelez összesített számot, további sorok is lehetnek.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Nincs sor.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Súgó</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>nn</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>hh</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>éééé</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>A táblázat exportálása</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Exportálás {0} formátumban</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Másolás Markdownként</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Az exportálás nem sikerült.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Regisztráció</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Nincs fiókja?</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Nem mentett módosítások</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Egyes módosítások nincsenek mentve. Elhagyja az oldalt mentés nélkül?</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Kilépés mentés nélkül</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Maradás az oldalon</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>További műveletek</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Megjelenés</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Oszlopok kiválasztása</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>{0} mozgatása balra</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>{0} mozgatása jobbra</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>{0} oszlop megjelenítve</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>{0} oszlop elrejtve</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>{0} oszlop áthelyezve: {1}. hely / {2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Elrendezés visszaállítása</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Oszlopelrendezés visszaállítva</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>{0} oszlop rögzítése</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>{0} oszlop rögzítve</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>{0} oszlop feloldva</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Veszélyzóna</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Törlés</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Ez a művelet nem vonható vissza. Folytatja?</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>E-mail-sablon</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Tárgy</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Változó beszúrása</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Sablon</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Üzenet szövege</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Előnézet</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Tárgy: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Próbaüzenet küldése</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Blokk beszúrása</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Sáv</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Információ</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Siker</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Figyelmeztetés</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Veszély</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Gomb: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Másolva</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>B</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>KB</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>MB</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>GB</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>TB</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>mp</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>p</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>ó</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>n</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0} hiba javítandó</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Keresés az oldalon</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Keresés…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Nincs találat</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: {2} menetből {1} kész</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: {2} menetből {1} kész, egy folyamatban</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Rajzterület</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Rajzoljon egérrel, tollal vagy ujjal. A Ctrl+Z visszavonja az utolsó vonalat, a Delete törli a rajzot.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Rajzeszközök</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Vonal színe</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Vonalvastagság</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Utolsó vonal visszavonása</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Rajz törlése</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Az utolsó vonal visszavonva</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>A rajz törölve</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Toll</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Radír</value></data>
+  <data name="InkErased" xml:space="preserve"><value>A vonalak törölve</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Médiaszínpad</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>{0} megjelenítése nagyban</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>{0} most nagyban látható</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>{0}. elem</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Dokumentum</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Dokumentum eszköztára</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Kicsinyítés</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Nagyítás</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Illesztés szélességhez</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>{0}. oldal / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>{0}. oldal, összesen {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Nincs megjeleníthető oldal.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>{0}. bekezdés, összesen {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Szerkeszthető szöveg</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>kitöltendő</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Rajz beszúrása</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Rajz cseréje</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Rajz</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Jóváhagyás</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Hozzáadás a kedvencekhez</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Eltávolítás a kedvencek közül</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Eltávolítás</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Időtartam</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Visszafogott üzleti alkalmazás stílus, 2,5 px-es lekerekítés, diszkrét kiemelés, talpatlan betű.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Éles sarkok, árnyék nélkül, ritkított nagybetűk.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Mindenütt lekerekített, kapszula alakú gombok, vékony körvonal és lágy árnyék keret helyett.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Nagy lekerekítések és a kiemelőszínből vett színes fényudvarok.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Elektromos éjszaka: kiemelőszínű derengés, színezett szegélyek, erősen ritkított nagybetűk.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Tinta papíron: 2 px-es vonalak, talpas betű, árnyék nélkül.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Vastag körvonalak és éles, eltolt árnyékok elmosás nélkül.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>Nyolcbites konzol: lépcsőzetes keretek, képernyőbetű.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Aszimmetrikus, levél alakú sarkok és lagúnás tükröződések.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Élletörések, belső csillogások és mély árnyékok.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Az oldalba mintázott felületek: lágy világos és sötét árnyékok, megnyomva besüllyednek.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Matt üveg panelek nagy pasztell foltok fölött, világos körvonal és nagy lekerekítések.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Egyszínű felületek árnyék és színátmenet nélkül, kapszula alakú gombok és telt kártyák.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Fekete a fehéren, vékony vonalak, éles sarkok és nagyon nagy, félkövér címek.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Az oldal mögött lassan forgó, megdöntött akkréciós korong: mélyfekete és fénykorong sötét módban, világos oldal és ugyanaz a korong tintával, fordított színekkel világos módban; alig fátyolos kártyák.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Indigó mindkét módban, határozott súlyossági színek.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Élénkkék tajtékszínű alapon, tengeri éjszaka sötét módban.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Fenyőzöld moha alapon, aljnövényzet sötét módban.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Levendulalila orgonafehéren, mályvaszínű éjszaka sötét módban.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Elektromos ciánkék és ibolya, tintaszínű éjszaka sötét módban.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Fényezett arany krémszínű papíron, meleg barna sötét módban.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Parázsnarancs barackszínű alapon, vörös izzás sötét módban.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Tiszta fekete és fehér, csak a súlyossági szintek színesek.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Lagúnatürkiz, mély kékeszöld sötét módban.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Szilva és rózsaszín, sötét bársony sötét módban.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Élénkkék felhőszürkén, antracit sötét módban, narancsvörös a figyelmeztetésekhez.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Határozott indigó gyöngyházfehéren, égkék, menta és barack súlyossági színek, kékes éjszaka sötét módban.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Orgonalila és rózsaszín fehéren, sötétkék sötét módban, égkék az információkhoz.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Fekete tinta törtfehéren, egyetlen visszafogott tintakék.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Akkréciós borostyán tiszta fehéren, mélyfekete sötét módban.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Egyszínű oldal, a tartalom mögé nem kerül rajzolt háttér.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>A paletta nagy pasztell foltjai, amelyek lassan sodródnak az oldal mögött.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Fekete lyuk körüli megdöntött akkréciós korong, amely lassan forog az oldal mögött.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Finom építészrács, amely lassan csúszik átlósan az oldal mögött.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Egy kacsázó kavics koncentrikus hullámai, amelyek az oldal mögött tágulnak és elhalványulnak.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Elmosódott fénybuborékok, amelyek lélegeznek és lassan sodródnak az oldal mögött.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Perspektivikus synthwave rács, amely egy ragyogó horizont felé száguld az oldal mögött.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Tintafoltok, amelyek akvarellként lassan szétterülnek a papíron az oldal mögött.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Retró napsugarak, amelyek lassan forognak az oldal mögött.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Pixeles csillagok, amelyek szikráznak és parallaxisban vonulnak az oldal mögött.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Hullámzó vízi tükröződések és néhány sodródó tavirózsalevél.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Moaré csillogás, amely redőzött bársonyon siklik.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Egy domborzati térkép szintvonalai, amelyek lassan hullámzanak.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Lebegő pasztell geometriai formák Memphis-stílusban.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Nagyon finom pontrács, amely lágyan lüktet.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>A rendszer felületének betűtípusa, talpatlan.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Semleges talpatlan betű képernyőkre tervezve (szabad webes betűtípus).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Lekerekített szárvégek, barátságos hangvétel.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Nyitott, könnyed talpatlan betű.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Tiszta körök és egyenesek, modern megjelenés.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Keskeny és szabályos, úgy olvasható, mint egy műszerfal.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Széles és jól olvasható, a gördülékeny olvasásra tervezve (szabad webes betűtípus).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Talpas olvasóbetű (szabad webes betűtípus).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Vékony talpak és mérsékelt kontraszt.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Rögzített szélességű, minden karakter egyforma széles (szabad webes betűtípus).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>{0} videója</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Videó</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Mikrofon elnémítva</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Képernyőmegosztás</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Kamera bekapcsolva</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Teljes képernyő</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Kilépés a teljes képernyőből</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Megnyitás új ablakban</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Ablak bezárása</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Rajz a videón</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Videóműveletek</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Nagyítás</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Kicsinyítés</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Vissza 100%-ra</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Nagyítás: {0}%</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Térkép</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Nagyítás</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Kicsinyítés</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© OpenStreetMap-közreműködők</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>A nyilak mozgatják a térképet, a + nagyít, a - kicsinyít.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>A nyilak mozgatják ezt a jelölőt, Shifttel nagyobb lépésekben.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Vissza a tetejére</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Új verzió érhető el</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Töltse újra az oldalt a használatához.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Újratöltés</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Újdonságok</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Frissítve a(z) {0} verzióra</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Újdonságok megtekintése</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Kiadási megjegyzések</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Nincs leírt változás.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Ütemezés</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Az ütemezés típusa</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Minden nap</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Kiválasztott napok</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>N óránként</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Minden hónap</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Speciális</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Időpont</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>A hét napjai</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Minden</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>Percben</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>A hónap napja</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Cron-kifejezés</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Mezők sorrendben: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>Következő futások</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Időzóna: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>A következő években nincs futás.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Nincs ütemezés beállítva.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Másodpercek</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Percek</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Órák</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>A hónap napjai</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Hónapok</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>A hét napjai</value></data>
+  <data name="CronAny" xml:space="preserve"><value>bármilyen érték</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Adjon meg egy cron-kifejezést.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>{0} szóközzel elválasztott mező szükséges.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Érvénytelen érték, mező: {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Az előnézet nem érhető el: ez a szerkesztő nem olvassa az L, W, # jeleket és az olyan makrókat, mint a @daily. Az érték nem változik.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Minden nap, időpont: {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Minden héten: {0}, időpont: {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Minden {0} {1}, perc: {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Minden hónap {0}. napján, időpont: {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>A napnak mindkét napmezőnek meg kell felelnie.</value></data>
+</root>

@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>Lähetys epäonnistui.</value></data>
+  <data name="Today" xml:space="preserve"><value>Tänään</value></data>
+  <data name="Retry" xml:space="preserve"><value>Yritä uudelleen</value></data>
+  <data name="Loading" xml:space="preserve"><value>Ladataan…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Vaalea</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Tumma</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Järjestelmä</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Sovelluksen valikko</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Kieli</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Rooli</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Asetukset</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Kirjaudu ulos</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Otettu käyttöön {0} klo {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Siirry seuraavaan tilaan</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Tila</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Tämä teema on aina tumma</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Teema</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Paletti</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Fontti</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Koko</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Tiiviys</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Leveys</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>Keskitetty</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Koko leveys</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Animaatio</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Tausta</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Ei mitään</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Säätimet</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Oletus</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Satunnainen</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Valitse satunnainen teema, paletti, fontti ja tausta</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Käytä</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Palauta</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Palauta kaikki</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>oletus</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Pienennä tekstin kokoa</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Suurenna tekstin kokoa</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Pienennä säädinten kokoa</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Suurenna säädinten kokoa</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0} %</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Tyyli</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Teksti</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Asettelu</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Teema ja koot</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Teema, paletti ja koot</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Teksti {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Teksti {1} · {2} · Säätimet {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Tiivis</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Mukava</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Väljä</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Mittari</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Luokka</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Arvo</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>Sarja {0}</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>Haku epäonnistui. Yritä uudelleen muuttamalla syötettä.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>1 tulos saatavilla.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>Tuloksia saatavilla: {0}.</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Valittu: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Automaattisen täydennyksen arvo ei kelpaa.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Murupolku</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>Valintaruudun arvo ei kelpaa.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>Valintaruutuluettelo ei kelpaa.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>Värin muodon on oltava #RRGGBB.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Ilmoitukset</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Pikavalikko</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>Taulukon lataus epäonnistui.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Lisätiedot</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Valinta</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>Muuta kokoa: {0}</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Muokkaus</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>Suodata: {0}</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Ei tietoja.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Suodattimia vastaavia tuloksia ei ole.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Arvo</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Suodata</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Suodatinoperaattori: {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>Toinen suodatinoperaattori: {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>Toinen suodatinarvo: {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Looginen operaattori: {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Käytä</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Tyhjennä</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Näytä enemmän</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Näytä vähemmän</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>Alkaen</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Päättyen</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>Suodata {0} ajanjakson mukaan</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Sisältää</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Ei sisällä</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Yhtä kuin</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Eri kuin</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Alkaa</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Päättyy</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Suurempi kuin</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Suurempi tai yhtä suuri kuin</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Pienempi kuin</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Pienempi tai yhtä suuri kuin</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>On määrittämätön</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>On määritetty</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>On tyhjä</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Ei ole tyhjä</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>Ja</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Tai</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Aktiiviset ryhmittelyt</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Ei ryhmittelyä.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Ryhmittele: {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>Muokkaa: {0}</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Poista ryhmittely: {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Laajenna tai supista kaikki rivit</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Laajenna kaikki ryhmät</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Supista kaikki ryhmät</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Irrota kiinnitetyt sarakkeet</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Kiinnitä sarakkeet uudelleen</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>Ensimmäinen sivu</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>Viimeinen sivu</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Rivejä sivulla</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0}–{1} / {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Ladataan rivejä…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Supista rivi</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Laajenna rivi</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Valitse rivi</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Valitse kaikki näytetyt rivit</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Laskentataulukko</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Rivi</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Lisää rivi</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Sarake</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Lisää sarake</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Aktiivinen solu</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>Solun {0} sisältö</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>Solu {0}</value></data>
+  <data name="Save" xml:space="preserve"><value>Tallenna</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Peruuta</value></data>
+  <data name="Edit" xml:space="preserve"><value>Muokkaa</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>Lataus epäonnistui.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Ei kohteita.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>Annettu päivämäärä ei kelpaa.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>Annettu päivämäärä ja aika eivät kelpaa.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Valitse päivämäärä</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Tänään</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Tyhjennä</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>Edellinen kuukausi</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>Seuraava kuukausi</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Valitse aika</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Valitse päivämäärä ja aika</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Nyt</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Vahvista</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Tunnit</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Minuutit</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Sekunnit</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>t</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>min</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>s</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>Annettu aika ei kelpaa.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>p</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>k</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>v</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>t</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>s</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Päivänäkymä</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Valintaikkunan loppu</value></data>
+  <data name="Close" xml:space="preserve"><value>Sulje</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Valintaikkunan alku</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Valitse</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Valinta ei kelpaa: {0}.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>HTML-editori</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Muotoilutyökalut</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Editorin toiminnot</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Haetaan korjauksia…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Ei ehdotuksia</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Ohita</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Ohita kaikki</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Lisää sanastoon</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Kirjainkoko</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>ISOT KIRJAIMET</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>pienet kirjaimet</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Isot Alkukirjaimet</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Erikoismerkki</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Hae merkkiä</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Vastaavia merkkejä ei ole.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Erikoismerkit</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Isot kirjaimet</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>Lisää {0}</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Yleiset</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Valuutat</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Nuolet</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Matematiikka</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Kreikka</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Juridiset</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Tuo taulukko</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>Tiedosto: {0}, enintään 100 riviä ja 50 saraketta.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>Tiedosto ylittää rajat: vain sen alkuosa otetaan mukaan.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>Ensimmäinen rivi otsikkona</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Lisää</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Taulukon esikatselu</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>Rivejä: {0}, sarakkeita: {1}</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>Tiedostoa ei voitu lukea.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>Tiedostossa ei ole rivejä.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Tätä tiedostotyyppiä ei tueta.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Sulje</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Näytä lohkot</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Korosta</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Tekijänoikeus</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Rekisteröity tavaramerkki</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Tavaramerkki</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Pykälä</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Kappalemerkki</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Tikari</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Kaksoistikari</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Luettelomerkki</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Kolme pistettä</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Lyhyt ajatusviiva</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Pitkä ajatusviiva</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Vasen kulmalainausmerkki</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Oikea kulmalainausmerkki</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Vasen yksinkertainen kulmalainausmerkki</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Oikea yksinkertainen kulmalainausmerkki</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Vasen puolilainausmerkki</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Oikea puolilainausmerkki</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Vasen lainausmerkki</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Oikea lainausmerkki</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Aste</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Plus-miinus</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Kertomerkki</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Jakomerkki</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Sitova välilyönti</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Euro</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Punta</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Jeni</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Sentti</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Rupla</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Rupia</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Won</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Sekeli</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Peso</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Liira</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Nuoli vasemmalle</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Nuoli oikealle</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Nuoli ylös</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Nuoli alas</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Nuoli vasemmalle ja oikealle</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Nuoli ylös ja alas</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Kaksoisnuoli vasemmalle</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Kaksoisnuoli oikealle</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Kaksoisnuoli ylös</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Kaksoisnuoli alas</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Rivinvaihtonuoli</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Vastapäivään kiertävä nuoli</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Kaikille</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>On olemassa</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Tyhjä joukko</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Kuuluu joukkoon</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Ei kuulu joukkoon</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Osajoukko</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Ylijoukko</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Yhdiste</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Leikkaus</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Looginen ja</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Looginen tai</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Negaatio</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Likimain yhtä suuri</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Erisuuri</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Pienempi tai yhtä suuri</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Suurempi tai yhtä suuri</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Ääretön</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Neliöjuuri</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Summa</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Tulo</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Osittaisderivaatta</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Integraali</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Alfa</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Beeta</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Gamma</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Delta</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Epsilon</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Zeeta</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Eeta</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Theeta</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Ioota</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Kappa</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Lambda</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>My</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Ny</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Ksii</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Pii</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Rhoo</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Sigma</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Tau</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Ypsilon</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Fii</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Khii</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Psii</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Oomega</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Numeromerkki</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Lihavointi</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Kursivointi</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Alaindeksi</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Yläindeksi</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Suurenna sisennystä</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Pienennä sisennystä</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Kumoa</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Tee uudelleen</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Sisällön esikatselu</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Selite</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Näytetty väli</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>Välin alku</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>Välin loppu</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>Luettelon valinta ei kelpaa.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Linkki</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Solmu</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Solmu {0} lisätty.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Solmuja poistettu: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Solmu {0} monistettu.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>Kartta järjestetty uudelleen.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Solmujen enimmäismäärä on saavutettu.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>Linkin luonti peruttu.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Linkki poistettu.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Linkki valittu.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Linkki luotu: {0} → {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Solmuja valittu: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Ei valintaa.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Muutos tehty uudelleen.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, linkit: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Muutos kumottu.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Zoomaus {0} %.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Järjestä</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Lihavointi</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Miellekartta</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Keskitä</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Sininen</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Harmaa</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Vihreä</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Indigo</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Oranssi</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Vaaleanpunainen</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Violetti</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Punainen</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Turkoosi</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Valkoinen</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Keltainen</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Poista</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Monista</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Sovita</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Fonttikoko</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Kursivointi</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Nuolet: siirry solmujen välillä, Home: keskussolmu, Vaihto+nuolet: siirrä, Enter tai F2: nimeä uudelleen, N: uusi solmu, D: monista, C: keskitä, Delete: poista, + ja -: zoomaa, 0: sovita, Ctrl+Z ja Ctrl+Y: kumoa ja tee uudelleen, Vaihto+F10: valikko, Esc: poista valinta.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Nuolet: siirry solmujen välillä, Home: keskussolmu, C: keskitä, + ja -: zoomaa, 0: sovita, Vaihto+F10: valikko, Esc: poista valinta.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Esc: peruuta</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Napsauta lähdesolmua</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Napsauta kohdesolmua</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Kartan toiminnot</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Uusi</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Väri</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Korkeus</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Teksti</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Leveys</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, huomautus: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Valitse solmu muokataksesi sen ominaisuuksia.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Solmun ominaisuudet</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Nimeä solmu uudelleen</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = automaattinen koko</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Miellekartan toiminnot</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Kuukausinäkymä</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>Monivalinta ei kelpaa.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Kaikki</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>Valittu: {0}</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Poista valinnat</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Hae</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Ei tuloksia</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Sulje ilmoitus</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Näytä kaikki</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Supista</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Avaa loki</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Määrittämätön tila</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>Annettu arvo ei kelpaa.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>Annettu arvo ei kelpaa: {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Sivutus</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>Edellinen sivu</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>Sivu {0}/{1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>Seuraava sivu</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Navigointi</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>Laajenna tai supista: {0}</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Suodata valikkoa</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Mikään kohta ei täsmää.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Näytä salasana</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Piilota salasana</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Salasanan vahvuus</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Heikko</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Kohtalainen</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Hyvä</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Vahva</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Täyttyneet ehdot: {0}/{1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>Vähintään {0, plural, one {# merkki} other {# merkkiä}}</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Vähintään yksi iso kirjain</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Vähintään yksi pieni kirjain</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Vähintään yksi numero</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Vähintään yksi erikoismerkki (ei kirjain eikä numero)</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>täyttyy</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>ei täyty</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Profiilivalikko</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Edistyminen</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0} %</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>Käynnissä</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Etusivu</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Logo</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>Valintanappien valinta ei kelpaa.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>Tämä kenttä on pakollinen.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>Tämä kenttä ei sisällä kelvollista sähköpostiosoitetta.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>Tämän kentän pituuden on oltava vähintään {0, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>Tämän kentän pituus saa olla enintään {0, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>Tämän kentän pituuden on oltava {0}–{1, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>Tämän kentän pituuden on oltava tasan {0, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>Edellinen jakso</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>Seuraava jakso</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>Edellinen päivä</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>Seuraava päivä</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>Edellinen viikko</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>Seuraava viikko</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>Edellinen kuukausi</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>Seuraava kuukausi</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Kalenterinäkymä</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Päivä</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Viikko</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Kuukausi</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>Kalenteria ei voitu ladata.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Aika</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>Siirrä: {0}</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Sijoita tähän: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Sijoita tähän</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Vapauta siirtääksesi kohteen {0} ajankohtaan {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Uusi tapaaminen: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Peruuta siirto</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>{0} poimittu: valitse uusi paikka, Esc peruuttaa.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>{0} pysyy paikallaan.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Menee päällekkäin: {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>{0} siirretty: {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>Segmenttivalinta ei kelpaa.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>Valinta ei kelpaa.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Arvio</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0}/{1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1}/{2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Navigointi</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Sulje navigointi</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Ladataan</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Ikkunan ohjaimet</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Pienennä ilmaisinalueelle</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Pienennä</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Suurenna</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Palauta</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Sulje</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Näytä tai piilota navigointi</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Siirry pääsisältöön</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>Liukusäätimen arvo ei kelpaa.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>Lisää toimintoja</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Vaiheet</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>Valitsimen arvo ei kelpaa.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Välilehdet</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Aikajana</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Puu</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Supista</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Laajenna</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>Lataus epäonnistui.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Valitut tiedostot</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Lähetys</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Voit valita enintään {0, plural, one {# tiedoston} other {# tiedostoa}}.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>Tiedosto {0} ylittää suurimman sallitun koon.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>Tiedoston {0} tyyppi ei ole sallittu.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>1 tiedosto valittu.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>Tiedostoja valittu: {0}.</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Lähetys käynnissä.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>Lähetys valmis.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>Lähetys peruttu.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Pudota tiedosto tähän tai</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Pudota tiedostot tähän tai</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>selaa</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Enintään {0} tiedostoa kohden</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Enintään {0, plural, one {# tiedosto} other {# tiedostoa}}</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Liitetiedostot</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>Poista {0}</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Selaa</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Tiedostoa ei ole valittu</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Ei tiedostoja</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 tiedosto</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>{0, plural, one {# tiedosto} other {# tiedostoa}}</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Näytä kaikki ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Näytä vähemmän</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Poista kaikki</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Kaikki tiedostot poistettiin luettelosta.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>{0} poistettiin luettelosta.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Viikkonäkymä</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>Kenttä {0} on pakollinen.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>Kentän {0} pituuden on oltava {1}–{2, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>Kentän {0} pituus saa olla enintään {1, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>Kentän {0} pituuden on oltava vähintään {1, plural, one {# merkki} other {# merkkiä}}.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>Kentän {0} arvon on oltava välillä {1}–{2}.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>Kenttä {0} ei ole kelvollinen sähköpostiosoite.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>Kenttä {0} ei ole kelvollinen verkko-osoite.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>{0} ja {1} eivät täsmää.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>Kentän {0} muoto on virheellinen.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>Kenttä {0} ei kelpaa.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Ei näytettäviä tehtäviä.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Gantt-kaavio</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Aikaskaala</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Päivä</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Kuukausi</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>vk {0}</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Viikko</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>edeltäjä: {0}</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Tehtävä</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, {1}–{2}, valmiina {3}</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Suorituksen vaiheet</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>Ei koskaan aloitettu:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>peruttu</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>epäonnistui</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>käynnissä</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>ohitettu</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>onnistui</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, alkoi {1}, kesto</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Vahvista</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Takaisin</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Näytä lisää</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Vieritä otsikko alkuun</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Vieritä otsikko loppuun</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Kohdetta ei löytynyt</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Kirjaudu sisään</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Yhteys katkesi</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>Yhteys palvelimeen on katkennut. Sovellus yrittää palauttaa sen.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Yhteyttä ei voitu muodostaa</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Automaattiset yritykset epäonnistuivat. Yritä uudelleen, kun verkko on taas käytettävissä.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>Istunto päättyi</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>Palvelin kieltäytyi jatkamasta istuntoa. Jatka lataamalla sivu uudelleen.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Uusi yritys {0} s kuluttua</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Syy: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Yhdistä uudelleen nyt</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Lataa sivu uudelleen</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Yhdistetään uudelleen</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>Ohjatun toiminnon vaiheet</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>Ohjatun toiminnon edistyminen</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>Vaihe {0}/{1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>Vaihe {0}/{1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Edellinen</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Seuraava</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Valmis</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>juuri nyt</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>{0} sitten</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>{0} päästä</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} t</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} päivä</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0, plural, one {# päivä} other {# päivää}}</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} kuukausi</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0, plural, one {# kuukausi} other {# kuukautta}}</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} vuosi</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0, plural, one {# vuosi} other {# vuotta}}</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} t</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} päivän</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0} päivän</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} kuukauden</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0} kuukauden</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} vuoden</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0} vuoden</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Alleviivaus</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Yliviivaus</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Rivinsisäinen koodi</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Kappaletyyli</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Kappale</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Otsikko 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Otsikko 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Otsikko 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Otsikko 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Tekstin koko</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Pieni</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Normaali</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Suuri</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>Erittäin suuri</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Luettelomerkit</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Numeroitu luettelo</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Lainaus</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Koodilohko</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Linkki</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Poista linkki</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Tasaa vasemmalle</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Keskitä</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Tasaa oikealle</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Tasaa molemmat reunat</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Lisää taulukko</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Poista muotoilu</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>HTML-lähdekoodi</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Komento</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Leikkaa</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Kopioi</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Liitä</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Uusi kappale</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Lisää rivi yläpuolelle</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Lisää rivi alapuolelle</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Poista rivi</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Lisää sarake eteen</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Lisää sarake perään</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Poista sarake</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Yhdistä oikeanpuoleiseen soluun</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Yhdistä alapuoliseen soluun</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Jaa solu</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Laajenna solu</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Linkin osoite</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Käytä</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Peruuta</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>Osoite hylättiin: käytä suhteellista osoitetta tai http-, https-, mailto- tai tel-osoitetta.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Tekstinkäsittely</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Asiakirjan tilastot</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Sanoja: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Merkkejä: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Vie HTML-muodossa</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Vie tekstinä</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Asiakirja</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Koodieditori</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>Ladataan koodieditoria.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>Monaco-editoria ei voitu ladata: koodia muokataan pelkkänä tekstinä.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>Rivi {0}, sarake {1}</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+napsautus avaa linkin</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>vanhentunut</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Päivitetty viimeksi: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Loki</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Ei vielä rivejä.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Hae lokista</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Kaikki tasot</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Vähimmäistaso</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} ja vakavammat</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>Edellinen osuma</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>Seuraava osuma</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Ei osumia</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0}/{1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Seuraa</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Siirry uusimpiin</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>Uusia rivejä: {0}</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Jäljitys</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Virheenkorjaus</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Tiedot</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Varoitus</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Virhe</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Kriittinen</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Kopioi</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Kopioitu leikepöydälle</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>Kopiointi epäonnistui</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Näytä arvo</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Piilota arvo</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Koodi</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Ei näytettävää.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Rivitä</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Avaa linkki</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Ei muutoksia.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>Rivejä lisätty: {0}, poistettu: {1}</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Binääritiedosto: ei vertailtavia rivejä.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Ei muuttuneita rivejä.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Vanha rivi</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Uusi rivi</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Sisältö</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Lisätty: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Poistettu: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Muutos</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Muokattu</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Lisätty</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Poistettu</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Nimetty uudelleen</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>{0} on pakollinen.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>{0}: arvon on oltava luku.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>{0}: arvon on oltava vähintään {1}.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>{0}: arvon on oltava enintään {1}.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>{0}: arvon on oltava jokin tarjotuista vaihtoehdoista.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Tilahistoria</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Ei näytettäviä tiloja</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Korttitaulu</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Välilyönti tai Enter: poimi kortti, nuolinäppäimet: siirrä, Välilyönti tai Enter: pudota, Esc: peruuta.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>{0} poimittu, sarake {1}, sijainti {2}/{3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}: sarake {1}, sijainti {2}/{3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>{0} pudotettu, sarake {1}, sijainti {2}/{3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Siirto peruttu: {0} pysyy sarakkeessa {1}.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Ei kortteja</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Kortteja: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Järjestettävä luettelo</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Välilyönti tai Enter: poimi kohde, nuolinäppäimet: siirrä, Välilyönti tai Enter: pudota, Esc: peruuta.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>Ctrl ja Välilyönti valitsevat kohteen tai poistavat valinnan.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>{0} poimittu, sijainti {1}/{2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Poimittuja kohteita: {0}, sijainti {1}/{2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Sijainti {0}/{1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Kohteen {0} päällä.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Pudotettu, sijainti {0}/{1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Pudotettu kohteeseen {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Siirto peruttu.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Valittuja kohteita: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Commit-historia</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Ei committeja</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>{0} % tavanomaisesta kestosta kulunut</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>yli tavanomaisen keston</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Vertailu</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Ennen</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Jälkeen</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>Monaco-editoria ei voitu ladata: molemmat versiot näytetään pelkkänä tekstinä ilman merkittyjä eroja.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>Edellinen muutos</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>Seuraava muutos</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Yhdistämiscommit.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(avautuu uuteen välilehteen)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Vie .md-muodossa</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Raja: enintään {0, plural, one {# rivi} other {# riviä}}</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Luotu (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Vietyjä rivejä: {0}/{1} ilmoitetusta</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Vietyjä rivejä: {0}/vähintään {1}</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Vienti katkaistu: {0}/{1, plural, one {# rivi} other {# riviä}} viety, raja ({2, plural, one {# rivi} other {# riviä}}) saavutettiin.</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Vienti keskeneräinen: {0}/{1} ilmoitetusta rivistä viety, tiedot muuttuivat lukemisen aikana.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Rajattu vienti: raja ({0, plural, one {# rivi} other {# riviä}}) saavutettiin, eikä lähde ilmoita kokonaismäärää, rivejä voi olla enemmän.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Ei rivejä.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Ohje</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>pp</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>kk</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>vvvv</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>Taulukon vienti</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Vie muodossa {0}</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Kopioi Markdownina</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Vienti epäonnistui.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Rekisteröidy</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Eikö sinulla ole tiliä?</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Tallentamattomia muutoksia</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Kaikkia muutoksia ei ole tallennettu. Poistutaanko sivulta tallentamatta?</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Poistu tallentamatta</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Pysy sivulla</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Lisää toimintoja</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Ulkoasu</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Valitse sarakkeet</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>Siirrä {0} vasemmalle</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>Siirrä {0} oikealle</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>Sarake {0} näytetään</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>Sarake {0} piilotettu</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>Sarake {0} siirretty kohtaan {1}/{2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Palauta asettelu</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Sarakkeiden asettelu palautettu</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>Kiinnitä sarake {0}</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>Sarake {0} kiinnitetty</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>Sarake {0} irrotettu</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Vaaravyöhyke</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Poista</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Tätä toimintoa ei voi kumota. Haluatko jatkaa?</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>Sähköpostimalli</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Aihe</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Lisää muuttuja</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Malli</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Viestin sisältö</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Esikatselu</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Aihe: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Lähetä testiviesti</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Lisää lohko</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Palkki</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Tiedote</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Onnistui</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Varoitus</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Vaara</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Painike: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Kopioitu</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>t</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>kt</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>Mt</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>Gt</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>Tt</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>s</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>min</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>h</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>pv</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0, plural, one {# virhe korjattavana} other {# virhettä korjattavana}}</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Hae sivustolta</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Hae…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Ei tuloksia</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: {1}/{2} kierrosta tehty</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: {1}/{2} kierrosta tehty, yksi käynnissä</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Piirtoalue</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Piirrä hiirellä, kynällä tai sormella. Ctrl+Z kumoaa viimeisen vedon ja Delete tyhjentää piirroksen.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Piirtotyökalut</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Vedon väri</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Vedon paksuus</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Kumoa viimeinen veto</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Tyhjennä piirros</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Viimeinen veto kumottu</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>Piirros tyhjennetty</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Kynä</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Pyyhekumi</value></data>
+  <data name="InkErased" xml:space="preserve"><value>Vedot poistettu</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Mediaesitys</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>Näytä {0} suurena</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>{0} näkyy nyt suurena</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>Kohde {0}</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Asiakirja</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Asiakirjan työkalurivi</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Loitonna</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Lähennä</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Sovita leveyteen</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>Sivu {0} / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>Sivu {0} sivusta {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Ei näytettäviä sivuja.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>Kappale {0} / {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Muokattava teksti</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>täytettävä</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Lisää piirros</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Korvaa piirros</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Piirros</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Vahvista</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Lisää suosikkeihin</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Poista suosikeista</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Poista</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Kesto</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Hillitty liiketoimintasovelluksen tyyli, 2,5 px:n säde, hienovarainen korotus, päätteetön.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Terävät kulmat, ei varjoa, harvennetut versaalit.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Pyöreä kauttaaltaan, pillerinmuotoiset painikkeet, ohut ääriviiva ja pehmeä varjo kehyksen sijaan.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Suuret pyöristykset ja korostusväristä otetut värilliset hehkut.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Sähköinen yö: korostusvärin hehku, sävytetyt reunat, väljästi harvennetut versaalit.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Mustetta paperilla: 2 px:n viivat, päätteet, ei varjoa.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Paksut ääriviivat ja kovat siirretyt varjot ilman sumennusta.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>8-bittinen konsoli: porrastetut kehykset, näyttöfontti.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Epäsymmetriset lehdenmuotoiset kulmat ja laguunin heijastukset.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Viisteet, sisäiset kiillot ja syvät varjot.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Sivuun muotoillut pinnat: pehmeät vaaleat ja tummat varjot, painuu sisään painettaessa.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Himmeälasiset paneelit suurten pastellitäplien päällä, vaalea ääriviiva ja suuret pyöristykset.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Tasaiset värit ilman varjoa tai liukuvärjäystä, pillerinmuotoiset painikkeet ja täytetyt kortit.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Mustaa valkoisella, ohuet viivat, terävät kulmat ja hyvin suuret lihavoidut otsikot.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Kallistettu kertymäkiekko, joka pyörii hitaasti sivun takana: syvä musta ja valokiekko tummassa tilassa, vaalea sivu ja sama kiekko musteella käänteisin värein vaaleassa tilassa; tuskin verhotut kortit.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Indigo molemmissa tiloissa, selkeät vakavuustasot.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Kirkas sininen vaahtotaustalla, merellinen yö tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Kuusenvihreä sammaltaustalla, aluskasvillisuus tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Laventelinvioletti liilanvalkoisella, malvanvärinen yö tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Sähköinen syaani ja violetti, musteinen yö tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Kiillotettu kulta kermanvärisellä paperilla, lämmin ruskea tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Hiilloksen oranssi persikkataustalla, punainen hehku tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Puhdas musta ja valkoinen, vain vakavuustasot värillisinä.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Laguunin turkoosi, syvä sinivihreä tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Luumu ja roosa, tumma sametti tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Kirkas sininen pilvenharmaalla, antrasiitti tummassa tilassa, oranssinpunainen varoituksissa.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Voimakas indigo helmenvalkoisella, taivaansininen, minttu ja persikka vakavuustasoina, sinertävä yö tummassa tilassa.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Liila ja roosa valkoisella, laivastonsininen tummassa tilassa, taivaansininen tiedotteissa.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Musta muste luonnonvalkoisella, yksi ainoa hillitty mustesininen.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Kertymän meripihka puhtaalla valkoisella, syvä musta tummassa tilassa.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Yksivärinen sivu, sisällön taakse ei piirretä taustaa.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>Paletin suuria pastellitäpliä, jotka ajelehtivat hitaasti sivun takana.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Kallistettu kertymäkiekko mustan aukon ympärillä, joka pyörii hitaasti sivun takana.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Hieno arkkitehdin ruudukko, joka liukuu hitaasti vinottain sivun takana.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Pomppivan kiven samankeskiset renkaat, jotka laajenevat ja häipyvät sivun takana.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Sumeita valokuplia, jotka hengittävät ja ajelehtivat hitaasti sivun takana.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Perspektiivinen synthwave-ruudukko, joka kiitää kohti hehkuvaa horisonttia sivun takana.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Mustetahroja, jotka leviävät hitaasti paperille kuin vesiväri sivun takana.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Retrohenkisiä auringonsäteitä, jotka pyörivät hitaasti sivun takana.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Pikselitähtiä, jotka tuikkivat ja liukuvat parallaksina sivun takana.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Väreileviä vedenheijastuksia ja muutama ajelehtiva lumpeenlehti.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Moirékiilto, joka liukuu laskostetun sametin yli.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Topografisen kartan korkeuskäyrät, jotka aaltoilevat hitaasti.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Leijuvia geometrisia pastellimuotoja Memphis-tyyliin.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Erittäin hieno pisterasteri, joka sykkii pehmeästi.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>Järjestelmän käyttöliittymäfontti, päätteetön.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Neutraali päätteetön fontti näytöille (vapaa verkkofontti).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Pyöristetyt päätteet, ystävällinen sävy.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Avoin ja kevyt päätteetön fontti.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Selkeät ympyrät ja suorat, moderni ilme.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Kapea ja tasainen, luetaan kuin kojelautaa.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Leveä ja erittäin luettava, suunniteltu sujuvaan lukemiseen (vapaa verkkofontti).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Päätteellinen lukufontti (vapaa verkkofontti).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Ohuet päätteet ja maltillinen kontrasti.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Tasalevyinen, jokainen merkki yhtä leveä (vapaa verkkofontti).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>Video: {0}</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Video</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Mikrofoni mykistetty</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Näytön jakaminen</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Kamera päällä</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Koko näyttö</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Poistu koko näytön tilasta</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Avaa uudessa ikkunassa</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Sulje ikkuna</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Piirros videon päällä</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Videon toiminnot</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Lähennä</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Loitonna</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Takaisin 100 %:iin</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Zoomaus {0} %</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Kartta</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Lähennä</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Loitonna</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© OpenStreetMapin tekijät</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>Nuolinäppäimet siirtävät karttaa, + lähentää ja - loitontaa.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>Nuolinäppäimet siirtävät tätä merkkiä, Vaihto-näppäimellä isommin askelin.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Takaisin ylös</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Uusi versio on saatavilla</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Lataa sivu uudelleen ottaaksesi sen käyttöön.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Lataa uudelleen</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Uutta</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Päivitetty versioon {0}</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Katso uutuudet</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Julkaisutiedot</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Muutoksia ei ole kuvattu.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Ajoitus</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Ajoituksen tyyppi</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Joka päivä</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Valitut päivät</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>Joka N. tunti</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Joka kuukausi</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Lisäasetukset</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Kellonaika</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>Viikonpäivät</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Joka</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>Minuutilla</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>Kuukauden päivä</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Cron-lauseke</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Kentät järjestyksessä: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>Seuraavat suoritukset</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Aikavyöhyke: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>Ei suorituksia tulevina vuosina.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Ajoitusta ei ole määritetty.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Sekunnit</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Minuutit</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Tunnit</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>Kuukauden päivät</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Kuukaudet</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>Viikonpäivät</value></data>
+  <data name="CronAny" xml:space="preserve"><value>mikä tahansa arvo</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Anna cron-lauseke.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>Odotetaan {0} välilyönnein erotettua kenttää.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Virheellinen arvo kentässä {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Esikatselu ei ole saatavilla: tämä muokkain ei lue merkkejä L, W, # eikä makroja kuten @daily. Arvoa ei muuteta.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Joka päivä klo {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Joka viikko: {0}, klo {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Joka {0} {1}, minuutilla {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Joka kuukausi, päivänä {0}, klo {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>Päivän on vastattava molempia päiväkenttiä.</value></data>
+</root>

@@ -1,0 +1,947 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="UploadFailed" xml:space="preserve"><value>Augšupielāde neizdevās.</value></data>
+  <data name="Today" xml:space="preserve"><value>Šodien</value></data>
+  <data name="Retry" xml:space="preserve"><value>Mēģināt vēlreiz</value></data>
+  <data name="Loading" xml:space="preserve"><value>Ielādē…</value></data>
+  <data name="AppearanceLight" xml:space="preserve"><value>Gaišs</value></data>
+  <data name="AppearanceDark" xml:space="preserve"><value>Tumšs</value></data>
+  <data name="AppearanceSystem" xml:space="preserve"><value>Sistēmas</value></data>
+  <data name="AppMenuLabel" xml:space="preserve"><value>Lietotnes izvēlne</value></data>
+  <data name="AppMenuLanguage" xml:space="preserve"><value>Valoda</value></data>
+  <data name="AppMenuRole" xml:space="preserve"><value>Loma</value></data>
+  <data name="AppMenuSettings" xml:space="preserve"><value>Iestatījumi</value></data>
+  <data name="AppMenuSignOut" xml:space="preserve"><value>Izrakstīties</value></data>
+  <data name="AppMenuDeployedAt" xml:space="preserve"><value>Izvietots {0} plkst. {1}</value></data>
+  <data name="AppMenuModeNext" xml:space="preserve"><value>Pārslēgt uz nākamo režīmu</value></data>
+  <data name="SettingsMode" xml:space="preserve"><value>Režīms</value></data>
+  <data name="SettingsDarkOnly" xml:space="preserve"><value>Šī tēma vienmēr ir tumša</value></data>
+  <data name="SettingsTheme" xml:space="preserve"><value>Motīvs</value></data>
+  <data name="SettingsPalette" xml:space="preserve"><value>Palete</value></data>
+  <data name="SettingsFont" xml:space="preserve"><value>Fonts</value></data>
+  <data name="SettingsTextSize" xml:space="preserve"><value>Izmērs</value></data>
+  <data name="SettingsDensity" xml:space="preserve"><value>Blīvums</value></data>
+  <data name="SettingsContentWidth" xml:space="preserve"><value>Platums</value></data>
+  <data name="ContentWidthCentered" xml:space="preserve"><value>Centrēts</value></data>
+  <data name="ContentWidthFull" xml:space="preserve"><value>Pilns platums</value></data>
+  <data name="SettingsBackdropMotion" xml:space="preserve"><value>Animācija</value></data>
+  <data name="SettingsBackdrop" xml:space="preserve"><value>Fons</value></data>
+  <data name="SettingsBackdropNone" xml:space="preserve"><value>Nav</value></data>
+  <data name="SettingsControlSize" xml:space="preserve"><value>Vadīklas</value></data>
+  <data name="SettingsDefault" xml:space="preserve"><value>Noklusējums</value></data>
+  <data name="SettingsRandom" xml:space="preserve"><value>Nejauši</value></data>
+  <data name="SettingsRandomTitle" xml:space="preserve"><value>Nejauši izvēlēties motīvu, paleti, fontu un fonu</value></data>
+  <data name="SettingsApply" xml:space="preserve"><value>Lietot</value></data>
+  <data name="SettingsRestore" xml:space="preserve"><value>Atjaunot</value></data>
+  <data name="SettingsResetAll" xml:space="preserve"><value>Atiestatīt visu</value></data>
+  <data name="SettingsDefaultSuffix" xml:space="preserve"><value>noklusējums</value></data>
+  <data name="SettingsTextSizeDecrease" xml:space="preserve"><value>Samazināt teksta lielumu</value></data>
+  <data name="SettingsTextSizeIncrease" xml:space="preserve"><value>Palielināt teksta lielumu</value></data>
+  <data name="SettingsControlSizeDecrease" xml:space="preserve"><value>Samazināt vadīklu lielumu</value></data>
+  <data name="SettingsControlSizeIncrease" xml:space="preserve"><value>Palielināt vadīklu lielumu</value></data>
+  <data name="SettingsScaleValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="SettingsSectionStyle" xml:space="preserve"><value>Stils</value></data>
+  <data name="SettingsSectionText" xml:space="preserve"><value>Teksts</value></data>
+  <data name="SettingsSectionLayout" xml:space="preserve"><value>Izkārtojums</value></data>
+  <data name="SettingsLook" xml:space="preserve"><value>Motīvs un izmēri</value></data>
+  <data name="SettingsLookTitle" xml:space="preserve"><value>Motīvs, palete un izmēri</value></data>
+  <data name="SettingsLookSummary" xml:space="preserve"><value>{0} · Teksts {1} · {2}</value></data>
+  <data name="SettingsLookSummaryFull" xml:space="preserve"><value>{0} · Teksts {1} · {2} · Vadīklas {3}</value></data>
+  <data name="DensityCompact" xml:space="preserve"><value>Kompakts</value></data>
+  <data name="DensityComfortable" xml:space="preserve"><value>Ērts</value></data>
+  <data name="DensitySpacious" xml:space="preserve"><value>Plašs</value></data>
+  <data name="ArcGaugeLabel" xml:space="preserve"><value>Mērītājs</value></data>
+  <data name="LabelValuePair" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="ChartCategoryColumn" xml:space="preserve"><value>Kategorija</value></data>
+  <data name="ChartValueColumn" xml:space="preserve"><value>Vērtība</value></data>
+  <data name="ChartSeriesFallback" xml:space="preserve"><value>Sērija {0}</value></data>
+  <data name="AutocompleteSearchFailed" xml:space="preserve"><value>Meklēšana neizdevās. Mainiet ievadi, lai mēģinātu vēlreiz.</value></data>
+  <data name="AutocompleteOneResult" xml:space="preserve"><value>Pieejams 1 rezultāts.</value></data>
+  <data name="AutocompleteManyResults" xml:space="preserve"><value>Pieejamie rezultāti: {0}.</value></data>
+  <data name="AutocompleteSelected" xml:space="preserve"><value>Atlasīts: {0}.</value></data>
+  <data name="AutocompleteInvalid" xml:space="preserve"><value>Automātiskās pabeigšanas vērtība nav derīga.</value></data>
+  <data name="BreadcrumbLabel" xml:space="preserve"><value>Navigācijas ceļš</value></data>
+  <data name="CheckBoxInvalid" xml:space="preserve"><value>Izvēles rūtiņas vērtība nav derīga.</value></data>
+  <data name="CheckBoxListInvalid" xml:space="preserve"><value>Izvēles rūtiņu saraksts nav derīgs.</value></data>
+  <data name="ColorPickerInvalid" xml:space="preserve"><value>Krāsai jābūt formātā #RRGGBB.</value></data>
+  <data name="NotificationsRegionLabel" xml:space="preserve"><value>Paziņojumi</value></data>
+  <data name="ContextMenuLabel" xml:space="preserve"><value>Konteksta izvēlne</value></data>
+  <data name="GridLoadFailed" xml:space="preserve"><value>Režģi neizdevās ielādēt.</value></data>
+  <data name="GridDetailColumn" xml:space="preserve"><value>Detalizēta informācija</value></data>
+  <data name="GridSelectionColumn" xml:space="preserve"><value>Atlase</value></data>
+  <data name="GridResizeColumn" xml:space="preserve"><value>Mainīt platumu: {0}</value></data>
+  <data name="GridEditColumn" xml:space="preserve"><value>Rediģēšana</value></data>
+  <data name="GridFilterColumn" xml:space="preserve"><value>Filtrēt: {0}</value></data>
+  <data name="GridEmpty" xml:space="preserve"><value>Nav datu.</value></data>
+  <data name="GridEmptyFiltered" xml:space="preserve"><value>Filtriem neatbilst neviens rezultāts.</value></data>
+  <data name="GridValueColumn" xml:space="preserve"><value>Vērtība</value></data>
+  <data name="GridFilterPlaceholder" xml:space="preserve"><value>Filtrēt</value></data>
+  <data name="GridFilterOperator" xml:space="preserve"><value>Filtra operators: {0}</value></data>
+  <data name="GridFilterSecondOperator" xml:space="preserve"><value>Otrais filtra operators: {0}</value></data>
+  <data name="GridFilterSecondValue" xml:space="preserve"><value>Otrā filtra vērtība: {0}</value></data>
+  <data name="GridFilterLogical" xml:space="preserve"><value>Loģiskais operators: {0}</value></data>
+  <data name="GridFilterApply" xml:space="preserve"><value>Lietot</value></data>
+  <data name="GridFilterClear" xml:space="preserve"><value>Notīrīt</value></data>
+  <data name="TooltipShowMore" xml:space="preserve"><value>Rādīt vairāk</value></data>
+  <data name="TooltipShowLess" xml:space="preserve"><value>Rādīt mazāk</value></data>
+  <data name="GridFilterDateFrom" xml:space="preserve"><value>No</value></data>
+  <data name="GridFilterDateTo" xml:space="preserve"><value>Līdz</value></data>
+  <data name="GridFilterDateRangeColumn" xml:space="preserve"><value>Filtrēt {0} pēc perioda</value></data>
+  <data name="GridFilterContains" xml:space="preserve"><value>Satur</value></data>
+  <data name="GridFilterDoesNotContain" xml:space="preserve"><value>Nesatur</value></data>
+  <data name="GridFilterEquals" xml:space="preserve"><value>Vienāds ar</value></data>
+  <data name="GridFilterNotEquals" xml:space="preserve"><value>Nav vienāds ar</value></data>
+  <data name="GridFilterStartsWith" xml:space="preserve"><value>Sākas ar</value></data>
+  <data name="GridFilterEndsWith" xml:space="preserve"><value>Beidzas ar</value></data>
+  <data name="GridFilterGreaterThan" xml:space="preserve"><value>Lielāks par</value></data>
+  <data name="GridFilterGreaterThanOrEquals" xml:space="preserve"><value>Lielāks vai vienāds ar</value></data>
+  <data name="GridFilterLessThan" xml:space="preserve"><value>Mazāks par</value></data>
+  <data name="GridFilterLessThanOrEquals" xml:space="preserve"><value>Mazāks vai vienāds ar</value></data>
+  <data name="GridFilterIsNull" xml:space="preserve"><value>Nav definēts</value></data>
+  <data name="GridFilterIsNotNull" xml:space="preserve"><value>Ir definēts</value></data>
+  <data name="GridFilterIsEmpty" xml:space="preserve"><value>Ir tukšs</value></data>
+  <data name="GridFilterIsNotEmpty" xml:space="preserve"><value>Nav tukšs</value></data>
+  <data name="GridFilterAnd" xml:space="preserve"><value>Un</value></data>
+  <data name="GridFilterOr" xml:space="preserve"><value>Vai</value></data>
+  <data name="GridGroupPanel" xml:space="preserve"><value>Aktīvās grupas</value></data>
+  <data name="GridGroupPanelEmpty" xml:space="preserve"><value>Nav grupēšanas.</value></data>
+  <data name="GridGroupColumn" xml:space="preserve"><value>Grupēt pēc: {0}</value></data>
+  <data name="GridEditCell" xml:space="preserve"><value>Rediģēt: {0}</value></data>
+  <data name="GridUngroupColumn" xml:space="preserve"><value>Noņemt grupēšanu: {0}</value></data>
+  <data name="GridExpandAll" xml:space="preserve"><value>Izvērst vai sakļaut visas rindas</value></data>
+  <data name="GridExpandAllGroups" xml:space="preserve"><value>Izvērst visas grupas</value></data>
+  <data name="GridCollapseAllGroups" xml:space="preserve"><value>Sakļaut visas grupas</value></data>
+  <data name="GridDetachFrozen" xml:space="preserve"><value>Atdalīt fiksētās kolonnas</value></data>
+  <data name="GridRefreezeFrozen" xml:space="preserve"><value>Vēlreiz fiksēt kolonnas</value></data>
+  <data name="PagerFirst" xml:space="preserve"><value>Pirmā lapa</value></data>
+  <data name="PagerLast" xml:space="preserve"><value>Pēdējā lapa</value></data>
+  <data name="PagerPageSize" xml:space="preserve"><value>Rindas lapā</value></data>
+  <data name="GridPagingSummary" xml:space="preserve"><value>{0}–{1} no {2}</value></data>
+  <data name="GridRowsLoading" xml:space="preserve"><value>Ielādē rindas…</value></data>
+  <data name="GridCollapseRow" xml:space="preserve"><value>Sakļaut rindu</value></data>
+  <data name="GridExpandRow" xml:space="preserve"><value>Izvērst rindu</value></data>
+  <data name="GridSelectRow" xml:space="preserve"><value>Atlasīt rindu</value></data>
+  <data name="GridSelectAll" xml:space="preserve"><value>Atlasīt visas redzamās rindas</value></data>
+  <data name="SpreadsheetLabel" xml:space="preserve"><value>Izklājlapa</value></data>
+  <data name="SpreadsheetAddRow" xml:space="preserve"><value>Rinda</value></data>
+  <data name="SpreadsheetAddRowLabel" xml:space="preserve"><value>Pievienot rindu</value></data>
+  <data name="SpreadsheetAddColumn" xml:space="preserve"><value>Kolonna</value></data>
+  <data name="SpreadsheetAddColumnLabel" xml:space="preserve"><value>Pievienot kolonnu</value></data>
+  <data name="SpreadsheetActiveCell" xml:space="preserve"><value>Aktīvā šūna</value></data>
+  <data name="SpreadsheetFormulaBar" xml:space="preserve"><value>Šūnas {0} saturs</value></data>
+  <data name="SpreadsheetCell" xml:space="preserve"><value>Šūna {0}</value></data>
+  <data name="Save" xml:space="preserve"><value>Saglabāt</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Atcelt</value></data>
+  <data name="Edit" xml:space="preserve"><value>Rediģēt</value></data>
+  <data name="DataListLoadFailed" xml:space="preserve"><value>Ielāde neizdevās.</value></data>
+  <data name="DataListEmpty" xml:space="preserve"><value>Nav vienumu.</value></data>
+  <data name="DatePickerInvalid" xml:space="preserve"><value>Ievadītais datums nav derīgs.</value></data>
+  <data name="DateTimePickerInvalid" xml:space="preserve"><value>Ievadītais datums un laiks nav derīgs.</value></data>
+  <data name="DatePickerToggle" xml:space="preserve"><value>Izvēlēties datumu</value></data>
+  <data name="DatePickerToday" xml:space="preserve"><value>Šodien</value></data>
+  <data name="DatePickerClear" xml:space="preserve"><value>Notīrīt</value></data>
+  <data name="CalendarPreviousMonth" xml:space="preserve"><value>Iepriekšējais mēnesis</value></data>
+  <data name="CalendarNextMonth" xml:space="preserve"><value>Nākamais mēnesis</value></data>
+  <data name="TimePickerToggle" xml:space="preserve"><value>Izvēlēties laiku</value></data>
+  <data name="DateTimePickerToggle" xml:space="preserve"><value>Izvēlēties datumu un laiku</value></data>
+  <data name="TimePickerNow" xml:space="preserve"><value>Tagad</value></data>
+  <data name="TimePickerConfirm" xml:space="preserve"><value>Apstiprināt</value></data>
+  <data name="TimePickerHours" xml:space="preserve"><value>Stundas</value></data>
+  <data name="TimePickerMinutes" xml:space="preserve"><value>Minūtes</value></data>
+  <data name="TimePickerSeconds" xml:space="preserve"><value>Sekundes</value></data>
+  <data name="TimePickerHourCaption" xml:space="preserve"><value>h</value></data>
+  <data name="TimePickerMinuteCaption" xml:space="preserve"><value>min</value></data>
+  <data name="TimePickerSecondCaption" xml:space="preserve"><value>s</value></data>
+  <data name="TimePickerInvalid" xml:space="preserve"><value>Ievadītais laiks nav derīgs.</value></data>
+  <data name="PickerLetterDay" xml:space="preserve"><value>d</value></data>
+  <data name="PickerLetterMonth" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterYear" xml:space="preserve"><value>g</value></data>
+  <data name="PickerLetterHour" xml:space="preserve"><value>h</value></data>
+  <data name="PickerLetterMinute" xml:space="preserve"><value>m</value></data>
+  <data name="PickerLetterSecond" xml:space="preserve"><value>s</value></data>
+  <data name="DayViewLabel" xml:space="preserve"><value>Dienas skats</value></data>
+  <data name="DialogEnd" xml:space="preserve"><value>Dialoglodziņa beigas</value></data>
+  <data name="Close" xml:space="preserve"><value>Aizvērt</value></data>
+  <data name="DialogStart" xml:space="preserve"><value>Dialoglodziņa sākums</value></data>
+  <data name="DropDownPlaceholder" xml:space="preserve"><value>Atlasiet</value></data>
+  <data name="DropDownInvalid" xml:space="preserve"><value>Atlase nav derīga: {0}.</value></data>
+  <data name="HtmlEditorLabel" xml:space="preserve"><value>HTML redaktors</value></data>
+  <data name="HtmlEditorToolbar" xml:space="preserve"><value>Formatēšanas rīki</value></data>
+  <data name="HtmlEditorContextMenu" xml:space="preserve"><value>Redaktora darbības</value></data>
+  <data name="HtmlEditorProofreadingLoading" xml:space="preserve"><value>Meklē labojumus…</value></data>
+  <data name="HtmlEditorProofreadingNoSuggestion" xml:space="preserve"><value>Nav ieteikumu</value></data>
+  <data name="HtmlEditorProofreadingIgnore" xml:space="preserve"><value>Ignorēt</value></data>
+  <data name="HtmlEditorProofreadingIgnoreAll" xml:space="preserve"><value>Ignorēt visus</value></data>
+  <data name="HtmlEditorProofreadingAddToDictionary" xml:space="preserve"><value>Pievienot vārdnīcai</value></data>
+  <data name="HtmlEditorChangeCase" xml:space="preserve"><value>Burtu reģistrs</value></data>
+  <data name="HtmlEditorCaseUpper" xml:space="preserve"><value>LIELIE BURTI</value></data>
+  <data name="HtmlEditorCaseLower" xml:space="preserve"><value>mazie burti</value></data>
+  <data name="HtmlEditorCaseTitle" xml:space="preserve"><value>Katrs Vārds Ar Lielo Burtu</value></data>
+  <data name="HtmlEditorInsertSpecialCharacter" xml:space="preserve"><value>Speciālā rakstzīme</value></data>
+  <data name="HtmlEditorCharSearch" xml:space="preserve"><value>Meklēt rakstzīmi</value></data>
+  <data name="HtmlEditorCharNone" xml:space="preserve"><value>Neviena rakstzīme neatbilst.</value></data>
+  <data name="CharacterPaletteLabel" xml:space="preserve"><value>Īpašās rakstzīmes</value></data>
+  <data name="CharacterPaletteUppercase" xml:space="preserve"><value>Lielie burti</value></data>
+  <data name="CharacterPaletteInsert" xml:space="preserve"><value>Ievietot {0}</value></data>
+  <data name="HtmlEditorCharCategoryCommon" xml:space="preserve"><value>Bieži lietotās</value></data>
+  <data name="HtmlEditorCharCategoryCurrency" xml:space="preserve"><value>Valūtas</value></data>
+  <data name="HtmlEditorCharCategoryArrows" xml:space="preserve"><value>Bultiņas</value></data>
+  <data name="HtmlEditorCharCategoryMath" xml:space="preserve"><value>Matemātika</value></data>
+  <data name="HtmlEditorCharCategoryGreek" xml:space="preserve"><value>Grieķu</value></data>
+  <data name="HtmlEditorCharCategoryLegal" xml:space="preserve"><value>Juridiskās</value></data>
+  <data name="HtmlEditorImportTable" xml:space="preserve"><value>Importēt tabulu</value></data>
+  <data name="HtmlEditorImportTableHint" xml:space="preserve"><value>{0} fails, ne vairāk kā 100 rindas un 50 kolonnas.</value></data>
+  <data name="HtmlEditorImportTableTruncated" xml:space="preserve"><value>Fails pārsniedz ierobežojumus: saglabāts tikai tā sākums.</value></data>
+  <data name="HtmlEditorImportTableHeader" xml:space="preserve"><value>Pirmā rinda kā galvene</value></data>
+  <data name="HtmlEditorImportTableInsert" xml:space="preserve"><value>Ievietot</value></data>
+  <data name="HtmlEditorImportTablePreview" xml:space="preserve"><value>Tabulas priekšskatījums</value></data>
+  <data name="HtmlEditorImportTableRows" xml:space="preserve"><value>Rindas: {0}, kolonnas: {1}</value></data>
+  <data name="HtmlEditorImportTableFailed" xml:space="preserve"><value>Failu neizdevās nolasīt.</value></data>
+  <data name="HtmlEditorImportTableEmpty" xml:space="preserve"><value>Failā nav nevienas rindas.</value></data>
+  <data name="HtmlEditorImportTableUnsupported" xml:space="preserve"><value>Šis faila tips netiek atbalstīts.</value></data>
+  <data name="HtmlEditorClosePanel" xml:space="preserve"><value>Aizvērt</value></data>
+  <data name="HtmlEditorShowBlocks" xml:space="preserve"><value>Rādīt blokus</value></data>
+  <data name="HtmlEditorHighlight" xml:space="preserve"><value>Iezīmēt</value></data>
+  <data name="HtmlEditorChar00A9" xml:space="preserve"><value>Autortiesības</value></data>
+  <data name="HtmlEditorChar00AE" xml:space="preserve"><value>Reģistrēta preču zīme</value></data>
+  <data name="HtmlEditorChar2122" xml:space="preserve"><value>Preču zīme</value></data>
+  <data name="HtmlEditorChar00A7" xml:space="preserve"><value>Paragrāfs</value></data>
+  <data name="HtmlEditorChar00B6" xml:space="preserve"><value>Rindkopas zīme</value></data>
+  <data name="HtmlEditorChar2020" xml:space="preserve"><value>Krustiņš</value></data>
+  <data name="HtmlEditorChar2021" xml:space="preserve"><value>Dubultais krustiņš</value></data>
+  <data name="HtmlEditorChar2022" xml:space="preserve"><value>Aizzīme</value></data>
+  <data name="HtmlEditorChar2026" xml:space="preserve"><value>Daudzpunkte</value></data>
+  <data name="HtmlEditorChar2013" xml:space="preserve"><value>Īsā domuzīme</value></data>
+  <data name="HtmlEditorChar2014" xml:space="preserve"><value>Garā domuzīme</value></data>
+  <data name="HtmlEditorChar00AB" xml:space="preserve"><value>Kreisā dubultā leņķa pēdiņa</value></data>
+  <data name="HtmlEditorChar00BB" xml:space="preserve"><value>Labā dubultā leņķa pēdiņa</value></data>
+  <data name="HtmlEditorChar2039" xml:space="preserve"><value>Kreisā vienkāršā leņķa pēdiņa</value></data>
+  <data name="HtmlEditorChar203A" xml:space="preserve"><value>Labā vienkāršā leņķa pēdiņa</value></data>
+  <data name="HtmlEditorChar2018" xml:space="preserve"><value>Kreisā vienkāršā pēdiņa</value></data>
+  <data name="HtmlEditorChar2019" xml:space="preserve"><value>Apostrofs</value></data>
+  <data name="HtmlEditorChar201C" xml:space="preserve"><value>Kreisā dubultpēdiņa</value></data>
+  <data name="HtmlEditorChar201D" xml:space="preserve"><value>Labā dubultpēdiņa</value></data>
+  <data name="HtmlEditorChar00B0" xml:space="preserve"><value>Grāds</value></data>
+  <data name="HtmlEditorChar00B1" xml:space="preserve"><value>Plus mīnus</value></data>
+  <data name="HtmlEditorChar00D7" xml:space="preserve"><value>Reizināšana</value></data>
+  <data name="HtmlEditorChar00F7" xml:space="preserve"><value>Dalīšana</value></data>
+  <data name="HtmlEditorChar00A0" xml:space="preserve"><value>Nedalāmā atstarpe</value></data>
+  <data name="HtmlEditorChar20AC" xml:space="preserve"><value>Eiro</value></data>
+  <data name="HtmlEditorChar00A3" xml:space="preserve"><value>Sterliņu mārciņa</value></data>
+  <data name="HtmlEditorChar00A5" xml:space="preserve"><value>Jena</value></data>
+  <data name="HtmlEditorChar00A2" xml:space="preserve"><value>Cents</value></data>
+  <data name="HtmlEditorChar20BD" xml:space="preserve"><value>Rublis</value></data>
+  <data name="HtmlEditorChar20B9" xml:space="preserve"><value>Rūpija</value></data>
+  <data name="HtmlEditorChar20A9" xml:space="preserve"><value>Vona</value></data>
+  <data name="HtmlEditorChar20AA" xml:space="preserve"><value>Šekelis</value></data>
+  <data name="HtmlEditorChar20B1" xml:space="preserve"><value>Peso</value></data>
+  <data name="HtmlEditorChar20BA" xml:space="preserve"><value>Turcijas lira</value></data>
+  <data name="HtmlEditorChar2190" xml:space="preserve"><value>Bultiņa pa kreisi</value></data>
+  <data name="HtmlEditorChar2192" xml:space="preserve"><value>Bultiņa pa labi</value></data>
+  <data name="HtmlEditorChar2191" xml:space="preserve"><value>Bultiņa uz augšu</value></data>
+  <data name="HtmlEditorChar2193" xml:space="preserve"><value>Bultiņa uz leju</value></data>
+  <data name="HtmlEditorChar2194" xml:space="preserve"><value>Bultiņa pa kreisi un pa labi</value></data>
+  <data name="HtmlEditorChar2195" xml:space="preserve"><value>Bultiņa uz augšu un uz leju</value></data>
+  <data name="HtmlEditorChar21D0" xml:space="preserve"><value>Dubultbultiņa pa kreisi</value></data>
+  <data name="HtmlEditorChar21D2" xml:space="preserve"><value>Dubultbultiņa pa labi</value></data>
+  <data name="HtmlEditorChar21D1" xml:space="preserve"><value>Dubultbultiņa uz augšu</value></data>
+  <data name="HtmlEditorChar21D3" xml:space="preserve"><value>Dubultbultiņa uz leju</value></data>
+  <data name="HtmlEditorChar21B5" xml:space="preserve"><value>Atgriešanās bultiņa</value></data>
+  <data name="HtmlEditorChar21B6" xml:space="preserve"><value>Bultiņa pretēji pulksteņrādītājam</value></data>
+  <data name="HtmlEditorChar2200" xml:space="preserve"><value>Visiem</value></data>
+  <data name="HtmlEditorChar2203" xml:space="preserve"><value>Eksistē</value></data>
+  <data name="HtmlEditorChar2205" xml:space="preserve"><value>Tukšā kopa</value></data>
+  <data name="HtmlEditorChar2208" xml:space="preserve"><value>Pieder</value></data>
+  <data name="HtmlEditorChar2209" xml:space="preserve"><value>Nepieder</value></data>
+  <data name="HtmlEditorChar2282" xml:space="preserve"><value>Apakškopa</value></data>
+  <data name="HtmlEditorChar2283" xml:space="preserve"><value>Virskopa</value></data>
+  <data name="HtmlEditorChar222A" xml:space="preserve"><value>Apvienojums</value></data>
+  <data name="HtmlEditorChar2229" xml:space="preserve"><value>Šķēlums</value></data>
+  <data name="HtmlEditorChar2227" xml:space="preserve"><value>Loģiskais UN</value></data>
+  <data name="HtmlEditorChar2228" xml:space="preserve"><value>Loģiskais VAI</value></data>
+  <data name="HtmlEditorChar00AC" xml:space="preserve"><value>Noliegums</value></data>
+  <data name="HtmlEditorChar2248" xml:space="preserve"><value>Aptuveni vienāds</value></data>
+  <data name="HtmlEditorChar2260" xml:space="preserve"><value>Nav vienāds</value></data>
+  <data name="HtmlEditorChar2264" xml:space="preserve"><value>Mazāks vai vienāds</value></data>
+  <data name="HtmlEditorChar2265" xml:space="preserve"><value>Lielāks vai vienāds</value></data>
+  <data name="HtmlEditorChar221E" xml:space="preserve"><value>Bezgalība</value></data>
+  <data name="HtmlEditorChar221A" xml:space="preserve"><value>Kvadrātsakne</value></data>
+  <data name="HtmlEditorChar2211" xml:space="preserve"><value>Summa</value></data>
+  <data name="HtmlEditorChar220F" xml:space="preserve"><value>Reizinājums</value></data>
+  <data name="HtmlEditorChar2202" xml:space="preserve"><value>Parciālais atvasinājums</value></data>
+  <data name="HtmlEditorChar222B" xml:space="preserve"><value>Integrālis</value></data>
+  <data name="HtmlEditorChar03B1" xml:space="preserve"><value>Alfa</value></data>
+  <data name="HtmlEditorChar03B2" xml:space="preserve"><value>Beta</value></data>
+  <data name="HtmlEditorChar03B3" xml:space="preserve"><value>Gamma</value></data>
+  <data name="HtmlEditorChar03B4" xml:space="preserve"><value>Delta</value></data>
+  <data name="HtmlEditorChar03B5" xml:space="preserve"><value>Epsilons</value></data>
+  <data name="HtmlEditorChar03B6" xml:space="preserve"><value>Dzeta</value></data>
+  <data name="HtmlEditorChar03B7" xml:space="preserve"><value>Eta</value></data>
+  <data name="HtmlEditorChar03B8" xml:space="preserve"><value>Teta</value></data>
+  <data name="HtmlEditorChar03B9" xml:space="preserve"><value>Jota</value></data>
+  <data name="HtmlEditorChar03BA" xml:space="preserve"><value>Kapa</value></data>
+  <data name="HtmlEditorChar03BB" xml:space="preserve"><value>Lambda</value></data>
+  <data name="HtmlEditorChar03BC" xml:space="preserve"><value>Mī</value></data>
+  <data name="HtmlEditorChar03BD" xml:space="preserve"><value>Nī</value></data>
+  <data name="HtmlEditorChar03BE" xml:space="preserve"><value>Ksī</value></data>
+  <data name="HtmlEditorChar03C0" xml:space="preserve"><value>Pī</value></data>
+  <data name="HtmlEditorChar03C1" xml:space="preserve"><value>Ro</value></data>
+  <data name="HtmlEditorChar03C3" xml:space="preserve"><value>Sigma</value></data>
+  <data name="HtmlEditorChar03C4" xml:space="preserve"><value>Tau</value></data>
+  <data name="HtmlEditorChar03C5" xml:space="preserve"><value>Ipsilons</value></data>
+  <data name="HtmlEditorChar03C6" xml:space="preserve"><value>Fī</value></data>
+  <data name="HtmlEditorChar03C7" xml:space="preserve"><value>Hī</value></data>
+  <data name="HtmlEditorChar03C8" xml:space="preserve"><value>Psī</value></data>
+  <data name="HtmlEditorChar03C9" xml:space="preserve"><value>Omega</value></data>
+  <data name="HtmlEditorChar2116" xml:space="preserve"><value>Numurs</value></data>
+  <data name="HtmlEditorBold" xml:space="preserve"><value>Treknraksts</value></data>
+  <data name="HtmlEditorItalic" xml:space="preserve"><value>Slīpraksts</value></data>
+  <data name="HtmlEditorSubscript" xml:space="preserve"><value>Apakšraksts</value></data>
+  <data name="HtmlEditorSuperscript" xml:space="preserve"><value>Augšraksts</value></data>
+  <data name="HtmlEditorIndent" xml:space="preserve"><value>Palielināt atkāpi</value></data>
+  <data name="HtmlEditorOutdent" xml:space="preserve"><value>Samazināt atkāpi</value></data>
+  <data name="HtmlEditorUndo" xml:space="preserve"><value>Atsaukt</value></data>
+  <data name="HtmlEditorRedo" xml:space="preserve"><value>Atcelt atsaukšanu</value></data>
+  <data name="HtmlEditorPreview" xml:space="preserve"><value>Satura priekšskatījums</value></data>
+  <data name="LegendLabel" xml:space="preserve"><value>Leģenda</value></data>
+  <data name="RangeNavigatorLabel" xml:space="preserve"><value>Attēlotais diapazons</value></data>
+  <data name="RangeNavigatorStart" xml:space="preserve"><value>Diapazona sākums</value></data>
+  <data name="RangeNavigatorEnd" xml:space="preserve"><value>Diapazona beigas</value></data>
+  <data name="ListBoxInvalid" xml:space="preserve"><value>Saraksta atlase nav derīga.</value></data>
+  <data name="MindMapAddLink" xml:space="preserve"><value>Saite</value></data>
+  <data name="MindMapAddNode" xml:space="preserve"><value>Mezgls</value></data>
+  <data name="MindMapAnnounceAdded" xml:space="preserve"><value>Pievienots mezgls {0}.</value></data>
+  <data name="MindMapAnnounceDeleted" xml:space="preserve"><value>Izdzēstie mezgli: {0}.</value></data>
+  <data name="MindMapAnnounceDuplicated" xml:space="preserve"><value>Mezgls {0} dublēts.</value></data>
+  <data name="MindMapAnnounceLaidOut" xml:space="preserve"><value>Karte pārkārtota.</value></data>
+  <data name="MindMapAnnounceLimit" xml:space="preserve"><value>Sasniegts maksimālais mezglu skaits.</value></data>
+  <data name="MindMapAnnounceLinkCancelled" xml:space="preserve"><value>Saites izveide atcelta.</value></data>
+  <data name="MindMapAnnounceLinkDeleted" xml:space="preserve"><value>Saite izdzēsta.</value></data>
+  <data name="MindMapAnnounceLinkSelected" xml:space="preserve"><value>Saite atlasīta.</value></data>
+  <data name="MindMapAnnounceLinked" xml:space="preserve"><value>Izveidota saite no {0} uz {1}.</value></data>
+  <data name="MindMapAnnounceManySelected" xml:space="preserve"><value>Atlasītie mezgli: {0}.</value></data>
+  <data name="MindMapAnnounceNoSelection" xml:space="preserve"><value>Nekas nav atlasīts.</value></data>
+  <data name="MindMapAnnounceRedone" xml:space="preserve"><value>Izmaiņa atkārtota.</value></data>
+  <data name="MindMapAnnounceSelected" xml:space="preserve"><value>{0}, saites: {1}.</value></data>
+  <data name="MindMapAnnounceUndone" xml:space="preserve"><value>Izmaiņa atsaukta.</value></data>
+  <data name="MindMapAnnounceZoom" xml:space="preserve"><value>Tālummaiņa {0}%.</value></data>
+  <data name="MindMapAutoLayout" xml:space="preserve"><value>Pārkārtot</value></data>
+  <data name="MindMapBold" xml:space="preserve"><value>Treknraksts</value></data>
+  <data name="MindMapCanvasLabel" xml:space="preserve"><value>Domu karte</value></data>
+  <data name="MindMapCenter" xml:space="preserve"><value>Centrēt</value></data>
+  <data name="MindMapColorBlue" xml:space="preserve"><value>Zila</value></data>
+  <data name="MindMapColorGray" xml:space="preserve"><value>Pelēka</value></data>
+  <data name="MindMapColorGreen" xml:space="preserve"><value>Zaļa</value></data>
+  <data name="MindMapColorIndigo" xml:space="preserve"><value>Indigo</value></data>
+  <data name="MindMapColorOrange" xml:space="preserve"><value>Oranža</value></data>
+  <data name="MindMapColorPink" xml:space="preserve"><value>Rozā</value></data>
+  <data name="MindMapColorPurple" xml:space="preserve"><value>Violeta</value></data>
+  <data name="MindMapColorRed" xml:space="preserve"><value>Sarkana</value></data>
+  <data name="MindMapColorTeal" xml:space="preserve"><value>Zilganzaļa</value></data>
+  <data name="MindMapColorWhite" xml:space="preserve"><value>Balta</value></data>
+  <data name="MindMapColorYellow" xml:space="preserve"><value>Dzeltena</value></data>
+  <data name="MindMapDelete" xml:space="preserve"><value>Dzēst</value></data>
+  <data name="MindMapDuplicate" xml:space="preserve"><value>Dublēt</value></data>
+  <data name="MindMapFitView" xml:space="preserve"><value>Ietilpināt</value></data>
+  <data name="MindMapFontSize" xml:space="preserve"><value>Fonta lielums</value></data>
+  <data name="MindMapItalic" xml:space="preserve"><value>Slīpraksts</value></data>
+  <data name="MindMapKeyboardHint" xml:space="preserve"><value>Bultiņas: pāriet starp mezgliem, Home: centrālais mezgls, Shift+bultiņas: pārvietot, Enter vai F2: pārdēvēt, N: jauns mezgls, D: dublēt, C: centrēt, Delete: dzēst, + un -: tālummaiņa, 0: ietilpināt, Ctrl+Z un Ctrl+Y: atsaukt un atkārtot, Shift+F10: izvēlne, Esc: noņemt atlasi.</value></data>
+  <data name="MindMapKeyboardHintReadOnly" xml:space="preserve"><value>Bultiņas: pāriet starp mezgliem, Home: centrālais mezgls, C: centrēt, + un -: tālummaiņa, 0: ietilpināt, Shift+F10: izvēlne, Esc: noņemt atlasi.</value></data>
+  <data name="MindMapLinkCancelHint" xml:space="preserve"><value>Esc, lai atceltu</value></data>
+  <data name="MindMapLinkSelectSource" xml:space="preserve"><value>Noklikšķiniet uz avota mezgla</value></data>
+  <data name="MindMapLinkSelectTarget" xml:space="preserve"><value>Noklikšķiniet uz mērķa mezgla</value></data>
+  <data name="MindMapMenuLabel" xml:space="preserve"><value>Kartes darbības</value></data>
+  <data name="MindMapNewNode" xml:space="preserve"><value>Jauns</value></data>
+  <data name="MindMapNodeColor" xml:space="preserve"><value>Krāsa</value></data>
+  <data name="MindMapNodeHeight" xml:space="preserve"><value>Augstums</value></data>
+  <data name="MindMapNodeText" xml:space="preserve"><value>Teksts</value></data>
+  <data name="MindMapNodeWidth" xml:space="preserve"><value>Platums</value></data>
+  <data name="MindMapNodeWithNote" xml:space="preserve"><value>{0}, piezīme: {1}</value></data>
+  <data name="MindMapPropertiesEmpty" xml:space="preserve"><value>Atlasiet mezglu, lai rediģētu tā rekvizītus.</value></data>
+  <data name="MindMapPropertiesTitle" xml:space="preserve"><value>Mezgla rekvizīti</value></data>
+  <data name="MindMapRename" xml:space="preserve"><value>Pārdēvēt mezglu</value></data>
+  <data name="MindMapSizeAutoHint" xml:space="preserve"><value>0 = automātisks izmērs</value></data>
+  <data name="MindMapToolbarLabel" xml:space="preserve"><value>Domu kartes darbības</value></data>
+  <data name="MonthViewLabel" xml:space="preserve"><value>Mēneša skats</value></data>
+  <data name="MultiSelectInvalid" xml:space="preserve"><value>Vairākatlase nav derīga.</value></data>
+  <data name="MultiSelectEmpty" xml:space="preserve"><value>Visi</value></data>
+  <data name="MultiSelectSelected" xml:space="preserve"><value>Atlasīti: {0}</value></data>
+  <data name="MultiSelectClear" xml:space="preserve"><value>Notīrīt atlasi</value></data>
+  <data name="MultiSelectFilter" xml:space="preserve"><value>Meklēt</value></data>
+  <data name="MultiSelectNoMatch" xml:space="preserve"><value>Nav atbilstību</value></data>
+  <data name="NotificationDismiss" xml:space="preserve"><value>Nerādīt paziņojumu</value></data>
+  <data name="NotificationExpand" xml:space="preserve"><value>Rādīt visu</value></data>
+  <data name="NotificationCollapse" xml:space="preserve"><value>Sakļaut</value></data>
+  <data name="NotificationOpenDetails" xml:space="preserve"><value>Atvērt žurnālu</value></data>
+  <data name="NullableSwitchIndeterminate" xml:space="preserve"><value>Nenoteikts stāvoklis</value></data>
+  <data name="NumericInvalid" xml:space="preserve"><value>Ievadītā vērtība nav derīga.</value></data>
+  <data name="NumericInvalidNamed" xml:space="preserve"><value>Ievadītā vērtība nav derīga: {0}.</value></data>
+  <data name="PagerLabel" xml:space="preserve"><value>Lappušu numerācija</value></data>
+  <data name="PagerPrevious" xml:space="preserve"><value>Iepriekšējā lapa</value></data>
+  <data name="PagerStatus" xml:space="preserve"><value>Lapa {0} no {1}</value></data>
+  <data name="PagerNext" xml:space="preserve"><value>Nākamā lapa</value></data>
+  <data name="PanelMenuLabel" xml:space="preserve"><value>Navigācija</value></data>
+  <data name="PanelMenuToggle" xml:space="preserve"><value>Izvērst vai sakļaut: {0}</value></data>
+  <data name="PanelMenuFilter" xml:space="preserve"><value>Filtrēt izvēlni</value></data>
+  <data name="PanelMenuNoMatch" xml:space="preserve"><value>Neviens ieraksts neatbilst.</value></data>
+  <data name="PasswordRevealLabel" xml:space="preserve"><value>Rādīt paroli</value></data>
+  <data name="PasswordHideLabel" xml:space="preserve"><value>Slēpt paroli</value></data>
+  <data name="PasswordStrengthLabel" xml:space="preserve"><value>Paroles stiprums</value></data>
+  <data name="PasswordStrengthWeak" xml:space="preserve"><value>Vāja</value></data>
+  <data name="PasswordStrengthFair" xml:space="preserve"><value>Vidēja</value></data>
+  <data name="PasswordStrengthGood" xml:space="preserve"><value>Laba</value></data>
+  <data name="PasswordStrengthStrong" xml:space="preserve"><value>Stipra</value></data>
+  <data name="PasswordStrengthStatus" xml:space="preserve"><value>Izpildītie kritēriji: {0} no {1}</value></data>
+  <data name="PasswordCriterionLength" xml:space="preserve"><value>Vismaz {0, plural, zero {# rakstzīmju} one {# rakstzīme} other {# rakstzīmes}}</value></data>
+  <data name="PasswordCriterionUppercase" xml:space="preserve"><value>Vismaz viens lielais burts</value></data>
+  <data name="PasswordCriterionLowercase" xml:space="preserve"><value>Vismaz viens mazais burts</value></data>
+  <data name="PasswordCriterionDigit" xml:space="preserve"><value>Vismaz viens cipars</value></data>
+  <data name="PasswordCriterionNonAlphanumeric" xml:space="preserve"><value>Vismaz viena rakstzīme, kas nav burts vai cipars</value></data>
+  <data name="PasswordCriterionMet" xml:space="preserve"><value>izpildīts</value></data>
+  <data name="PasswordCriterionUnmet" xml:space="preserve"><value>nav izpildīts</value></data>
+  <data name="ProfileMenuLabel" xml:space="preserve"><value>Profila izvēlne</value></data>
+  <data name="ProgressLabel" xml:space="preserve"><value>Progress</value></data>
+  <data name="ProgressValue" xml:space="preserve"><value>{0:0}%</value></data>
+  <data name="ProgressIndeterminate" xml:space="preserve"><value>Notiek</value></data>
+  <data name="TextAreaCount" xml:space="preserve"><value>{0} / {1}</value></data>
+  <data name="HeaderHome" xml:space="preserve"><value>Sākums</value></data>
+  <data name="HeaderLogo" xml:space="preserve"><value>Logotips</value></data>
+  <data name="RadioButtonListInvalid" xml:space="preserve"><value>Radiopogu atlase nav derīga.</value></data>
+  <data name="RequiredValidatorMessage" xml:space="preserve"><value>Šis lauks ir obligāts.</value></data>
+  <data name="EmailValidatorMessage" xml:space="preserve"><value>Šajā laukā nav derīgas e-pasta adreses.</value></data>
+  <data name="LengthValidatorMinimum" xml:space="preserve"><value>Šajā laukā jābūt vismaz {0} rakstz.</value></data>
+  <data name="LengthValidatorMaximum" xml:space="preserve"><value>Šajā laukā drīkst būt ne vairāk kā {0} rakstz.</value></data>
+  <data name="LengthValidatorRange" xml:space="preserve"><value>Šajā laukā jābūt no {0} līdz {1} rakstz.</value></data>
+  <data name="LengthValidatorExact" xml:space="preserve"><value>Šajā laukā jābūt tieši {0} rakstz.</value></data>
+  <data name="SchedulerPreviousPeriod" xml:space="preserve"><value>Iepriekšējais periods</value></data>
+  <data name="SchedulerNextPeriod" xml:space="preserve"><value>Nākamais periods</value></data>
+  <data name="SchedulerPreviousDay" xml:space="preserve"><value>Iepriekšējā diena</value></data>
+  <data name="SchedulerNextDay" xml:space="preserve"><value>Nākamā diena</value></data>
+  <data name="SchedulerPreviousWeek" xml:space="preserve"><value>Iepriekšējā nedēļa</value></data>
+  <data name="SchedulerNextWeek" xml:space="preserve"><value>Nākamā nedēļa</value></data>
+  <data name="SchedulerPreviousMonth" xml:space="preserve"><value>Iepriekšējais mēnesis</value></data>
+  <data name="SchedulerNextMonth" xml:space="preserve"><value>Nākamais mēnesis</value></data>
+  <data name="SchedulerPeriodRange" xml:space="preserve"><value>{0} – {1}</value></data>
+  <data name="SchedulerViewLabel" xml:space="preserve"><value>Kalendāra skats</value></data>
+  <data name="SchedulerDay" xml:space="preserve"><value>Diena</value></data>
+  <data name="SchedulerWeek" xml:space="preserve"><value>Nedēļa</value></data>
+  <data name="SchedulerMonth" xml:space="preserve"><value>Mēnesis</value></data>
+  <data name="SchedulerLoadFailed" xml:space="preserve"><value>Kalendāru neizdevās ielādēt.</value></data>
+  <data name="SchedulerTimeColumn" xml:space="preserve"><value>Laiks</value></data>
+  <data name="SchedulerMoveAppointment" xml:space="preserve"><value>Pārvietot: {0}</value></data>
+  <data name="SchedulerMoveHere" xml:space="preserve"><value>Novietot šeit: {0}, {1}</value></data>
+  <data name="SchedulerMoveHereShort" xml:space="preserve"><value>Novietot šeit</value></data>
+  <data name="SchedulerDropAt" xml:space="preserve"><value>Atlaidiet, lai pārvietotu {0} uz {1}.</value></data>
+  <data name="SchedulerNewAppointment" xml:space="preserve"><value>Jauna tikšanās: {0}</value></data>
+  <data name="SchedulerMoveCancel" xml:space="preserve"><value>Atcelt pārvietošanu</value></data>
+  <data name="SchedulerMoving" xml:space="preserve"><value>Paņemts: {0}. Izvēlieties jaunu vietu, Esc, lai atceltu.</value></data>
+  <data name="SchedulerMoveCancelled" xml:space="preserve"><value>{0} paliek savā vietā.</value></data>
+  <data name="SchedulerOverlaps" xml:space="preserve"><value>Pārklājas ar {0}</value></data>
+  <data name="SchedulerMoved" xml:space="preserve"><value>{0} pārvietots uz {1}.</value></data>
+  <data name="SelectBarInvalid" xml:space="preserve"><value>Segmentētā atlase nav derīga.</value></data>
+  <data name="SelectableCardGroupInvalid" xml:space="preserve"><value>Izvēle nav derīga.</value></data>
+  <data name="RatingLabel" xml:space="preserve"><value>Vērtējums</value></data>
+  <data name="RatingStar" xml:space="preserve"><value>{0} no {1}</value></data>
+  <data name="RatingValue" xml:space="preserve"><value>{0}: {1} no {2}</value></data>
+  <data name="SidebarLabel" xml:space="preserve"><value>Navigācija</value></data>
+  <data name="SidebarClose" xml:space="preserve"><value>Aizvērt navigāciju</value></data>
+  <data name="LoadingLabel" xml:space="preserve"><value>Notiek ielāde</value></data>
+  <data name="WindowControlsLabel" xml:space="preserve"><value>Loga vadīklas</value></data>
+  <data name="WindowMinimizeToTray" xml:space="preserve"><value>Minimizēt paziņojumu apgabalā</value></data>
+  <data name="WindowMinimize" xml:space="preserve"><value>Minimizēt</value></data>
+  <data name="WindowMaximize" xml:space="preserve"><value>Maksimizēt</value></data>
+  <data name="WindowRestore" xml:space="preserve"><value>Atjaunot</value></data>
+  <data name="WindowClose" xml:space="preserve"><value>Aizvērt</value></data>
+  <data name="SidebarToggleLabel" xml:space="preserve"><value>Rādīt vai slēpt navigāciju</value></data>
+  <data name="SkipLinkText" xml:space="preserve"><value>Pāriet uz galveno saturu</value></data>
+  <data name="SliderInvalid" xml:space="preserve"><value>Slīdņa vērtība nav derīga.</value></data>
+  <data name="SplitButtonMenuLabel" xml:space="preserve"><value>Citas darbības</value></data>
+  <data name="StepsLabel" xml:space="preserve"><value>Darbības</value></data>
+  <data name="SwitchInvalid" xml:space="preserve"><value>Slēdža vērtība nav derīga.</value></data>
+  <data name="TabsLabel" xml:space="preserve"><value>Cilnes</value></data>
+  <data name="TimelineLabel" xml:space="preserve"><value>Laika skala</value></data>
+  <data name="TreeLabel" xml:space="preserve"><value>Koks</value></data>
+  <data name="TreeCollapse" xml:space="preserve"><value>Sakļaut</value></data>
+  <data name="TreeExpand" xml:space="preserve"><value>Izvērst</value></data>
+  <data name="TreeLoadFailed" xml:space="preserve"><value>Ielāde neizdevās.</value></data>
+  <data name="UploadSelectedFiles" xml:space="preserve"><value>Atlasītie faili</value></data>
+  <data name="UploadProgressLabel" xml:space="preserve"><value>Augšupielāde</value></data>
+  <data name="UploadMaximumFiles" xml:space="preserve"><value>Maksimālais atlasāmo failu skaits: {0}.</value></data>
+  <data name="UploadFileTooLarge" xml:space="preserve"><value>Fails {0} pārsniedz maksimālo atļauto lielumu.</value></data>
+  <data name="UploadTypeRejected" xml:space="preserve"><value>Faila {0} tips nav atļauts.</value></data>
+  <data name="UploadOneSelected" xml:space="preserve"><value>Atlasīts 1 fails.</value></data>
+  <data name="UploadManySelected" xml:space="preserve"><value>Atlasītie faili: {0}.</value></data>
+  <data name="UploadInProgress" xml:space="preserve"><value>Notiek augšupielāde.</value></data>
+  <data name="UploadCompleted" xml:space="preserve"><value>Augšupielāde pabeigta.</value></data>
+  <data name="UploadCancelled" xml:space="preserve"><value>Augšupielāde atcelta.</value></data>
+  <data name="UploadDropOne" xml:space="preserve"><value>Nometiet failu šeit vai</value></data>
+  <data name="UploadDropMany" xml:space="preserve"><value>Nometiet failus šeit vai</value></data>
+  <data name="UploadBrowse" xml:space="preserve"><value>pārlūkojiet</value></data>
+  <data name="UploadHintMaximumSize" xml:space="preserve"><value>Līdz {0} vienam failam</value></data>
+  <data name="UploadHintMaximumFiles" xml:space="preserve"><value>Maksimālais failu skaits: {0}</value></data>
+  <data name="UploadAttachedFiles" xml:space="preserve"><value>Pievienotie faili</value></data>
+  <data name="UploadRemove" xml:space="preserve"><value>Noņemt: {0}</value></data>
+  <data name="UploadBrowseButton" xml:space="preserve"><value>Pārlūkot</value></data>
+  <data name="UploadNoFile" xml:space="preserve"><value>Nav izvēlēts neviens fails</value></data>
+  <data name="UploadFieldValue" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="UploadFileCountNone" xml:space="preserve"><value>Nav failu</value></data>
+  <data name="UploadFileCountOne" xml:space="preserve"><value>1 fails</value></data>
+  <data name="UploadFileCountMany" xml:space="preserve"><value>Faili: {0}</value></data>
+  <data name="UploadShowAll" xml:space="preserve"><value>Rādīt visu ({0})</value></data>
+  <data name="UploadShowLess" xml:space="preserve"><value>Rādīt mazāk</value></data>
+  <data name="UploadRemoveAll" xml:space="preserve"><value>Noņemt visus</value></data>
+  <data name="UploadRemovedAll" xml:space="preserve"><value>Visi faili ir noņemti no saraksta.</value></data>
+  <data name="UploadRemoved" xml:space="preserve"><value>{0} noņemts no saraksta.</value></data>
+  <data name="WeekViewLabel" xml:space="preserve"><value>Nedēļas skats</value></data>
+  <data name="DataAnnotationsRequired" xml:space="preserve"><value>Lauks “{0}” ir obligāts.</value></data>
+  <data name="DataAnnotationsStringLength" xml:space="preserve"><value>Laukā “{0}” jābūt no {1} līdz {2} rakstz.</value></data>
+  <data name="DataAnnotationsMaxLength" xml:space="preserve"><value>Laukā “{0}” drīkst būt ne vairāk kā {1} rakstz.</value></data>
+  <data name="DataAnnotationsMinLength" xml:space="preserve"><value>Laukā “{0}” jābūt vismaz {1} rakstz.</value></data>
+  <data name="DataAnnotationsRange" xml:space="preserve"><value>Lauka “{0}” vērtībai jābūt no {1} līdz {2}.</value></data>
+  <data name="DataAnnotationsEmail" xml:space="preserve"><value>Laukā “{0}” nav derīgas e-pasta adreses.</value></data>
+  <data name="DataAnnotationsUrl" xml:space="preserve"><value>Laukā “{0}” nav derīgas tīmekļa adreses.</value></data>
+  <data name="DataAnnotationsCompare" xml:space="preserve"><value>{0} un {1} nesakrīt.</value></data>
+  <data name="DataAnnotationsPattern" xml:space="preserve"><value>Lauka “{0}” formāts nav pareizs.</value></data>
+  <data name="DataAnnotationsInvalid" xml:space="preserve"><value>Lauks “{0}” nav derīgs.</value></data>
+  <data name="GanttEmpty" xml:space="preserve"><value>Nav uzdevumu, ko parādīt.</value></data>
+  <data name="GanttLabel" xml:space="preserve"><value>Ganta diagramma</value></data>
+  <data name="GanttScale" xml:space="preserve"><value>Laika mērogs</value></data>
+  <data name="GanttScaleDay" xml:space="preserve"><value>Diena</value></data>
+  <data name="GanttScaleMonth" xml:space="preserve"><value>Mēnesis</value></data>
+  <data name="GanttWeekNumber" xml:space="preserve"><value>{0}. ned.</value></data>
+  <data name="GanttScaleWeek" xml:space="preserve"><value>Nedēļa</value></data>
+  <data name="GanttTaskAfter" xml:space="preserve"><value>pēc {0}</value></data>
+  <data name="GanttTaskColumn" xml:space="preserve"><value>Uzdevums</value></data>
+  <data name="GanttTaskDescription" xml:space="preserve"><value>{0}, no {1} līdz {2}, izpildīts {3}</value></data>
+  <data name="StepTimelineLabel" xml:space="preserve"><value>Izpildes gaita</value></data>
+  <data name="StepTimelineNeverStarted" xml:space="preserve"><value>Nekad nav sākti:</value></data>
+  <data name="StepTimelineStatusCancelled" xml:space="preserve"><value>atcelts</value></data>
+  <data name="StepTimelineStatusFailed" xml:space="preserve"><value>neizdevās</value></data>
+  <data name="StepTimelineStatusRunning" xml:space="preserve"><value>notiek</value></data>
+  <data name="StepTimelineStatusSkipped" xml:space="preserve"><value>izlaists</value></data>
+  <data name="StepTimelineStatusSuccess" xml:space="preserve"><value>izdevās</value></data>
+  <data name="StepTimelineStepDescription" xml:space="preserve"><value>{0}, sākts {1}, ilgums</value></data>
+  <data name="ConfirmAction" xml:space="preserve"><value>Apstiprināt</value></data>
+  <data name="GoBack" xml:space="preserve"><value>Atpakaļ</value></data>
+  <data name="PageHeaderShowMore" xml:space="preserve"><value>Rādīt vairāk</value></data>
+  <data name="PageHeaderScrollTitleStart" xml:space="preserve"><value>Ritināt virsrakstu uz sākumu</value></data>
+  <data name="PageHeaderScrollTitleEnd" xml:space="preserve"><value>Ritināt virsrakstu uz beigām</value></data>
+  <data name="DetailNotFound" xml:space="preserve"><value>Vienums nav atrasts</value></data>
+  <data name="SignIn" xml:space="preserve"><value>Pierakstīties</value></data>
+  <data name="ConnectionLostTitle" xml:space="preserve"><value>Savienojums zaudēts</value></data>
+  <data name="ConnectionLostDescription" xml:space="preserve"><value>Savienojums ar serveri ir pārtraukts. Lietotne mēģina to atjaunot.</value></data>
+  <data name="ConnectionFailedTitle" xml:space="preserve"><value>Nevar izveidot savienojumu</value></data>
+  <data name="ConnectionFailedDescription" xml:space="preserve"><value>Automātiskie mēģinājumi neizdevās. Mēģiniet vēlreiz, kad tīkls būs atjaunots.</value></data>
+  <data name="ConnectionRejectedTitle" xml:space="preserve"><value>Sesija beigusies</value></data>
+  <data name="ConnectionRejectedDescription" xml:space="preserve"><value>Serveris atteicās atsākt sesiju. Lai turpinātu, atkārtoti ielādējiet lapu.</value></data>
+  <data name="ConnectionRetryIn" xml:space="preserve"><value>Nākamais mēģinājums pēc {0} s</value></data>
+  <data name="ConnectionReason" xml:space="preserve"><value>Iemesls: {0}</value></data>
+  <data name="ConnectionReconnectNow" xml:space="preserve"><value>Atjaunot savienojumu tūlīt</value></data>
+  <data name="ConnectionReload" xml:space="preserve"><value>Atkārtoti ielādēt lapu</value></data>
+  <data name="ConnectionReconnecting" xml:space="preserve"><value>Notiek savienojuma atjaunošana</value></data>
+  <data name="WizardLabel" xml:space="preserve"><value>Vedņa darbības</value></data>
+  <data name="WizardProgress" xml:space="preserve"><value>Vedņa progress</value></data>
+  <data name="WizardPosition" xml:space="preserve"><value>Darbība {0} no {1}</value></data>
+  <data name="WizardAnnouncement" xml:space="preserve"><value>Darbība {0} no {1}: {2}</value></data>
+  <data name="WizardPrevious" xml:space="preserve"><value>Atpakaļ</value></data>
+  <data name="WizardNext" xml:space="preserve"><value>Tālāk</value></data>
+  <data name="WizardFinish" xml:space="preserve"><value>Pabeigt</value></data>
+  <data name="RelativeTimeNow" xml:space="preserve"><value>tikko</value></data>
+  <data name="RelativeTimePast" xml:space="preserve"><value>pirms {0}</value></data>
+  <data name="RelativeTimeFuture" xml:space="preserve"><value>pēc {0}</value></data>
+  <data name="RelativeTimeSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="RelativeTimeDay" xml:space="preserve"><value>{0} dienas</value></data>
+  <data name="RelativeTimeDays" xml:space="preserve"><value>{0, plural, zero {# dienām} one {# dienas} other {# dienām}}</value></data>
+  <data name="RelativeTimeMonth" xml:space="preserve"><value>{0} mēneša</value></data>
+  <data name="RelativeTimeMonths" xml:space="preserve"><value>{0, plural, zero {# mēnešiem} one {# mēneša} other {# mēnešiem}}</value></data>
+  <data name="RelativeTimeYear" xml:space="preserve"><value>{0} gada</value></data>
+  <data name="RelativeTimeYears" xml:space="preserve"><value>{0, plural, zero {# gadiem} one {# gada} other {# gadiem}}</value></data>
+  <data name="RelativeTimeFutureSeconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="RelativeTimeFutureMinutes" xml:space="preserve"><value>{0} min</value></data>
+  <data name="RelativeTimeFutureHours" xml:space="preserve"><value>{0} h</value></data>
+  <data name="RelativeTimeFutureDay" xml:space="preserve"><value>{0} dienas</value></data>
+  <data name="RelativeTimeFutureDays" xml:space="preserve"><value>{0, plural, zero {# dienām} one {# dienas} other {# dienām}}</value></data>
+  <data name="RelativeTimeFutureMonth" xml:space="preserve"><value>{0} mēneša</value></data>
+  <data name="RelativeTimeFutureMonths" xml:space="preserve"><value>{0, plural, zero {# mēnešiem} one {# mēneša} other {# mēnešiem}}</value></data>
+  <data name="RelativeTimeFutureYear" xml:space="preserve"><value>{0} gada</value></data>
+  <data name="RelativeTimeFutureYears" xml:space="preserve"><value>{0, plural, zero {# gadiem} one {# gada} other {# gadiem}}</value></data>
+  <data name="HtmlEditorUnderline" xml:space="preserve"><value>Pasvītrojums</value></data>
+  <data name="HtmlEditorStrikethrough" xml:space="preserve"><value>Pārsvītrojums</value></data>
+  <data name="HtmlEditorInlineCode" xml:space="preserve"><value>Iekļauts kods</value></data>
+  <data name="HtmlEditorBlockFormat" xml:space="preserve"><value>Rindkopas stils</value></data>
+  <data name="HtmlEditorParagraph" xml:space="preserve"><value>Rindkopa</value></data>
+  <data name="HtmlEditorHeading1" xml:space="preserve"><value>Virsraksts 1</value></data>
+  <data name="HtmlEditorHeading2" xml:space="preserve"><value>Virsraksts 2</value></data>
+  <data name="HtmlEditorHeading3" xml:space="preserve"><value>Virsraksts 3</value></data>
+  <data name="HtmlEditorHeading4" xml:space="preserve"><value>Virsraksts 4</value></data>
+  <data name="HtmlEditorFontSize" xml:space="preserve"><value>Teksta lielums</value></data>
+  <data name="HtmlEditorFontSizeSmall" xml:space="preserve"><value>Mazs</value></data>
+  <data name="HtmlEditorFontSizeNormal" xml:space="preserve"><value>Parasts</value></data>
+  <data name="HtmlEditorFontSizeLarge" xml:space="preserve"><value>Liels</value></data>
+  <data name="HtmlEditorFontSizeXLarge" xml:space="preserve"><value>Ļoti liels</value></data>
+  <data name="HtmlEditorBulletList" xml:space="preserve"><value>Saraksts ar aizzīmēm</value></data>
+  <data name="HtmlEditorNumberedList" xml:space="preserve"><value>Numurēts saraksts</value></data>
+  <data name="HtmlEditorQuote" xml:space="preserve"><value>Citāts</value></data>
+  <data name="HtmlEditorCodeBlock" xml:space="preserve"><value>Koda bloks</value></data>
+  <data name="HtmlEditorLink" xml:space="preserve"><value>Saite</value></data>
+  <data name="HtmlEditorUnlink" xml:space="preserve"><value>Noņemt saiti</value></data>
+  <data name="HtmlEditorAlignLeft" xml:space="preserve"><value>Līdzināt pa kreisi</value></data>
+  <data name="HtmlEditorAlignCenter" xml:space="preserve"><value>Centrēt</value></data>
+  <data name="HtmlEditorAlignRight" xml:space="preserve"><value>Līdzināt pa labi</value></data>
+  <data name="HtmlEditorAlignJustify" xml:space="preserve"><value>Taisnot</value></data>
+  <data name="HtmlEditorInsertTable" xml:space="preserve"><value>Ievietot tabulu</value></data>
+  <data name="HtmlEditorClearFormatting" xml:space="preserve"><value>Notīrīt formatējumu</value></data>
+  <data name="HtmlEditorSource" xml:space="preserve"><value>HTML avots</value></data>
+  <data name="HtmlEditorCustomCommand" xml:space="preserve"><value>Komanda</value></data>
+  <data name="HtmlEditorCut" xml:space="preserve"><value>Izgriezt</value></data>
+  <data name="HtmlEditorCopy" xml:space="preserve"><value>Kopēt</value></data>
+  <data name="HtmlEditorPaste" xml:space="preserve"><value>Ielīmēt</value></data>
+  <data name="HtmlEditorInsertParagraph" xml:space="preserve"><value>Jauna rindkopa</value></data>
+  <data name="HtmlEditorAddRowAbove" xml:space="preserve"><value>Ievietot rindu virs</value></data>
+  <data name="HtmlEditorAddRowBelow" xml:space="preserve"><value>Ievietot rindu zem</value></data>
+  <data name="HtmlEditorDeleteRow" xml:space="preserve"><value>Dzēst rindu</value></data>
+  <data name="HtmlEditorAddColumnBefore" xml:space="preserve"><value>Ievietot kolonnu pirms</value></data>
+  <data name="HtmlEditorAddColumnAfter" xml:space="preserve"><value>Ievietot kolonnu pēc</value></data>
+  <data name="HtmlEditorDeleteColumn" xml:space="preserve"><value>Dzēst kolonnu</value></data>
+  <data name="HtmlEditorMergeCellRight" xml:space="preserve"><value>Sapludināt ar labo šūnu</value></data>
+  <data name="HtmlEditorMergeCellDown" xml:space="preserve"><value>Sapludināt ar apakšējo šūnu</value></data>
+  <data name="HtmlEditorSplitCell" xml:space="preserve"><value>Sadalīt šūnu</value></data>
+  <data name="HtmlEditorSetCellSpan" xml:space="preserve"><value>Izplest šūnu</value></data>
+  <data name="HtmlEditorLinkUrl" xml:space="preserve"><value>Saites adrese</value></data>
+  <data name="HtmlEditorLinkApply" xml:space="preserve"><value>Lietot</value></data>
+  <data name="HtmlEditorLinkCancel" xml:space="preserve"><value>Atcelt</value></data>
+  <data name="HtmlEditorLinkInvalid" xml:space="preserve"><value>Adrese noraidīta: izmantojiet relatīvu, http, https, mailto vai tel adresi.</value></data>
+  <data name="DocumentEditorLabel" xml:space="preserve"><value>Teksta procesors</value></data>
+  <data name="DocumentEditorStatus" xml:space="preserve"><value>Dokumenta statistika</value></data>
+  <data name="DocumentEditorWords" xml:space="preserve"><value>Vārdi: {0}</value></data>
+  <data name="DocumentEditorCharacters" xml:space="preserve"><value>Rakstzīmes: {0}</value></data>
+  <data name="DocumentEditorExportHtml" xml:space="preserve"><value>Eksportēt kā HTML</value></data>
+  <data name="DocumentEditorExportText" xml:space="preserve"><value>Eksportēt kā tekstu</value></data>
+  <data name="DocumentEditorDefaultTitle" xml:space="preserve"><value>Dokuments</value></data>
+  <data name="CodeEditorLabel" xml:space="preserve"><value>Koda redaktors</value></data>
+  <data name="CodeEditorLoading" xml:space="preserve"><value>Ielādē koda redaktoru.</value></data>
+  <data name="CodeEditorUnavailable" xml:space="preserve"><value>Monaco redaktoru neizdevās ielādēt: kods tiek rediģēts kā vienkāršs teksts.</value></data>
+  <data name="CodeEditorPosition" xml:space="preserve"><value>Rinda {0}, kolonna {1}</value></data>
+  <data name="CodeEditorLinkHint" xml:space="preserve"><value>Ctrl+klikšķis, lai atvērtu saiti</value></data>
+  <data name="StatusBadgeStale" xml:space="preserve"><value>novecojis</value></data>
+  <data name="StatusBadgeStaleSince" xml:space="preserve"><value>Pēdējoreiz atjaunināts: {0}</value></data>
+  <data name="LogViewerLabel" xml:space="preserve"><value>Žurnāls</value></data>
+  <data name="LogViewerEmpty" xml:space="preserve"><value>Pagaidām nav rindu.</value></data>
+  <data name="LogViewerSearch" xml:space="preserve"><value>Meklēt žurnālā</value></data>
+  <data name="LogViewerAllLevels" xml:space="preserve"><value>Visi līmeņi</value></data>
+  <data name="LogViewerLevelFilter" xml:space="preserve"><value>Minimālais līmenis</value></data>
+  <data name="LogViewerFromLevel" xml:space="preserve"><value>{0} un nopietnāki</value></data>
+  <data name="LogViewerPreviousMatch" xml:space="preserve"><value>Iepriekšējā atbilstība</value></data>
+  <data name="LogViewerNextMatch" xml:space="preserve"><value>Nākamā atbilstība</value></data>
+  <data name="LogViewerNoMatch" xml:space="preserve"><value>Nav atbilstību</value></data>
+  <data name="LogViewerMatchPosition" xml:space="preserve"><value>{0} no {1}</value></data>
+  <data name="LogViewerFollow" xml:space="preserve"><value>Sekot</value></data>
+  <data name="LogViewerJumpToLatest" xml:space="preserve"><value>Pāriet uz jaunākajām</value></data>
+  <data name="LogViewerNewLines" xml:space="preserve"><value>Jaunas rindas: {0}</value></data>
+  <data name="LogViewerLevelPrefix" xml:space="preserve"><value>{0}: </value></data>
+  <data name="LogLevelTrace" xml:space="preserve"><value>Izsekošana</value></data>
+  <data name="LogLevelDebug" xml:space="preserve"><value>Atkļūdošana</value></data>
+  <data name="LogLevelInformation" xml:space="preserve"><value>Informācija</value></data>
+  <data name="LogLevelWarning" xml:space="preserve"><value>Brīdinājums</value></data>
+  <data name="LogLevelError" xml:space="preserve"><value>Kļūda</value></data>
+  <data name="LogLevelCritical" xml:space="preserve"><value>Kritiska</value></data>
+  <data name="CodeBlockCopy" xml:space="preserve"><value>Kopēt</value></data>
+  <data name="CodeBlockCopied" xml:space="preserve"><value>Nokopēts starpliktuvē</value></data>
+  <data name="CodeBlockCopyFailed" xml:space="preserve"><value>Kopēšana neizdevās</value></data>
+  <data name="CodeBlockReveal" xml:space="preserve"><value>Rādīt vērtību</value></data>
+  <data name="CodeBlockHide" xml:space="preserve"><value>Slēpt vērtību</value></data>
+  <data name="CodeViewerLabel" xml:space="preserve"><value>Kods</value></data>
+  <data name="CodeViewerEmpty" xml:space="preserve"><value>Nav ko rādīt.</value></data>
+  <data name="CodeViewerWrap" xml:space="preserve"><value>Aplauzt rindas</value></data>
+  <data name="CodeViewerLinkHint" xml:space="preserve"><value>Atvērt saiti</value></data>
+  <data name="UnifiedDiffEmpty" xml:space="preserve"><value>Nav izmaiņu.</value></data>
+  <data name="UnifiedDiffStats" xml:space="preserve"><value>Pievienotas rindas: {0}, noņemtas: {1}</value></data>
+  <data name="UnifiedDiffBinary" xml:space="preserve"><value>Binārs fails: nav rindu, ko salīdzināt.</value></data>
+  <data name="UnifiedDiffNoLines" xml:space="preserve"><value>Nav mainītu rindu.</value></data>
+  <data name="UnifiedDiffOldLine" xml:space="preserve"><value>Vecā rinda</value></data>
+  <data name="UnifiedDiffNewLine" xml:space="preserve"><value>Jaunā rinda</value></data>
+  <data name="UnifiedDiffContent" xml:space="preserve"><value>Saturs</value></data>
+  <data name="UnifiedDiffAdded" xml:space="preserve"><value>Pievienots: </value></data>
+  <data name="UnifiedDiffRemoved" xml:space="preserve"><value>Noņemts: </value></data>
+  <data name="UnifiedDiffRenamedPath" xml:space="preserve"><value>{0} uz {1}</value></data>
+  <data name="UnifiedDiffUntitled" xml:space="preserve"><value>Izmaiņa</value></data>
+  <data name="UnifiedDiffStatusModified" xml:space="preserve"><value>Mainīts</value></data>
+  <data name="UnifiedDiffStatusAdded" xml:space="preserve"><value>Pievienots</value></data>
+  <data name="UnifiedDiffStatusDeleted" xml:space="preserve"><value>Izdzēsts</value></data>
+  <data name="UnifiedDiffStatusRenamed" xml:space="preserve"><value>Pārdēvēts</value></data>
+  <data name="DynamicFormRequired" xml:space="preserve"><value>“{0}” ir obligāts.</value></data>
+  <data name="DynamicFormNumber" xml:space="preserve"><value>“{0}” jābūt skaitlim.</value></data>
+  <data name="DynamicFormMinimum" xml:space="preserve"><value>“{0}” jābūt vismaz {1}.</value></data>
+  <data name="DynamicFormMaximum" xml:space="preserve"><value>“{0}” jābūt ne vairāk kā {1}.</value></data>
+  <data name="DynamicFormChoice" xml:space="preserve"><value>“{0}” jābūt vienai no piedāvātajām vērtībām.</value></data>
+  <data name="StatusStripLabel" xml:space="preserve"><value>Statusu vēsture</value></data>
+  <data name="StatusStripEmpty" xml:space="preserve"><value>Nav statusu, ko parādīt</value></data>
+  <data name="KanbanLabel" xml:space="preserve"><value>Kartīšu dēlis</value></data>
+  <data name="KanbanInstructions" xml:space="preserve"><value>Atstarpe vai Enter, lai paņemtu kartīti, bulttaustiņi, lai to pārvietotu, Atstarpe vai Enter, lai to nomestu, Esc, lai atceltu.</value></data>
+  <data name="KanbanGrabbed" xml:space="preserve"><value>Paņemts: {0}, kolonna {1}, pozīcija {2} no {3}.</value></data>
+  <data name="KanbanMoved" xml:space="preserve"><value>{0}: kolonna {1}, pozīcija {2} no {3}.</value></data>
+  <data name="KanbanDropped" xml:space="preserve"><value>Nomests: {0}, kolonna {1}, pozīcija {2} no {3}.</value></data>
+  <data name="KanbanCancelled" xml:space="preserve"><value>Pārvietošana atcelta: {0} paliek kolonnā {1}.</value></data>
+  <data name="KanbanEmptyColumn" xml:space="preserve"><value>Nav kartīšu</value></data>
+  <data name="KanbanCardCount" xml:space="preserve"><value>Kartītes: {0}</value></data>
+  <data name="SortableLabel" xml:space="preserve"><value>Kārtojams saraksts</value></data>
+  <data name="SortableInstructions" xml:space="preserve"><value>Atstarpe vai Enter, lai paņemtu elementu, bulttaustiņi, lai to pārvietotu, Atstarpe vai Enter, lai to nomestu, Esc, lai atceltu.</value></data>
+  <data name="SortableSelectHelp" xml:space="preserve"><value>Ctrl un Atstarpe atlasa elementu vai atceļ atlasi.</value></data>
+  <data name="SortableGrabbed" xml:space="preserve"><value>Paņemts: {0}, pozīcija {1} no {2}.</value></data>
+  <data name="SortableGrabbedMany" xml:space="preserve"><value>Paņemtie elementi: {0}, pozīcija {1} no {2}.</value></data>
+  <data name="SortableMoved" xml:space="preserve"><value>Pozīcija {0} no {1}.</value></data>
+  <data name="SortableOverZone" xml:space="preserve"><value>Virs: {0}.</value></data>
+  <data name="SortableDropped" xml:space="preserve"><value>Nomests, pozīcija {0} no {1}.</value></data>
+  <data name="SortableDroppedZone" xml:space="preserve"><value>Nomests uz: {0}.</value></data>
+  <data name="SortableCancelled" xml:space="preserve"><value>Pārvietošana atcelta.</value></data>
+  <data name="SortableSelected" xml:space="preserve"><value>Atlasītie elementi: {0}.</value></data>
+  <data name="GitGraphLabel" xml:space="preserve"><value>Iesūtījumu vēsture</value></data>
+  <data name="GitGraphEmpty" xml:space="preserve"><value>Nav iesūtījumu</value></data>
+  <data name="StepTimelineExpected" xml:space="preserve"><value>Patērētā ierastā ilguma daļa: {0}%</value></data>
+  <data name="StepTimelineOverrun" xml:space="preserve"><value>pārsniegts ierastais ilgums</value></data>
+  <data name="DiffViewerLabel" xml:space="preserve"><value>Salīdzinājums</value></data>
+  <data name="DiffViewerOriginal" xml:space="preserve"><value>Pirms</value></data>
+  <data name="DiffViewerModified" xml:space="preserve"><value>Pēc</value></data>
+  <data name="DiffViewerUnavailable" xml:space="preserve"><value>Monaco redaktoru neizdevās ielādēt: abas versijas tiek rādītas kā vienkāršs teksts, neiezīmējot izmaiņas.</value></data>
+  <data name="DiffViewerPreviousChange" xml:space="preserve"><value>Iepriekšējās izmaiņas</value></data>
+  <data name="DiffViewerNextChange" xml:space="preserve"><value>Nākamās izmaiņas</value></data>
+  <data name="GitGraphMerge" xml:space="preserve"><value>Sapludināšanas iesūtījums.</value></data>
+  <data name="StepTimelineColumnValue" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="LinkOpensInNewTab" xml:space="preserve"><value>(tiek atvērta jaunā cilnē)</value></data>
+  <data name="MarkdownExportButton" xml:space="preserve"><value>Eksportēt kā .md</value></data>
+  <data name="MarkdownExportField" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MarkdownExportRowLimit" xml:space="preserve"><value>Rindu ierobežojums: {0}</value></data>
+  <data name="MarkdownExportGeneratedAt" xml:space="preserve"><value>Ģenerēts (UTC): {0}</value></data>
+  <data name="MarkdownExportRowCount" xml:space="preserve"><value>Eksportētās rindas: {0} no {1} norādītajām</value></data>
+  <data name="MarkdownExportRowCountAtLeast" xml:space="preserve"><value>Eksportētās rindas: {0} no vismaz {1}</value></data>
+  <data name="MarkdownExportTruncated" xml:space="preserve"><value>Eksports saīsināts: eksportēto rindu skaits {0} no {1}, sasniegts rindu ierobežojums ({2}).</value></data>
+  <data name="MarkdownExportIncomplete" xml:space="preserve"><value>Eksports nepilnīgs: eksportēto rindu skaits {0} no {1} norādītajām, lasīšanas laikā dati mainījās.</value></data>
+  <data name="MarkdownExportLimitReachedWithoutTotal" xml:space="preserve"><value>Ierobežots eksports: sasniegts rindu ierobežojums ({0}), un avots nenorāda kopskaitu, var būt vēl citas rindas.</value></data>
+  <data name="MarkdownExportEmpty" xml:space="preserve"><value>Nav rindu.</value></data>
+  <data name="FormFieldHelp" xml:space="preserve"><value>Palīdzība</value></data>
+  <data name="DateHintDay" xml:space="preserve"><value>dd</value></data>
+  <data name="DateHintMonth" xml:space="preserve"><value>mm</value></data>
+  <data name="DateHintYear" xml:space="preserve"><value>gggg</value></data>
+  <data name="GridExportBar" xml:space="preserve"><value>Tabulas eksports</value></data>
+  <data name="GridExportAs" xml:space="preserve"><value>Eksportēt kā {0}</value></data>
+  <data name="GridExportCopy" xml:space="preserve"><value>Kopēt kā Markdown</value></data>
+  <data name="GridExportFormatMarkdown" xml:space="preserve"><value>Markdown</value></data>
+  <data name="GridExportFormatCsv" xml:space="preserve"><value>CSV</value></data>
+  <data name="GridExportFormatExcel" xml:space="preserve"><value>Excel</value></data>
+  <data name="GridExportFormatPdf" xml:space="preserve"><value>PDF</value></data>
+  <data name="GridExportFailed" xml:space="preserve"><value>Eksportēšana neizdevās.</value></data>
+  <data name="SignUp" xml:space="preserve"><value>Reģistrēties</value></data>
+  <data name="SignUpPrompt" xml:space="preserve"><value>Nav konta?</value></data>
+  <data name="UnsavedChangesTitle" xml:space="preserve"><value>Nesaglabātas izmaiņas</value></data>
+  <data name="UnsavedChangesMessage" xml:space="preserve"><value>Dažas izmaiņas nav saglabātas. Vai aiziet no lapas, tās nesaglabājot?</value></data>
+  <data name="UnsavedChangesLeave" xml:space="preserve"><value>Aiziet, nesaglabājot</value></data>
+  <data name="UnsavedChangesStay" xml:space="preserve"><value>Palikt lapā</value></data>
+  <data name="MoreActions" xml:space="preserve"><value>Citas darbības</value></data>
+  <data name="AppearanceWindowTitle" xml:space="preserve"><value>Izskats</value></data>
+  <data name="GridColumnChooser" xml:space="preserve"><value>Izvēlēties kolonnas</value></data>
+  <data name="GridColumnMoveLeft" xml:space="preserve"><value>Pārvietot {0} pa kreisi</value></data>
+  <data name="GridColumnMoveRight" xml:space="preserve"><value>Pārvietot {0} pa labi</value></data>
+  <data name="GridColumnShown" xml:space="preserve"><value>Kolonna {0} parādīta</value></data>
+  <data name="GridColumnHidden" xml:space="preserve"><value>Kolonna {0} paslēpta</value></data>
+  <data name="GridColumnMoved" xml:space="preserve"><value>Kolonna {0} pārvietota uz {1}. pozīciju no {2}</value></data>
+  <data name="GridResetLayout" xml:space="preserve"><value>Atiestatīt izkārtojumu</value></data>
+  <data name="GridLayoutReset" xml:space="preserve"><value>Kolonnu izkārtojums atiestatīts</value></data>
+  <data name="GridColumnFreeze" xml:space="preserve"><value>Fiksēt kolonnu {0}</value></data>
+  <data name="GridColumnFrozen" xml:space="preserve"><value>Kolonna {0} fiksēta</value></data>
+  <data name="GridColumnUnfrozen" xml:space="preserve"><value>Kolonna {0} atbrīvota</value></data>
+  <data name="SettingsDangerZoneTitle" xml:space="preserve"><value>Bīstamā zona</value></data>
+  <data name="SettingsDangerActionText" xml:space="preserve"><value>Dzēst</value></data>
+  <data name="SettingsDangerConfirmMessage" xml:space="preserve"><value>Šo darbību nevar atsaukt. Vai vēlaties turpināt?</value></data>
+  <data name="MailTemplateEditorLabel" xml:space="preserve"><value>E-pasta veidne</value></data>
+  <data name="MailTemplateEditorSubject" xml:space="preserve"><value>Temats</value></data>
+  <data name="MailTemplateEditorVariables" xml:space="preserve"><value>Ievietot mainīgo</value></data>
+  <data name="MailTemplateEditorTemplate" xml:space="preserve"><value>Veidne</value></data>
+  <data name="MailTemplateEditorBody" xml:space="preserve"><value>Ziņojuma teksts</value></data>
+  <data name="MailTemplateEditorPreview" xml:space="preserve"><value>Priekšskatījums</value></data>
+  <data name="MailTemplateEditorPreviewSubject" xml:space="preserve"><value>Temats: {0}</value></data>
+  <data name="MailTemplateEditorVariableHint" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="MailTemplateEditorSendTest" xml:space="preserve"><value>Nosūtīt testa ziņojumu</value></data>
+  <data name="MailTemplateEditorBlocks" xml:space="preserve"><value>Ievietot bloku</value></data>
+  <data name="MailTemplateEditorBanner" xml:space="preserve"><value>Josla</value></data>
+  <data name="MailTemplateEditorBannerInfo" xml:space="preserve"><value>Informācija</value></data>
+  <data name="MailTemplateEditorBannerSuccess" xml:space="preserve"><value>Veiksme</value></data>
+  <data name="MailTemplateEditorBannerWarning" xml:space="preserve"><value>Brīdinājums</value></data>
+  <data name="MailTemplateEditorBannerDanger" xml:space="preserve"><value>Briesmas</value></data>
+  <data name="MailTemplateEditorButton" xml:space="preserve"><value>Poga: {0}</value></data>
+  <data name="CopyButtonCopied" xml:space="preserve"><value>Nokopēts</value></data>
+  <data name="FormatByte" xml:space="preserve"><value>B</value></data>
+  <data name="FormatKilobyte" xml:space="preserve"><value>KB</value></data>
+  <data name="FormatMegabyte" xml:space="preserve"><value>MB</value></data>
+  <data name="FormatGigabyte" xml:space="preserve"><value>GB</value></data>
+  <data name="FormatTerabyte" xml:space="preserve"><value>TB</value></data>
+  <data name="FormatSecond" xml:space="preserve"><value>s</value></data>
+  <data name="FormatMinute" xml:space="preserve"><value>min</value></data>
+  <data name="FormatHour" xml:space="preserve"><value>st</value></data>
+  <data name="FormatDay" xml:space="preserve"><value>d</value></data>
+  <data name="ValidationSummaryTitle" xml:space="preserve"><value>{0, plural, zero {Jālabo # kļūdu} one {Jālabo # kļūdu} other {Jālabo # kļūdas}}</value></data>
+  <data name="SiteSearchLabel" xml:space="preserve"><value>Meklēt vietnē</value></data>
+  <data name="SiteSearchPlaceholder" xml:space="preserve"><value>Meklēt…</value></data>
+  <data name="SiteSearchNoMatch" xml:space="preserve"><value>Nav rezultātu</value></data>
+  <data name="PassTrackerItem" xml:space="preserve"><value>{0}: {1, plural, zero {pabeigtas} one {pabeigta} other {pabeigtas}} {1} no {2, plural, zero {# kārtām} one {# kārtas} other {# kārtām}}</value></data>
+  <data name="PassTrackerItemInProgress" xml:space="preserve"><value>{0}: {1, plural, zero {pabeigtas} one {pabeigta} other {pabeigtas}} {1} no {2, plural, zero {# kārtām} one {# kārtas} other {# kārtām}}, viena notiek</value></data>
+  <data name="InkCanvasLabel" xml:space="preserve"><value>Zīmēšanas laukums</value></data>
+  <data name="InkCanvasHelp" xml:space="preserve"><value>Zīmējiet ar peli, pildspalvu vai pirkstu. Ctrl+Z atsauc pēdējo līniju, Delete notīra zīmējumu.</value></data>
+  <data name="InkToolbar" xml:space="preserve"><value>Zīmēšanas rīki</value></data>
+  <data name="InkColor" xml:space="preserve"><value>Līnijas krāsa</value></data>
+  <data name="InkWidth" xml:space="preserve"><value>Līnijas biezums</value></data>
+  <data name="InkUndo" xml:space="preserve"><value>Atsaukt pēdējo līniju</value></data>
+  <data name="InkClear" xml:space="preserve"><value>Notīrīt zīmējumu</value></data>
+  <data name="InkUndone" xml:space="preserve"><value>Pēdējā līnija atsaukta</value></data>
+  <data name="InkCleared" xml:space="preserve"><value>Zīmējums notīrīts</value></data>
+  <data name="InkPen" xml:space="preserve"><value>Pildspalva</value></data>
+  <data name="InkEraser" xml:space="preserve"><value>Dzēšgumija</value></data>
+  <data name="InkErased" xml:space="preserve"><value>Līnijas izdzēstas</value></data>
+  <data name="MediaStageLabel" xml:space="preserve"><value>Multivides skatuve</value></data>
+  <data name="MediaStageShowLarge" xml:space="preserve"><value>Rādīt {0} lielu</value></data>
+  <data name="MediaStageShownLarge" xml:space="preserve"><value>{0} tagad tiek rādīts liels</value></data>
+  <data name="MediaStageItem" xml:space="preserve"><value>Elements {0}</value></data>
+  <data name="DocumentViewerLabel" xml:space="preserve"><value>Dokuments</value></data>
+  <data name="DocumentViewerToolbar" xml:space="preserve"><value>Dokumenta rīkjosla</value></data>
+  <data name="DocumentViewerZoomOut" xml:space="preserve"><value>Tālināt</value></data>
+  <data name="DocumentViewerZoomIn" xml:space="preserve"><value>Tuvināt</value></data>
+  <data name="DocumentViewerFitWidth" xml:space="preserve"><value>Pielāgot platumam</value></data>
+  <data name="DocumentViewerPageIndicator" xml:space="preserve"><value>{0}. lappuse / {1}</value></data>
+  <data name="DocumentViewerPageLabel" xml:space="preserve"><value>{0}. lappuse no {1}</value></data>
+  <data name="DocumentViewerEmpty" xml:space="preserve"><value>Nav rādāmu lappušu.</value></data>
+  <data name="DocumentEditorBlockLabel" xml:space="preserve"><value>{0}. rindkopa no {1}</value></data>
+  <data name="DocumentEditorRunLabel" xml:space="preserve"><value>Rediģējams teksts</value></data>
+  <data name="DocumentEditorFieldEmpty" xml:space="preserve"><value>jāaizpilda</value></data>
+  <data name="DocumentEditorInsertDrawing" xml:space="preserve"><value>Ievietot zīmējumu</value></data>
+  <data name="DocumentEditorReplaceDrawing" xml:space="preserve"><value>Aizstāt zīmējumu</value></data>
+  <data name="DocumentEditorDrawing" xml:space="preserve"><value>Zīmējums</value></data>
+  <data name="DocumentEditorDrawingApply" xml:space="preserve"><value>Apstiprināt</value></data>
+  <data name="NavTileFavoriteAdd" xml:space="preserve"><value>Pievienot izlasei</value></data>
+  <data name="NavTileFavoriteRemove" xml:space="preserve"><value>Noņemt no izlases</value></data>
+  <data name="BadgeRemove" xml:space="preserve"><value>Noņemt</value></data>
+  <data name="DurationLabel" xml:space="preserve"><value>Ilgums</value></data>
+  <data name="ThemeDescriptionEssentiel" xml:space="preserve"><value>Atturīgs biznesa lietotnes stils, 2,5 px rādiuss, diskrēts pacēlums, bezserifu fonts.</value></data>
+  <data name="ThemeDescriptionArdoise" xml:space="preserve"><value>Asi stūri, bez ēnas, retināti lielie burti.</value></data>
+  <data name="ThemeDescriptionGalet" xml:space="preserve"><value>Viss noapaļots, tabletes formas pogas, smalka kontūra un maiga ēna apmales vietā.</value></data>
+  <data name="ThemeDescriptionHalo" xml:space="preserve"><value>Lieli noapaļojumi un krāsaini oreoli no akcenta krāsas.</value></data>
+  <data name="ThemeDescriptionNeon" xml:space="preserve"><value>Elektriska nakts: akcenta mirdzums, tonētas apmales, ļoti retināti lielie burti.</value></data>
+  <data name="ThemeDescriptionPapier" xml:space="preserve"><value>Tinte uz papīra: 2 px līnijas, serifi, bez ēnas.</value></data>
+  <data name="ThemeDescriptionRetro" xml:space="preserve"><value>Biezas kontūras un asas nobīdītas ēnas bez izpludinājuma.</value></data>
+  <data name="ThemeDescriptionOctet" xml:space="preserve"><value>Astoņu bitu konsole: pakāpienveida rāmji, ekrāna fonts.</value></data>
+  <data name="ThemeDescriptionNenuphar" xml:space="preserve"><value>Asimetriski lapas formas stūri un lagūnas atspīdumi.</value></data>
+  <data name="ThemeDescriptionVelours" xml:space="preserve"><value>Nošķelumi, iekšēji atspīdumi un dziļas ēnas.</value></data>
+  <data name="ThemeDescriptionRelief" xml:space="preserve"><value>Lapā izveidotas virsmas: maigas gaišas un tumšas ēnas, nospiežot iespiestas.</value></data>
+  <data name="ThemeDescriptionGivre" xml:space="preserve"><value>Matēta stikla paneļi virs lieliem pasteļtoņu plankumiem, gaiša kontūra un lieli noapaļojumi.</value></data>
+  <data name="ThemeDescriptionAplat" xml:space="preserve"><value>Vienlaidu krāsas bez ēnas un pārejas, tabletes formas pogas un pildītas kartītes.</value></data>
+  <data name="ThemeDescriptionEpure" xml:space="preserve"><value>Melns uz balta, smalkas līnijas, asi stūri un ļoti lieli treknraksta virsraksti.</value></data>
+  <data name="ThemeDescriptionTrouNoir" xml:space="preserve"><value>Slīps akrēcijas disks, kas lēni griežas aiz lapas: dziļi melns un gaismas disks tumšajā režīmā, gaiša lapa un tas pats disks tintē ar apgrieztām krāsām gaišajā režīmā; tikko aizplīvurotas kartītes.</value></data>
+  <data name="PaletteDescriptionEssentiel" xml:space="preserve"><value>Indigo abos režīmos, skaidri nopietnības līmeņi.</value></data>
+  <data name="PaletteDescriptionOcean" xml:space="preserve"><value>Spilgti zils uz jūras putu fona, jūras nakts tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionForet" xml:space="preserve"><value>Egļu zaļš uz sūnu fona, pamežs tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionLavande" xml:space="preserve"><value>Lavandas violets uz ceriņbalta, mauve nakts tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionElectrique" xml:space="preserve"><value>Elektrisks ciāns un violets, tintes nakts tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionOrAncien" xml:space="preserve"><value>Pulēts zelts uz krēmkrāsas papīra, silti brūns tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionBraise" xml:space="preserve"><value>Kvēlojoši oranžs uz persiku fona, sarkana kvēle tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionMono" xml:space="preserve"><value>Tīri melns un balts, krāsaini tikai nopietnības līmeņi.</value></data>
+  <data name="PaletteDescriptionLagune" xml:space="preserve"><value>Lagūnas tirkīzs, dziļi zilganzaļš tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionPrune" xml:space="preserve"><value>Plūmju un rozā, tumšs samts tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionNuage" xml:space="preserve"><value>Spilgti zils uz mākoņpelēka, antracīts tumšajā režīmā, oranžsarkans brīdinājumiem.</value></data>
+  <data name="PaletteDescriptionOpale" xml:space="preserve"><value>Spēcīgs indigo uz pērļbalta, debeszils, piparmētru un persiku nopietnības līmeņiem, zilgana nakts tumšajā režīmā.</value></data>
+  <data name="PaletteDescriptionPastel" xml:space="preserve"><value>Ceriņu un rozā uz balta, tumši zils tumšajā režīmā, debeszils informācijai.</value></data>
+  <data name="PaletteDescriptionEncre" xml:space="preserve"><value>Melna tinte uz pelēcīgi balta, viens vienīgs atturīgs tintes zils.</value></data>
+  <data name="PaletteDescriptionHorizon" xml:space="preserve"><value>Akrēcijas dzintars uz tīri balta, dziļi melns tumšajā režīmā.</value></data>
+  <data name="BackdropDescriptionAucun" xml:space="preserve"><value>Vienkrāsaina lapa, aiz satura netiek zīmēts fons.</value></data>
+  <data name="BackdropDescriptionGivre" xml:space="preserve"><value>Lieli paletes pasteļtoņu plankumi, kas lēni dreifē aiz lapas.</value></data>
+  <data name="BackdropDescriptionTrouNoir" xml:space="preserve"><value>Slīps akrēcijas disks ap melno caurumu, kas lēni griežas aiz lapas.</value></data>
+  <data name="BackdropDescriptionQuadrillage" xml:space="preserve"><value>Smalks arhitekta režģis, kas lēni slīd pa diagonāli aiz lapas.</value></data>
+  <data name="BackdropDescriptionRicochets" xml:space="preserve"><value>Lēkājoša oļa koncentriski viļņi, kas aiz lapas izplešas un izgaist.</value></data>
+  <data name="BackdropDescriptionBokeh" xml:space="preserve"><value>Izplūduši gaismas burbuļi, kas elpo un lēni dreifē aiz lapas.</value></data>
+  <data name="BackdropDescriptionHorizon" xml:space="preserve"><value>Perspektīvā synthwave režģis, kas traucas uz mirdzošu horizontu aiz lapas.</value></data>
+  <data name="BackdropDescriptionAquarelle" xml:space="preserve"><value>Tintes traipi, kas lēni izplūst pa papīru kā akvarelis aiz lapas.</value></data>
+  <data name="BackdropDescriptionRayons" xml:space="preserve"><value>Retro saules stari, kas lēni griežas aiz lapas.</value></data>
+  <data name="BackdropDescriptionEtoiles" xml:space="preserve"><value>Pikseļu zvaigznes, kas mirgo un slīd paralaksē aiz lapas.</value></data>
+  <data name="BackdropDescriptionNenuphar" xml:space="preserve"><value>Viļņojoši ūdens atspīdumi un dažas dreifējošas ūdensrožu lapas.</value></data>
+  <data name="BackdropDescriptionVelours" xml:space="preserve"><value>Muarē spīdums, kas slīd pār drapētu samtu.</value></data>
+  <data name="BackdropDescriptionRelief" xml:space="preserve"><value>Topogrāfiskas kartes horizontāles, kas lēni viļņojas.</value></data>
+  <data name="BackdropDescriptionAplat" xml:space="preserve"><value>Peldošas pasteļtoņu ģeometriskas formas Memphis stilā.</value></data>
+  <data name="BackdropDescriptionEpure" xml:space="preserve"><value>Ļoti smalks punktu rastrs, kas maigi pulsē.</value></data>
+  <data name="FontDescriptionSysteme" xml:space="preserve"><value>Sistēmas saskarnes fonts, bezserifu.</value></data>
+  <data name="FontDescriptionInter" xml:space="preserve"><value>Neitrāls bezserifu fonts, veidots ekrāniem (brīvs tīmekļa fonts).</value></data>
+  <data name="FontDescriptionArrondie" xml:space="preserve"><value>Noapaļoti gali, draudzīgs tonis.</value></data>
+  <data name="FontDescriptionDouce" xml:space="preserve"><value>Atvērts un viegls bezserifu fonts.</value></data>
+  <data name="FontDescriptionGeometrique" xml:space="preserve"><value>Skaidri apļi un taisnes, moderns izskats.</value></data>
+  <data name="FontDescriptionTechnique" xml:space="preserve"><value>Šaurs un vienmērīgs, lasāms kā mērinstrumentu panelis.</value></data>
+  <data name="FontDescriptionLexend" xml:space="preserve"><value>Plats un ļoti salasāms, veidots plūstošai lasīšanai (brīvs tīmekļa fonts).</value></data>
+  <data name="FontDescriptionSourceSerif" xml:space="preserve"><value>Serifu lasīšanas fonts (brīvs tīmekļa fonts).</value></data>
+  <data name="FontDescriptionTransitionnelle" xml:space="preserve"><value>Smalki serifi un mērens kontrasts.</value></data>
+  <data name="FontDescriptionJetBrainsMono" xml:space="preserve"><value>Fiksēta platuma, katra rakstzīme vienā platumā (brīvs tīmekļa fonts).</value></data>
+  <data name="MediaTileLabel" xml:space="preserve"><value>{0} video</value></data>
+  <data name="MediaTileLabelUnnamed" xml:space="preserve"><value>Video</value></data>
+  <data name="MediaTileMicrophoneMuted" xml:space="preserve"><value>Mikrofons izslēgts</value></data>
+  <data name="MediaTileScreenSharing" xml:space="preserve"><value>Ekrāna kopīgošana</value></data>
+  <data name="MediaTileCameraActive" xml:space="preserve"><value>Kamera ieslēgta</value></data>
+  <data name="MediaTileFullscreen" xml:space="preserve"><value>Pilnekrāna režīms</value></data>
+  <data name="MediaTileExitFullscreen" xml:space="preserve"><value>Iziet no pilnekrāna režīma</value></data>
+  <data name="MediaTilePopOut" xml:space="preserve"><value>Atvērt jaunā logā</value></data>
+  <data name="MediaTileClosePopOut" xml:space="preserve"><value>Aizvērt logu</value></data>
+  <data name="MediaTileDrawingLabel" xml:space="preserve"><value>Zīmējums uz video</value></data>
+  <data name="MediaTileActions" xml:space="preserve"><value>Video darbības</value></data>
+  <data name="MediaTileZoomIn" xml:space="preserve"><value>Tuvināt</value></data>
+  <data name="MediaTileZoomOut" xml:space="preserve"><value>Tālināt</value></data>
+  <data name="MediaTileZoomReset" xml:space="preserve"><value>Atpakaļ uz 100 %</value></data>
+  <data name="MediaTileZoomLevel" xml:space="preserve"><value>Tālummaiņa {0}%</value></data>
+  <data name="MapLabel" xml:space="preserve"><value>Karte</value></data>
+  <data name="MapZoomIn" xml:space="preserve"><value>Tuvināt</value></data>
+  <data name="MapZoomOut" xml:space="preserve"><value>Tālināt</value></data>
+  <data name="MapAttributionOsm" xml:space="preserve"><value>© OpenStreetMap līdzautori</value></data>
+  <data name="MapKeyboardHelp" xml:space="preserve"><value>Bultiņas pārvieto karti, + tuvina un - tālina.</value></data>
+  <data name="MapMarkerMoveHelp" xml:space="preserve"><value>Bultiņas pārvieto šo marķieri, ar Shift lielākiem soļiem.</value></data>
+  <data name="BackToTopLabel" xml:space="preserve"><value>Atpakaļ uz augšu</value></data>
+  <data name="NewVersionTitle" xml:space="preserve"><value>Ir pieejama jauna versija</value></data>
+  <data name="NewVersionMessage" xml:space="preserve"><value>Pārlādējiet lapu, lai to izmantotu.</value></data>
+  <data name="NewVersionReload" xml:space="preserve"><value>Pārlādēt</value></data>
+  <data name="WhatsNewTitle" xml:space="preserve"><value>Jaunumi</value></data>
+  <data name="WhatsNewUpdated" xml:space="preserve"><value>Atjaunināts uz versiju {0}</value></data>
+  <data name="WhatsNewShow" xml:space="preserve"><value>Skatīt jaunumus</value></data>
+  <data name="ReleaseNotesTitle" xml:space="preserve"><value>Laidiena piezīmes</value></data>
+  <data name="ReleaseNotesEmpty" xml:space="preserve"><value>Izmaiņas nav aprakstītas.</value></data>
+  <data name="CronLabel" xml:space="preserve"><value>Grafiks</value></data>
+  <data name="CronPresetLabel" xml:space="preserve"><value>Grafika veids</value></data>
+  <data name="CronPresetDaily" xml:space="preserve"><value>Katru dienu</value></data>
+  <data name="CronPresetWeekly" xml:space="preserve"><value>Izvēlētās dienas</value></data>
+  <data name="CronPresetHours" xml:space="preserve"><value>Ik pēc N stundām</value></data>
+  <data name="CronPresetMonthly" xml:space="preserve"><value>Katru mēnesi</value></data>
+  <data name="CronPresetCustom" xml:space="preserve"><value>Paplašināts</value></data>
+  <data name="CronTimeLabel" xml:space="preserve"><value>Laiks</value></data>
+  <data name="CronWeekdaysLabel" xml:space="preserve"><value>Nedēļas dienas</value></data>
+  <data name="CronEveryLabel" xml:space="preserve"><value>Ik pēc</value></data>
+  <data name="CronAtMinuteLabel" xml:space="preserve"><value>Minūtē</value></data>
+  <data name="CronDayOfMonthLabel" xml:space="preserve"><value>Mēneša diena</value></data>
+  <data name="CronExpressionLabel" xml:space="preserve"><value>Cron izteiksme</value></data>
+  <data name="CronFieldsHint" xml:space="preserve"><value>Lauki secībā: {0}.</value></data>
+  <data name="CronNextRunsLabel" xml:space="preserve"><value>Nākamās izpildes</value></data>
+  <data name="CronTimeZone" xml:space="preserve"><value>Laika josla: {0}</value></data>
+  <data name="CronNoRuns" xml:space="preserve"><value>Tuvākajos gados izpildes nav.</value></data>
+  <data name="CronEmpty" xml:space="preserve"><value>Grafiks nav iestatīts.</value></data>
+  <data name="CronFieldSecond" xml:space="preserve"><value>Sekundes</value></data>
+  <data name="CronFieldMinute" xml:space="preserve"><value>Minūtes</value></data>
+  <data name="CronFieldHour" xml:space="preserve"><value>Stundas</value></data>
+  <data name="CronFieldDayOfMonth" xml:space="preserve"><value>Mēneša dienas</value></data>
+  <data name="CronFieldMonth" xml:space="preserve"><value>Mēneši</value></data>
+  <data name="CronFieldDayOfWeek" xml:space="preserve"><value>Nedēļas dienas</value></data>
+  <data name="CronAny" xml:space="preserve"><value>jebkura vērtība</value></data>
+  <data name="CronErrorEmpty" xml:space="preserve"><value>Ievadiet cron izteiksmi.</value></data>
+  <data name="CronErrorFieldCount" xml:space="preserve"><value>Tiek gaidīti {0} lauki, atdalīti ar atstarpēm.</value></data>
+  <data name="CronErrorField" xml:space="preserve"><value>Nederīga vērtība laukā {0}.</value></data>
+  <data name="CronUnsupported" xml:space="preserve"><value>Priekšskatījums nav pieejams: šis redaktors nelasa L, W, # un makro, piemēram, @daily. Vērtība netiek mainīta.</value></data>
+  <data name="CronDescDaily" xml:space="preserve"><value>Katru dienu plkst. {0}.</value></data>
+  <data name="CronDescWeekly" xml:space="preserve"><value>Katru nedēļu: {0}, plkst. {1}.</value></data>
+  <data name="CronDescHours" xml:space="preserve"><value>Ik pēc {0} {1}, minūtē {2}.</value></data>
+  <data name="CronDescMonthly" xml:space="preserve"><value>Katru mēnesi, {0}. dienā, plkst. {1}.</value></data>
+  <data name="CronDescBothDays" xml:space="preserve"><value>Dienai jāatbilst abiem dienu laukiem.</value></data>
+</root>

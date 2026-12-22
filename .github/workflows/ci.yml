@@ -1,0 +1,205 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        with:
+          global-json-file: global.json
+          # SDK floor exception (owner decision 2026-11-11): 10.0.x only brings the .NET 10 runtime the
+          # net10.0 library suite runs on; global.json still selects the SDK (Test-SdkBand checks it).
+          dotnet-version: 10.0.x
+      - name: Verify the SDK feature band
+        shell: pwsh
+        run: ./eng/Test-SdkBand.ps1
+      - name: Restore
+        # Release, like every step after it. A Debug restore under SDK 10.0.1xx/2xx (and, if it recurs, under 11.0.1xx) injects
+        # Microsoft.DotNet.HotReload.WebAssembly.Browser into the WebAssembly hosts at the SDK version,
+        # which no pin can fix and which breaks the locks with NU1004 (ADR-002).
+        run: dotnet restore LyraEuropa.Blazor.slnx --locked-mode -p:Configuration=Release
+      - name: Build
+        run: dotnet build LyraEuropa.Blazor.slnx --configuration Release --no-restore
+      - name: Publish Server catalog
+        run: dotnet publish samples/LyraEuropa.Blazor.Catalog/LyraEuropa.Blazor.Catalog.csproj --configuration Release --no-restore --output artifacts/catalog-smoke
+      - name: Server catalog smoke test
+        shell: pwsh
+        run: ./eng/Test-CatalogHost.ps1
+      - name: Publish WebAssembly smoke host
+        run: dotnet publish samples/LyraEuropa.Blazor.WasmSmoke/LyraEuropa.Blazor.WasmSmoke.csproj --configuration Release --no-restore --output artifacts/wasm-smoke
+      - name: WebAssembly deployment headers
+        shell: pwsh
+        run: ./eng/Test-WasmHeaders.ps1
+      - name: WebAssembly browser smoke test
+        shell: pwsh
+        run: ./eng/Test-WasmHost.ps1
+      - name: Publish showcase front
+        run: dotnet publish site/LyraEuropa.Blazor.Showcase/LyraEuropa.Blazor.Showcase.csproj --configuration Release --no-restore --output artifacts/showcase-front
+      - name: Showcase static host
+        # The host of deploy/docker/Dockerfile.front, built the same way: deep routes answer the shell with and without
+        # Accept-Encoding (a 500 without compression before the fix of its fallback).
+        shell: pwsh
+        run: ./eng/Test-StaticServer.ps1
+      - name: Publish Interactive Auto smoke host
+        run: dotnet publish samples/LyraEuropa.Blazor.AutoSmoke/LyraEuropa.Blazor.AutoSmoke.csproj --configuration Release --no-restore --output artifacts/auto-smoke
+      - name: WebAssembly runtime version
+        # The published runtime equals the Mono pack pinned in Directory.Build.targets (A360-007). This job installs no
+        # wasm-tools workload, so the SDK alone brings the runtime here; ConventionGuardTests keeps the pin itself.
+        shell: pwsh
+        run: |
+          ./eng/Test-WasmRuntimeVersionFixtures.ps1
+          ./eng/Test-WasmRuntimeVersion.ps1 -PublishPath artifacts/wasm-smoke, artifacts/auto-smoke
+      - name: Interactive Auto smoke test
+        shell: pwsh
+        run: ./eng/Test-AutoHost.ps1
+      - name: Unit tests and coverage
+        # global.json runs dotnet test on Microsoft.Testing.Platform: the runner is xunit.v3 itself,
+        # the TRX comes from Microsoft.Testing.Extensions.TrxReport and the Cobertura from coverlet.MTP.
+        # Coverage is restricted to the published library; bUnit and the showcase are not the subject.
+        # The suite targets net10.0 and net11.0 like the package: the coverage and CRAP gates read the net11.0
+        # run (the one that also holds the showcase tests), the net10.0 run below must pass on its own.
+        run: >-
+          dotnet test --project tests/LyraEuropa.Blazor.Tests/LyraEuropa.Blazor.Tests.csproj
+          --framework net11.0
+          --configuration Release --no-build --no-progress
+          --report-trx --report-trx-filename tests.trx --results-directory artifacts/coverage
+          --coverlet --coverlet-output-format cobertura --coverlet-include "[LyraEuropa.Blazor]*"
+      - name: Unit tests on net10.0
+        # lib/net10.0 of the package against the 10.0 framework packages, on the .NET 10 runtime.
+        run: >-
+          dotnet test --project tests/LyraEuropa.Blazor.Tests/LyraEuropa.Blazor.Tests.csproj
+          --framework net10.0
+          --configuration Release --no-build --no-progress
+          --report-trx --report-trx-filename tests-net10.trx --results-directory artifacts/tests-net10
+      - name: Verify net10.0 test results
+        shell: pwsh
+        run: |
+          if (-not (Get-ChildItem artifacts/tests-net10 -Filter tests-net10.trx -Recurse -File)) { throw 'The net10.0 library suite produced no TRX.' }
+      - name: Verify coverage artifact
+        shell: pwsh
+        run: ./eng/Test-Coverage.ps1 -CoverageRoot artifacts/coverage
+      - name: CRAP gate self-test
+        # Each fixture report breaks the gate for one reason; the gate must refuse each for that reason.
+        shell: pwsh
+        run: ./eng/Test-CrapFixtures.ps1
+      - name: CRAP gate
+        # No method of the library above a CRAP score of 30 outside eng/crap-exceptions.json (PLAN-014).
+        shell: pwsh
+        run: ./eng/Test-Crap.ps1 -CoverageRoot artifacts/coverage
+      - name: Shipped analyzer tests
+        # OE0001 ships in the package: its suite runs on the captured Razor generator output.
+        run: >-
+          dotnet test --project tests/LyraEuropa.Blazor.Analyzers.Tests/LyraEuropa.Blazor.Analyzers.Tests.csproj
+          --configuration Release --no-build --no-progress
+          --report-trx --report-trx-filename analyzer-tests.trx --results-directory artifacts/analyzer-tests
+      - name: Verify shipped analyzer test results
+        shell: pwsh
+        run: |
+          if (-not (Get-ChildItem artifacts/analyzer-tests -Filter analyzer-tests.trx -Recurse -File)) { throw 'The shipped analyzer suite produced no TRX.' }
+      - name: Showcase API tests
+        # The showcase API suite runs against a real PostgreSQL started by Testcontainers (Docker is
+        # available on the ubuntu runner): an API regression fails the job like a library one.
+        run: >-
+          dotnet test --project tests/LyraEuropa.Blazor.Showcase.Back.Tests/LyraEuropa.Blazor.Showcase.Back.Tests.csproj
+          --configuration Release --no-build --no-progress
+          --report-trx --report-trx-filename showcase-back-tests.trx --results-directory artifacts/showcase-back-tests
+      - name: Verify showcase API test results
+        shell: pwsh
+        run: |
+          if (-not (Get-ChildItem artifacts/showcase-back-tests -Filter showcase-back-tests.trx -Recurse -File)) { throw 'The showcase API suite produced no TRX.' }
+      - name: Convention analyzer tests
+        # GEN001 to GEN008 guard the repository's own sources and are not shipped: each diagnostic runs
+        # against a positive and a negative case on a real Roslyn compilation (docs/analyzers.md).
+        run: >-
+          dotnet test --project eng/LyraEuropa.Analyzers.Tests/LyraEuropa.Analyzers.Tests.csproj
+          --configuration Release --no-build --no-progress
+          --report-trx --report-trx-filename convention-analyzer-tests.trx --results-directory artifacts/convention-analyzer-tests
+      - name: Verify convention analyzer test results
+        shell: pwsh
+        run: |
+          if (-not (Get-ChildItem artifacts/convention-analyzer-tests -Filter convention-analyzer-tests.trx -Recurse -File)) { throw 'The convention analyzer suite produced no TRX.' }
+      - name: Dependency and action policy
+        shell: pwsh
+        run: ./eng/Test-DependencyPolicy.ps1
+      # The inventory covers every packages.lock.json in the repository, including the Hybrid smoke
+      # host, a Windows-only sample kept out of the solution and never restored by this job. This
+      # downloads its pinned packages without evaluating the project, so the SBOM can read their
+      # nuspec and licence files here rather than moving to a Windows runner.
+      - name: Download the packages the solution does not restore
+        shell: pwsh
+        run: ./eng/Restore-LockedPackages.ps1 -LockFile samples/LyraEuropa.Blazor.HybridSmoke/packages.lock.json
+      - name: SBOM and license registry
+        shell: pwsh
+        run: |
+          ./eng/Generate-Sbom.ps1
+          ./eng/Test-Sbom.ps1
+          git diff --exit-code -- NOTICE.md docs/sbom.cdx.json docs/third-party-packages.json docs/third-party-licenses
+      - name: CSP source guard
+        shell: pwsh
+        run: |
+          ./eng/Test-CspFixtures.ps1
+          ./eng/Test-Csp.ps1
+      - name: Public API guard
+        shell: pwsh
+        run: ./eng/Test-PublicApi.ps1
+      - name: Component index guard
+        shell: pwsh
+        run: ./eng/Test-ComponentIndex.ps1
+      - name: Artifact budgets
+        shell: pwsh
+        run: ./eng/Test-Budgets.ps1
+      - name: Pack
+        run: dotnet pack src/LyraEuropa.Blazor/LyraEuropa.Blazor.csproj --configuration Release --no-build --output artifacts/packages
+      - name: Package content and size
+        shell: pwsh
+        run: |
+          $package = Get-ChildItem artifacts/packages/*.nupkg | Where-Object Name -NotLike '*.snupkg' | Select-Object -First 1
+          $symbols = Get-ChildItem artifacts/packages/*.snupkg | Select-Object -First 1
+          ./eng/Test-Package.ps1 -PackagePath $package.FullName -SymbolPackagePath $symbols.FullName
+          ./eng/Test-PackageFixtures.ps1 -PackagePath $package.FullName
+          ./eng/Test-Budgets.ps1 -PackagePath $package.FullName
+          ./eng/Test-DeterministicPack.ps1 -PackagePath $package.FullName -SymbolPackagePath $symbols.FullName
+      - name: Record validated package provenance
+        shell: pwsh
+        run: |
+          ./eng/New-PackageProvenance.ps1 -PackageDirectory artifacts/packages -Repository $env:GITHUB_REPOSITORY -Commit $env:GITHUB_SHA -RunId $env:GITHUB_RUN_ID -RunAttempt $env:GITHUB_RUN_ATTEMPT
+          ./eng/Test-PackageProvenance.ps1 -PackageDirectory artifacts/packages -ExpectedCommit $env:GITHUB_SHA -ExpectedRepository $env:GITHUB_REPOSITORY -ExpectedRunId $env:GITHUB_RUN_ID -ExpectedRunAttempt $env:GITHUB_RUN_ATTEMPT
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: nuget-package
+          path: artifacts/packages
+
+  hybrid-smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+        with:
+          global-json-file: global.json
+      - name: Verify the SDK feature band
+        shell: pwsh
+        run: ./eng/Test-SdkBand.ps1
+      - name: Install MAUI Windows workload
+        run: dotnet workload install maui-windows
+      - name: Record the resolved SDK and workload set
+        run: |
+          dotnet --version
+          dotnet workload --version
+      - name: Restore Hybrid smoke host
+        run: dotnet restore samples/LyraEuropa.Blazor.HybridSmoke/LyraEuropa.Blazor.HybridSmoke.csproj --locked-mode -p:Configuration=Release
+      - name: Build Hybrid smoke host
+        run: dotnet build samples/LyraEuropa.Blazor.HybridSmoke/LyraEuropa.Blazor.HybridSmoke.csproj --configuration Release --no-restore
+      - name: Hybrid WebView2 smoke test
+        shell: pwsh
+        run: ./eng/Test-HybridHost.ps1
+
