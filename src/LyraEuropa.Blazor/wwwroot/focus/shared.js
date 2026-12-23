@@ -2,6 +2,8 @@
 // open surface gives the focus back to, keyed like the surface. The placement, the press outside and the
 // call to .NET that tolerates a lost circuit are in ../shared/.
 
+import { focusNearRow } from '../shared/grid-rows.js';
+
 export const returnTargets = new Map();
 
 // The last element that really held the focus. A surface that opens over another one (a dialog opened
@@ -14,6 +16,11 @@ if (typeof document !== 'undefined') {
             lastFocused = event.target;
         }
     }, true);
+}
+
+// The last element that held the focus, when it is still inside container; null otherwise.
+export function lastFocusedIn(container) {
+    return lastFocused?.isConnected && container.contains(lastFocused) ? lastFocused : null;
 }
 
 export function rememberTarget(key) {
@@ -38,5 +45,7 @@ export function giveFocusBack(key, restore) {
     returnTargets.delete(key);
     if (restore && target?.isConnected && !target.closest('[inert]')) {
         target.focus({ preventScroll: true });
+    } else if (restore && target) {
+        focusNearRow(target);
     }
 }

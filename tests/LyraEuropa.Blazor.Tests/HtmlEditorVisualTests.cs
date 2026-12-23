@@ -1,7 +1,7 @@
 using Bunit;
+using LyraEuropa.Blazor.Components;
 using Microsoft.AspNetCore.Components;
 using Microsoft.JSInterop;
-using LyraEuropa.Blazor.Components;
 
 namespace LyraEuropa.Blazor.Tests;
 
@@ -102,6 +102,25 @@ public sealed class HtmlEditorVisualTests : LyraBunitContext
 
         Assert.Equal("<p>Bonjour</p>", value);
         editor.WaitForAssertion(() => Assert.Equal("<p>Bonjour</p>", Assert.Single(module.Invocations["setHtml"]).Arguments[1]));
+    }
+
+    [Fact]
+    public void Visual_Undo_TellsTheSurfaceItIsTheReadersEdit_AHostValueDoesNot()
+    {
+        var module = JSInterop.SetupModule(ModulePath);
+        module.Setup<string?>("exec", _ => true).SetResult("<p><b>Bonjour</b></p>");
+        var value = "<p>Bonjour</p>";
+        var editor = Render<LyraHtmlEditor>(parameters => parameters
+            .BindValue(() => value, updated => value = updated));
+
+        editor.Render(parameters => parameters.Add(component => component.Value, "<p>Salut</p>"));
+        editor.WaitForAssertion(() => Assert.Equal(2, Assert.Single(module.Invocations["setHtml"]).Arguments.Count));
+
+        editor.Find("button[data-command=bold]").Click();
+        editor.Find("button[data-command=undo]").Click();
+
+        editor.WaitForAssertion(() => Assert.Equal(true, module.Invocations["setHtml"].Last().Arguments[^1]));
+        Assert.Equal("<p>Salut</p>", module.Invocations["setHtml"].Last().Arguments[1]);
     }
 
     [Fact]
