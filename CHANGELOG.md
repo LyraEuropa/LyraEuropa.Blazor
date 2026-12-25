@@ -4,6 +4,89 @@ Notable changes to this project are documented here, following the Keep a Change
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-25
+
+### Added
+
+- `LyraChart.ShowTooltipCard`: the shared tooltip as a card, with a row per series (colour, name, value, share), the
+  total and a small ring of the shares. It follows the pointer, opens on a tap and with the keyboard (the plot is a
+  slider over the categories), stays inside the window and follows the theme. `FormatTooltipValue` writes its values,
+  `ShowTooltipTotal="false"` drops the total and the shares, and `IsTotal` on a column, line or area series makes it the
+  total row (several totals have a row each). Off by default: existing charts keep their tooltips.
+
+### Changed
+
+- Chart text is no longer shown under 12 px once the page is interactive. A chart, a range navigator and an arc gauge
+  measure the width they are drawn at (a new script, `lyra-chart.js`, loaded by each chart) and write their text larger
+  in the drawing when needed, thinning labels and widening margins rather than shrinking it; a wide chart in a narrow
+  card keeps at least 176 px of height; a legend that no longer fits goes under the drawing. The outside labels of a pie
+  stay joined to their slices: they are written on up to three lines, spread so that none covers another, and go under
+  the drawing only when the disc would become too small.
+- The drawing of a chart, of an arc gauge and of a range navigator keeps its left-to-right direction in a right-to-left
+  page, where its texts left the chart.
+- `LyraChart.MinWidth="Auto"` no longer imposes a minimum width on an interactive chart, whose text stays readable at
+  any width; it scrolled sideways in a card narrower than that width. A host's own `--lyra-chart-min-width` still holds.
+
+### Fixed
+
+- The room of a chart text is estimated for its letters: a name in capitals or in ideographs was given the width of small
+  letters, and its first or last letters left the drawing. An entry of a legend, or of the list of slice names, made of
+  one very long word breaks instead of leaving its box.
+- A dialog that the application keeps open after a press on its backdrop takes the focus back also when the page has a
+  main region that takes the focus (`LyraMain`): the focus stayed on that region, where neither typing nor Escape
+  reached the dialog.
+- Chart text shrank with its card, under 5 px on a phone (reported by consuming applications). Long value labels and
+  names of horizontal bars are no longer cut at the edge of a narrow chart.
+- On a phone, a long title of `LyraPageHeader` now wraps and is read whole, without scroll arrows; it was cut to the
+  width left beside the header buttons (reported by a consuming application). A very long single word breaks instead of
+  widening the page, the header grows with the title, and wider screens keep the one line that scrolls.
+  Beside the header buttons, a title of one line keeps its height and place.
+- A `LyraTabs` strip too narrow for its tabs now brings the selected tab into view when it first renders and when the
+  selection changes by code: a page opened on a far tab showed the first tabs only (reported by a consuming
+  application). Only the strip scrolls, without animation, and the focus does not move. A tab added or removed leaves
+  the strip where the reader scrolled it, unless that change hides the selected tab that was in view.
+- Removing from the group panel of `LyraDataGrid` a group whose column no longer exists (an old saved state, a column
+  removed by the application) no longer raises an unhandled error.
+- Grouping a `LyraDataGrid` by a column whose values have no order (your own objects) or are of several types no longer
+  crashes the grid: those are grouped by their texts. The `Min` and `Max` of a footer no longer crash on such values
+  either.
+- A large `LyraDataGrid` with `Select`, `Combo` or `MultiSelect` filters no longer reads every row again at each render
+  to list their values.
+- A `LyraTree` used without `Value`/`ValueChanged` now shows a single selected item: selecting another one left the
+  previous one selected.
+- A branch of `LyraTree` loaded on demand is loaded once: opening it with `@bind-Expanded`, or `ExpandAllAsync`, loaded
+  it twice, and a `LoadChildren` written as a lambda that captures the item of a loop loaded it again at each render of
+  the page. The branch still loads again when the lambda captures another object, such as the nodes rebuilt by a refresh.
+- `LyraTree` follows the keyboard pattern of a tree: Up, Down, Home and End move between the items, Right and Left also
+  go into a branch and back to its parent, and Tab stops once on the tree instead of on every item and button.
+- A disabled item of `LyraTree` is announced as disabled by screen readers (`aria-disabled`); only its button was.
+
+### Upgrading
+
+- To release the script below and their place in the chart, `LyraArcGauge` and `LyraRangeNavigator` now implement
+  `IAsyncDisposable`, and `LyraAxisTitle` implements `IDisposable`. Blazor calls them: an application that only writes
+  these components in its pages has nothing to change. `LyraRangeNavigator` was already `IDisposable`: Blazor now
+  releases it through `DisposeAsync`, which calls its `Dispose`. Code that creates one of these components itself
+  releases it the same way.
+- A class of yours that derives from one of these three components may have to change. Their `Dispose` and
+  `DisposeAsync` are not virtual, so they cannot be overridden:
+  - from `LyraArcGauge` or `LyraRangeNavigator`, a class with something of its own to release names `IAsyncDisposable`
+    in its declaration and declares `public new async ValueTask DisposeAsync()`, which releases it, then awaits
+    `base.DisposeAsync()`. Blazor no longer calls a `Dispose` that the class already had: move its content there;
+  - from `LyraAxisTitle`, it names `IDisposable` in its declaration and declares `public new void Dispose()`, which
+    releases it, then calls `base.Dispose()`. A class that is `IAsyncDisposable` calls `Dispose()` in its `DisposeAsync`;
+  - an override of `OnAfterRenderAsync` (gauge, navigator) awaits `base.OnAfterRenderAsync(firstRender)`, and an override
+    of `OnParametersSet` (navigator, axis title) calls `base.OnParametersSet()`.
+- A chart, an arc gauge and a range navigator now load a script after their first interactive render. A test that expects
+  one of them to make no JavaScript call has to allow the import of `lyra-chart.js` and its `attach` and `detach` calls.
+- An interactive chart is drawn twice when its page opens: at its first render its width is not known, so its text and
+  margins take their final size once it is measured. The height of the drawing is reserved from the first render, but
+  what stands around it can still move a little: a legend that goes under the drawing on a phone, or the graduations of
+  a range navigator.
+- An outside label of a pie written on several lines is one `tspan` per line: a test that reads the text of the label
+  finds no space where the line breaks.
+- `LyraTree` is now one stop for Tab: a test or a script that went from item to item with Tab uses the arrow keys.
+
 ## [1.1.0] - 2026-12-23
 
 ### Added
