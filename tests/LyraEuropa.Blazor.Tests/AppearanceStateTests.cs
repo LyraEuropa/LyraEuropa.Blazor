@@ -331,7 +331,7 @@ public sealed class AppearanceStateTests : LyraBunitContext
     [Fact]
     public async Task A_lost_circuit_neither_fails_the_read_nor_the_change()
     {
-        PreferencesModule.SetupVoid("set", _ => true).SetException(new JSDisconnectedException("circuit perdu"));
+        PreferencesModule.Setup<bool?>("set", _ => true).SetException(new JSDisconnectedException("circuit perdu"));
         var state = State;
         await state.SetAppearanceAsync(LyraAppearance.Dark);
         Assert.Equal(LyraAppearance.Dark, state.Appearance);
@@ -480,7 +480,7 @@ public sealed class AppearanceStateTests : LyraBunitContext
     public async Task A_browser_that_refuses_the_cache_keeps_the_look_for_the_session_instead_of_failing_the_click()
     {
         UseStore();
-        PreferencesModule.SetupVoid("set", _ => true).SetException(new JSException("quota"));
+        PreferencesModule.Setup<bool?>("set", _ => true).SetException(new JSException("quota"));
 
         await State.SetAppearanceAsync(LyraAppearance.Dark);
 
@@ -498,6 +498,23 @@ public sealed class AppearanceStateTests : LyraBunitContext
 
         Assert.Single(PreferencesModule.Invocations["attach"]);
         Assert.Empty(logger.Entries);
+    }
+
+    /// <summary>A component that renders as the page closes: the preferences of the scope are already disposed.</summary>
+    [Fact]
+    public async Task Once_the_page_closed_the_read_and_the_boot_copy_end_without_a_warning()
+    {
+        var logger = new RecordingLogger<LyraAppearanceState>();
+        var preferences = Services.GetRequiredService<LyraPreferences>();
+        var state = new LyraAppearanceState(preferences, JSInterop.JSRuntime, logger);
+        await preferences.DisposeAsync();
+
+        await state.LoadAsync(Xunit.TestContext.Current.CancellationToken);
+        await state.KeepBootCopyAsync("{}");
+
+        Assert.Equal(LyraAppearance.System, state.Appearance);
+        logger.AssertDebugOnly("while the appearance preference was read");
+        logger.AssertDebugOnly("while the boot copy of the appearance was kept");
     }
 
     [Theory]

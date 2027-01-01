@@ -135,9 +135,12 @@ public partial class LyraTextBox
         }
     }
 
-    private async Task HandleInput(ChangeEventArgs args)
+    // The text of the field: the one still waiting for the end of the delay, else the value. Bound with @bind, so
+    // the renderer knows the element already holds what was typed and never writes an older text back over it.
+    private string? ShownText => _hasPendingText ? _pendingText : CurrentValueAsString;
+
+    private async Task HandleInput(string? text)
     {
-        var text = args.Value?.ToString();
         if (Debounce <= TimeSpan.Zero)
         {
             CurrentValueAsString = text;
@@ -183,13 +186,20 @@ public partial class LyraTextBox
     // Copies the value as the field shows it, the text still in the debounce delay included.
     private async Task CopyAsync()
     {
-        var text = _hasPendingText ? _pendingText ?? string.Empty : CurrentValueAsString ?? string.Empty;
+        var text = ShownText ?? string.Empty;
         var copied = await Clipboard.CopyAsync(text, CopiedFeedbackDuration, Clock);
         await OnCopy.InvokeAsync(copied);
     }
 
     /// <summary>Releases the clipboard module of <see cref="ShowCopy"/> and the <see cref="SelectOnFocus"/> script, and disposes the input.</summary>
     public async ValueTask DisposeAsync()
+    {
+        // Several releases in turn: the limit is that of the whole disposal, not of each of them.
+        _ = await ScriptCall.WithinLimitAsync(DisposeScriptsAsync);
+        GC.SuppressFinalize(this);
+    }
+
+    private async Task DisposeScriptsAsync()
     {
         // Blazor calls only DisposeAsync on a component that has both: the debounce flush and the form
         // subscription are released through Dispose.
@@ -203,8 +213,6 @@ public partial class LyraTextBox
         {
             await _selectOnFocus.DisposeAsync();
         }
-
-        GC.SuppressFinalize(this);
     }
 
     // Takes the text still waiting for the end of the delay, now; nothing when none is waiting.

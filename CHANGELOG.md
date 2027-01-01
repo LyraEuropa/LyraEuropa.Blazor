@@ -4,6 +4,119 @@ Notable changes to this project are documented here, following the Keep a Change
 
 ## [Unreleased]
 
+## [1.2.1] - 2027-01-01
+
+### Added
+
+- `CommitDomAsync()` on `LyraCodeEditor`, `LyraDiffViewer` and `LyraMailTemplateEditor`, as on `LyraHtmlEditor`: takes in
+  what was typed since the last pause, for a page that saves, shows another record or removes the editor by code.
+- `LyraDiffViewer.ModifiedExpression` and `LyraMailTemplateEditor.ValueExpression`, which `@bind-Modified` and
+  `@bind-Value` give by themselves: they tell which record the text belongs to when the editor is removed by code (below).
+
+### Changed
+
+- `LyraDataGrid`: the export buttons are now at the bottom right by default, at the end of the footer bar (left in a
+  right-to-left page). They were at the start of each bar shown, top left with `ShowHeaderBar`. A grid that shows a
+  bar needs no setting: a header bar asked for the export alone is replaced by the footer bar, a header bar with host
+  content or the column chooser keeps them, and a grid with both bars has the buttons once, below. A header bar with
+  no side written, no host content, no column chooser and no button is no longer drawn. A side written with
+  `HeaderBarExport` or `FooterBarExport` is kept.
+- The package asks for `HtmlSanitizer` 11.0.113 (from 11.0.90).
+- Tests and the Hybrid sample, outside the package: bUnit 2.16.3 and WebView2 1.0.4443.33.
+- The types behind the charts no longer depend on each other in a circle. Nothing public changes, and the drawings are the same.
+
+### Fixed
+
+- `LyraHtmlEditor` (both faces), `LyraCodeEditor`, `LyraDiffViewer` and `LyraMailTemplateEditor` no longer lose what was
+  typed since the last pause (`docs/editor-components.md`, "When typed text reaches the host"):
+  - It is sent at once on a navigation (the browser's back, a link, `NavigateTo`), a press anywhere, Escape and a
+    shortcut, whatever the binding: the page left and a host's Ctrl+S find the last words. A
+    browser without the Navigation API (before Chrome and Edge 102, Safari 26.2, Firefox 147) does not tell the navigation.
+  - Text typed just before `Disabled` or `ReadOnly` is set is no longer dropped.
+  - An editor removed by code (a condition, another `@key`) hands it to `ValueChanged` or `ModifiedChanged` after the
+    removal when it is bound to a member of the record (`@bind-Value="edited.Text"`). When it is not proved to belong to the
+    record it was typed in, it is dropped and a warning is logged, never written in another record. An exception of the
+    host's callback is then logged as an error, and the page goes on.
+  - An editor kept for the next record, without a `@key`, no longer writes in it what was typed in the former one and
+    was still on its way: that text is dropped with a warning. Limit, as before: when both records hold the same text (two
+    empty ones), the editor takes them for one record, and the last words go to the second. Such a page needs a `@key` of
+    the record.
+  - The source face of `LyraHtmlEditor` no longer erases, under Blazor Server, the letters typed while .NET takes in the ones before.
+  - A save answered with the text received, or with the same text but for its white space and letter case (a final new line,
+    an upper case letter), no longer erases the letters typed meanwhile, over a slow connection either. They stay and the correction
+    comes with the next save. A correction that changes more than that is another text, and replaces them with a warning.
+  - In Monaco, a value given by the page leaves the caret between the same letters: it went to the start, and so did the next letters.
+  - `LyraHtmlEditor.CommitDomAsync()` takes in the text of the source face too.
+- Under Blazor Server, what is typed in these editors during a cut connection is sent once the connection is back, also when
+  it was sent before the page noticed the cut. It waited for the next key, and was lost without one.
+- Ctrl+Z in an editor kept for the next record no longer brings the text of the former one, in `LyraHtmlEditor`,
+  `LyraMailTemplateEditor` and the Monaco of `LyraCodeEditor` bound to a member of the record (`@bind-Value="current.Text"`), when the
+  two texts differ. Bound to a member of the page, the editor cannot tell: give it a `@key` of the record.
+- A row of `LyraDataGrid` that enters edit mode no longer takes the focus, nor selects a text, once the reader is in
+  one of its fields: on a slow connection the call comes late, and what was being typed lost its first letters or went
+  into another field. A list, a calendar or a panel open in a cell of the row keeps the focus too.
+- The same late call no longer pulls a reader back elsewhere: a `LyraDialog` leaves the field of its content already
+  entered as it opens, a closed one leaves the field of the page the reader went on to, the toggle of
+  `LyraAutocomplete` gives the focus before its search ends rather than after, and the cell editor of
+  `LyraSpreadsheet` keeps the caret of a reader who clicked into it. `LyraWizard` leaves a field of the step just shown
+  already entered, instead of moving the focus to the body of the step.
+- `LyraTextBox`, `LyraTextArea` and `LyraPassword` no longer lose characters typed faster than a slow connection
+  answers: the render answering one keystroke wrote its older text back over the field. As a consequence, a host that
+  refuses a typed value now sees the field show the value it kept.
+- An application in a WebView host (MAUI, WPF, Windows Forms) no longer stays blank after quick reloads of a page with a
+  `LyraDataGrid`: the grid waited without end for an answer of the page that was gone, and Blazor attaches the new page
+  only once the former one is disposed. The disposal of every component, and of `LyraPreferences`, now waits for its
+  scripts for two seconds at most in all; a page that was only slow is still cleaned up when it answers, the text it held in
+  an editor included, and a script that fails after that delay is written as a warning to `System.Diagnostics.Trace`.
+- `LyraPreferences` and `LyraAppearanceState` no longer log an `ObjectDisposedException` warning when a page closes, or
+  another user signs in, during a save or a background read. A value the closed page had not sent stays in the browser,
+  and the next page sends it. A value that was nowhere but in that page (no browser cache, or a browser that refuses its
+  storage) is lost, and a warning says so; the warning of a write the store refuses says where the value is kept.
+
+### Upgrading
+
+The export buttons of a grid. What an application sees after the version change alone, with its grids written as before:
+
+| The grid | In 1.2.0 | In 1.2.1 |
+|---|---|---|
+| neither `ShowHeaderBar` nor `ShowFooterBar` | no export button | no change |
+| `ShowHeaderBar="true"` | buttons top left | buttons bottom right, in a footer bar under the rows (above the pager); the header bar stays only for its host content or the column chooser |
+| `ShowFooterBar="true"` | buttons bottom left, before the host content | buttons bottom right, after the host content |
+| both bars | buttons in both bars | buttons once, bottom right |
+| header bar and `FooterBarExport="LyraDataGridBarExport.None"` | buttons top left | buttons top right |
+| one of `HeaderBarExport` and `FooterBarExport` written `Start` or `End` | buttons on that side, and at the start of the other bar shown | buttons on that side only |
+
+- Nothing has to change in an application that wants the buttons at the bottom right. `ShowHeaderBar="true"` still
+  turns the export on; keep it.
+- To keep the buttons at their former place above the rows, write `HeaderBarExport="LyraDataGridBarExport.Start"`.
+  At their former place under the rows (a grid with `ShowFooterBar` alone), write
+  `FooterBarExport="LyraDataGridBarExport.Start"`. A grid that showed them in both bars keeps both only when both
+  sides are written.
+- `HeaderBarExport` and `FooterBarExport` are now `LyraDataGridBarExport?`, `null` by default: code that reads them
+  (a test, a wrapper that passes them on in C#) receives a nullable value.
+- A test or a style sheet that looks for the export buttons under `.lyra-data-grid__bar--header` now finds them
+  under `.lyra-data-grid__bar--footer`.
+- A project that pins `HtmlSanitizer` itself below 11.0.113 must raise it, or its restore fails with NU1605.
+
+The text typed in an editor. No change is needed for the last words to survive a navigation, a press, a shortcut or a lock. Check four things:
+
+- A page that shows several records one after the other in the same editor sets `@key` to the record (`@key="record.Id"`).
+  Without it, two records with the same text, empty ones included, are one record for the editor: the last words typed in
+  the first go to the second.
+- A page that shows another record, changes the `@key` or removes the editor by code, on a timer or a message of the
+  server, awaits `CommitDomAsync()` of the editor first. Otherwise the last words are kept only when the editor is bound to a member
+  of the record, through a variable that still names it (`var edited = current;` in the markup, then
+  `@bind-Value="edited.Text"`, or `ModifiedExpression="() => edited.Text"` beside a `ModifiedChanged` written by hand).
+  They are dropped as before in the other cases, now with a warning in the log.
+- In that last case `ValueChanged` and `ModifiedChanged` are raised just after the removal. A callback that uses what the
+  page already released or set to null then throws: the text is not taken, and the exception is logged as an error.
+- A module of the host (`InteropModulePath`) returns the pending text from `dispose` and `disposeDiff`, exports
+  `takePending` and `takePendingDiff` for `CommitDomAsync()`, follows the last two arguments of
+  `setValue(host, value, anotherRecord, answered)` and the last one of `setDiff(host, original, modified, answered)`
+  (`docs/editor-components.md`, "When typed text reaches the host"), and reports the text of its own frame on a navigation. Without it,
+  the text is lost at the removal and at a navigation, as before.
+- bUnit tests of a host: `LyraTextBox`, `LyraTextArea` and `LyraPassword` get a new input handler at each render. An element kept from `FindAll` before an input throws `UnknownEventHandlerIdException` at the next one on the same field or on a field rendered again by it: find the element again before each input. Pages are not concerned.
+
 ## [1.2.0] - 2026-12-25
 
 ### Added

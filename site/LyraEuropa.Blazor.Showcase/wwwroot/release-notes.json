@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "1.2.1",
+      "date": "2027-01-01",
+      "title": "No typed letter lost, and the export buttons of a grid at the bottom right",
+      "changes": [
+        "In a grid, the export buttons are now at the bottom right, under the rows (bottom left in a right-to-left page). An application can still put them above the rows or on the other side.",
+        "What is typed in the rich text, code, comparison and mail template editors is no longer lost when the page is left, saved or locked, nor during a short cut of the connection.",
+        "On a slow connection, text fields keep every letter typed fast, and the focus no longer jumps away from the field being filled in a grid, a dialog, a wizard, a search list or a spreadsheet.",
+        "An application in a desktop or mobile window no longer stays blank after quick reloads of a page with a grid.",
+        "A preference saved while the page closes no longer fills the log with false warnings, and a value really lost is reported.",
+        "The package now asks for a newer version of the library that cleans the HTML of rich text."
+      ]
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-25",
       "title": "Charts that stay readable on a phone, and a detailed tooltip card",
